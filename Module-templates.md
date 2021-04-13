@@ -1,5 +1,3 @@
-# Module templates
-
 The Module creator window provides templates for 9 kinds of TreeViewer modules. This page will discuss the elements that are necessary to properly define a new module of each kind, as well as elements that are common to all kinds of modules.
 
 ## Common elements
