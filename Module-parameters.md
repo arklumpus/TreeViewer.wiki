@@ -1,5 +1,3 @@
-# Module parameters
-
 Transformer modules, Further transformation modules, Coordinates module and Plot action modules can define a list of module parameters that can be changed by the user to affect how the module behaves. For example these can be the colour of the labels on the tree, or the thickness of the branches. These parameters are defined in the `GetParameters` method, and can be changed by the user in the panel at the left of the main window.
 
 The value of the parameters can be retrieved from within the other methods of the module that have a `Dictionary<string, object> parameterValues` argument, which stores the current value for each parameter. The key to be used corresponds to the name of the parameter (i.e. the text of the control label), but the parameter value (which is returned by the dictionary as an `object`) needs to be cast back to the correct type.
