@@ -53,7 +53,7 @@ The green "+" buttons can be used to add new _Further transformation_ or _Plot a
 
 The blue up/down arrow buttons next to the modules are used to reorder the modules. For _Further transformation_ modules, this determines the order in which the modules are executed; for example, if one module re-roots the tree and another adds an attribute to the last common ancestor of some taxa, the results may differ if the execution order of the module changes.
 
-For _Plot action_ modules, this determines the order in which the plot elements are drawn: the element at the top of the list is drawn first (and thus appears _behind_ following elements), while the element at the bottom is drawn last (and thus appears _in front of_ the preceding elements). For example, if a "Scale axis" module is being used, this should most likely be the first module in the list, so that the axis appears behind the tree and in front of it.
+For _Plot action_ modules, this determines the order in which the plot elements are drawn: the element at the top of the list is drawn first (and thus appears _behind_ following elements), while the element at the bottom is drawn last (and thus appears _in front of_ the preceding elements). For example, if a "Scale axis" module is being used, this should most likely be the first module in the list, so that the axis appears behind the tree and not in front of it.
 
 ## The "Actions" panel
 
