@@ -1,5 +1,3 @@
-# Custom formatters
-
 Custom formatters are implemented as static methods that accept a single argument of type `object` and return a value of the appropriate type  - `string` for a String formatter, `double?` for a Number formatter and `Colour?` for a Colour formatter.
 
 ## String formatters
