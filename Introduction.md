@@ -12,6 +12,6 @@ This approach has many advantages, including:
     * Individual plot items (and tree transformations) can be added or removed independently of each other, which makes it possible to create many different plots using just a few basic elements.
 
 The following pages contain introductions about:
-* The interface of TreeViewer.
-* The process that happens behind the scenes of a TreeViewer plot.
-* The various kinds of modules.
+* The [[interface|The interface]] of TreeViewer.
+* The [[process|The process]] that happens behind the scenes of a TreeViewer plot.
+* The various kinds of [[modules|Modules]].
