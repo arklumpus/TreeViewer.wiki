@@ -1,5 +1,3 @@
-# Creating a new module
-
 TreeViewer modules can be created easily using the `Module creator` function, which is accessible from the `Edit` menu of the main window.
 
 When the `Module creator` menu item is clicked, the program will restart and open the Module creator window.
@@ -14,9 +12,9 @@ In this window, you will first have to choose which kind of module you want to c
     <img src="ModuleCreatorCode.png" height=300>
 </p>
 
-You can then start editing the source code to create the module. A description of how the various kinds of modules should be authored is available below.
+You can then start editing the source code to create the module. A description of how the various kinds of modules should be authored is available in the page about module types.
 
-Opening the `Manual preview` tab shows a preview of the manual for the module, which is generated automatically based on the module and on documentation comments (see below _Documenting the module_).
+Opening the `Manual preview` tab shows a preview of the manual for the module, which is generated automatically based on the module and on documentation comments (see the page Documenting modules).
 
 <p align="center">
     <img src="ModuleCreatorManual.png" height=300>
@@ -26,7 +24,7 @@ To finish coding the module and test it, click on the `OK` button at the bottom 
 
 If you are happy with how the module works, you can export it as a `module.json.zip` file from the Module manager window: select the `Module manager...` item from the `Edit` menu, then find your module among the list of loaded modules and export it using the `Export...` option from the `Module` menu.
 
-If you would like to make some changes to the module code, you should use again the `Module creator...` option from the `Edit` menu. Again, this will cause the program to restart and open with the Module creator window. Here, instead of choosing a template to start creating a new module from scratch, you can expand the `Recent Files` list to locate the module you were working with earlier and click on the `Open` button. This load the source code of the module, so that you can continue working on it.
+If you would like to make some changes to the module code, you should use again the `Module creator...` option from the `Edit` menu. Again, this will cause the program to restart and open with the Module creator window. Here, instead of choosing a template to start creating a new module from scratch, you can expand the `Recent Files` list to locate the module you were working with earlier and click on the `Open` button. This loads the source code of the module, so that you can continue working on it.
 
 Note that if you close TreeViewer without exporting your module, the module will not be loaded again when you re-open the program. To recover and re-load the module, you will have to open the Module creator window and locate it in the `Recent Files` section.
 
