@@ -1,5 +1,3 @@
-# Custom scripts
-
 Custom scripts are used to perform complex actions, either as Further transformations, or as Plot actions. Custom scripts can be added to the plot as any other module, using the _Custom script_ modules. These have two parameters: one is a brief description of the script (which has no actual effect), and the other is the source code of the custom script.
 
 ## Custom further transformations
@@ -144,7 +142,7 @@ The remaining properties of the `InstanceStateData` class are mainly used to man
 
 <br />
 
-* `stateData.FurtherTransformationModules()` returns the a `List` of the Further transformation modules that are currently active.
+* `stateData.FurtherTransformationModules()` returns a `List` of the Further transformation modules that are currently active.
 * `stateData.GetFurtherTransformationModulesParamters(int moduleIndex)` returns a `Dictionary<string, object>` containing the current values of the parameters for the specified Further transformation module (the index should be the index of the module in the `List` returned by `stateData.FurtherTransformationModules()`).
 * `stateData.AddFurtherTransformationModule(FurtherTransformationModule module)` adds a Further transformation module to the plot. An instance of the module can be obtained using the method `TreeViewer.Modules.GetModule<FurtherTransformationModule>(TreeViewer.Modules.FurtherTransformationModules, "<module-id>");`.
 * `stateData.FurtherTransformationModulesParameterUpdater(int moduleIndex)(Dictionary<string, object> parametersToUpdate)` changes the value of some parameters for the specified Further transformation module (the index should be the index of the module in the `List` returned by `stateData.FurtherTransformationModules()`). Note the double parentheses.
@@ -152,7 +150,7 @@ The remaining properties of the `InstanceStateData` class are mainly used to man
 
 <br />
 
-* `stateData.PlottingModules()` returns the a `List` of the Plot action modules that are currently active.
+* `stateData.PlottingModules()` returns a `List` of the Plot action modules that are currently active.
 * `stateData.GetPlottingModulesParameters(int moduleIndex)` returns a `Dictionary<string, object>` containing the current values of the parameters for the specified Plot action module (the index should be the index of the module in the `List` returned by `stateData.PlottingModules()`).
 * `stateData.AddPlottingModule(PlottingModule module)` adds a Plot action module to the plot. An instance of the module can be obtained using the method `TreeViewer.Modules.GetModule<PlottingModule>(TreeViewer.Modules.PlottingModules, "<module-id>");`.
 * `stateData.PlottingModulesParameterUpdater(int moduleIndex)(Dictionary<string, object> parametersToUpdate)` changes the value of some parameters for the specified Plot action module (the index should be the index of the module in the `List` returned by `stateData.PlottingModules()`). Note the double parentheses.
@@ -205,7 +203,7 @@ The arguments for the `PerformPlotAction` method are:
 * `Graphics graphics`: the graphics surface on which the plot should be drawn. This is an instance of the [`VectSharp.Graphics`](https://arklumpus.github.io/VectSharp/class_vect_sharp_1_1_graphics.html) class from the [VectSharp library](https://github.com/arklumpus/VectSharp).
 * `InstanceStateData stateData`: this object contains additional data that can be accessed by the script (see above).
 
-The method should return an array containing two `Point`s, representing the top-left a bottom-right corner of a rectangle containing all the elements that have been plotted by the custom script. This is important mostly when the custom script draws things outside of the region occupied by the tree, as the page size needs to be updated to include these items as well.
+The method should return an array containing two `Point`s, representing the top-left and bottom-right corner of a rectangle containing all the elements that have been plotted by the custom script. This is important mostly when the custom script draws things outside of the region occupied by the tree, as the page size needs to be updated to include these items as well.
 
 At this stage, the `tree` and `coordinates` should not be changed by the script. While it is technically possible for the script to change the coordinates of some nodes or to modify the tree, this can lead to unexpected results: unlike the Further transformation modules, the Plot actions are not guaranteed to execute in the order they are shown in the interface, therefore these changes may not have the expected downstream effect.
 
