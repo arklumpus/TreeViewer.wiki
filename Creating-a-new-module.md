@@ -12,9 +12,9 @@ In this window, you will first have to choose which kind of module you want to c
     <img src="ModuleCreatorCode.png" height=300>
 </p>
 
-You can then start editing the source code to create the module. A description of how the various kinds of modules should be authored is available in the page about module types.
+You can then start editing the source code to create the module. A description of how the various kinds of modules should be authored is available in the page about [[module templates|Module templates]].
 
-Opening the `Manual preview` tab shows a preview of the manual for the module, which is generated automatically based on the module and on documentation comments (see the page Documenting modules).
+Opening the `Manual preview` tab shows a preview of the manual for the module, which is generated automatically based on the module and on documentation comments (see the page [[Documenting modules]]).
 
 <p align="center">
     <img src="ModuleCreatorManual.png" height=300>
@@ -46,4 +46,4 @@ The typical workflow for creating a new module is as follows:
 
 Furthermore, if you wish to develop a new module, it might be helpful to look at the source code for an existing module of the same type as the module you wish to create. The source code for the modules included in the Module repository is available [here](https://github.com/arklumpus/TreeViewer/tree/main/src/Modules).
 
-A description of the module templates can be found in the page about [module types](ModuleTypes.md).
+A description of the module templates can be found in the [[relevant page|Module templates]].
