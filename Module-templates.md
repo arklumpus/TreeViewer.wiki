@@ -52,7 +52,7 @@ namespace a8317b82b174a4942aa128e85b98ed720
 
 * `public const string Id`: this should be a string representation of a Globally Unique IDentifier (GUID), made up of five groups of hexadecimal characters (0-9, a-f) separated by dashes, comprising 8, 4, 4, 4, and 12 digits, respectively. A Guid value can be obtained in C# by using invoking `System.Guid.NewGuid().ToString()`, or by using an online service such as [Waste-A-GUID](http://www.wasteaguid.info/). The Module creator window will automatically generate a GUID for your module when you choose a template.
 
-* `public static List<(string, string)> GetGlobalSettings()`: this optional method returns a list of global settings that are used by the method (see Defining parameters for how to define them). These settings can be changed by the user in the Preferences window accessible from the `Preferences...` menu item of the `Edit` menu; they persist even after the program closes.
+* `public static List<(string, string)> GetGlobalSettings()`: this optional method returns a list of global settings that are used by the method (see [[Defining parameters]] for how to define them). These settings can be changed by the user in the Preferences window accessible from the `Preferences...` menu item of the `Edit` menu; they persist even after the program closes.
 
     Note that in the Preferences window global settings are not grouped according to which module defined them; furthermore, if multiple modules define a global setting with the same name, then only one parameter will be shown in the Preferences window, and the same value will be provided to all modules (for example, the `Large file threshold` parameter is used by all the Load file modules).
 
@@ -106,7 +106,7 @@ Transformer modules are used to convert the `TreeCollection` object returned by 
 
 Descriptions of the function of these methods and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see [[Defining parameters]] for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
@@ -124,7 +124,7 @@ Further transformation modules are used to alter the tree before it is plotted. 
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see [[Defining parameters]] for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
@@ -138,7 +138,7 @@ Coordinates modules are used to compute the coordinates for each node in the tre
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see [[Defining parameters]] for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
@@ -156,7 +156,7 @@ Plot action modules are used to draw the actual elements of the plot. In additio
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see [[Defining parameters]] for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
@@ -249,7 +249,7 @@ return iconPage;
 
 To obtain the base64 representation of a file, you can use the options from the `Edit` menu of the Module creator window. Make sure to use the appropriate option for the kind of file you are encoding (e.g. binary for PNG files, text for SVG files).
 
-The `PerformAction` method performs the module's action. If you need to invoke asynchronous code within this method, you should use the `ContinueWith` method of the `Task` object returned by the asynchronous method. You can add or remove modules and change module parameters by using the methods of the `stateData` object (these are described in the section about [Custom scripts](CustomScripts.md#stateData)).
+The `PerformAction` method performs the module's action. If you need to invoke asynchronous code within this method, you should use the `ContinueWith` method of the `Task` object returned by the asynchronous method. You can add or remove modules and change module parameters by using the methods of the `stateData` object (these are described in the section about [[Custom scripts|Custom scripts#stateData]]).
 
 ## Selection action modules
 
