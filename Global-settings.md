@@ -1,5 +1,3 @@
-# Global settings
-
 The value for a global setting can be retrieved by the module by accessing the `TreeViewer.GlobalSettings.Settings.AdditionalSettings` dictionary. The value will be returned as an `object`, which then needs to be converted into the correct type. This can be done using code similar to the following snippet:
 
 ```CSharp
@@ -39,7 +37,7 @@ public static List<(string, string)> GetGlobalSettings()
 
 Care should be taken to ensure that the global setting is cast back to the correct type (in this example, `long`) and parsed appropriately (in this example, using the `element.GetInt64()` method).
 
-The following list describes all the parameter types that can be returned by the `GetGlobalSetttings` method, as well as the correct type to which the value should be cast and the appropriate way to parse the `JsonElement`.
+The following list describes all the parameter types that can be returned by the `GetGlobalSettings` method, as well as the correct type to which the value should be cast and the appropriate way to parse the `JsonElement`.
 
 <br />
 
