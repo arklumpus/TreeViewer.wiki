@@ -1,5 +1,3 @@
-# The process
-
 Creating a plot in TreeViewer consists in defining a pipeline that describes the "process" that goes from a tree file on the user disk to the final tree plot.
 
 This process consists of the following steps:
