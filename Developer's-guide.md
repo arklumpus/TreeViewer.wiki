@@ -1,5 +1,3 @@
-# Developer's guide
-
 The modular and scriptable nature of TreeViewer makes it particularly suitable for users who are comfortable with writing code. Custom scripts can be used to add all sorts of elements to TreeViewer plots, without tying users to the developers' expectations of how they should use the program.
 
 Just like TreeViewer itself, custom scripts and modules for the program are developed using the [C# programming language](https://docs.microsoft.com/en-us/dotnet/csharp/). You can find a series of videos describing C# [here](https://channel9.msdn.com/Series/CSharp-101/).
