@@ -1,6 +1,6 @@
 In addition to the graphical user interface, TreeViewer also features a command-line interface that can be used to perform administrative tasks (e.g. installing or uninstalling modules) or to plot trees.
 
-This command-line interface consists in command-line options for the `TreeViewer` executable and of the `TreeViewerCommandLine` program, which provides an interactive command-line interface for creating tree plots and editing module parameters.
+This command-line interface consists of command-line options for the `TreeViewer` executable and of the `TreeViewerCommandLine` program, which provides an interactive command-line interface for creating tree plots and editing module parameters.
 
 ## Command-line options for TreeViewer
 
@@ -10,14 +10,14 @@ The command-line options for the `TreeViewer` executable are used mainly to perf
 | | |
 | ------------- | ------------- |
 | `-h`, `--help`  | Shows a list of all the available command-line options and their function.  |
-| `-d`, `--delete` | Deletes tree files after opening them. Useful when the program reboots and need to reopen and delete a temporary file. |
+| `-d`, `--delete` | Deletes tree files after opening them. Useful when the program reboots and needs to reopen and delete a temporary file. |
 | `-w`, `--wait <milliseconds>` | Waits for the specified number of milliseconds before doing anything. Useful when the program reboots to ensure that the previous instance has had time to close properly. |
 | `-k`, `--key </path/to/newkey>` | Creates a public/private RSA key pair in JSON format. These are useful if you want to create and sign your own modules. Note that you will have to place your public key in the source code of TreeViewer in order to have your signature recognised as valid. |
-| `--welcome` | Deletes all the installed modules and starts the program with the welcome window |
-| `--file-associations` | Shows the file associations window (not available on macOS) |
+| `--welcome` | Deletes all the installed modules and starts the program with the welcome window. |
+| `--file-associations` | Shows the file associations window (not available on macOS). |
 | `--module-creator` | Starts the program with the module creator window. |
 | `--new-process` | Normally, TreeViewer attempts to keep only one process running. If this command-line option is provided, it forces the program to spawn a new process. The advantage is that if one of the processes crashes, the other is unaffected; the disadvantage is that if one process does something with global effects (e.g. changing a global setting, installing a module, etc), inconsistencies may happen. |
-| `--set-global <setting=value>` | Sets the value of a global setting. See _Changing the value of global settings_ below for more details. |
+| `--set-global <setting=value>` | Sets the value of a global setting. See [Changing the value of global settings](#Changing-the-value-of-global-settings) below for more details. |
 
 <br/>
 
@@ -54,7 +54,7 @@ In addition to these settings defined by the modules, there are global settings 
 
 * `ModuleRepositoryBaseUri`: sets the base URI for the module repository (the default is this repository, i.e. `https://raw.githubusercontent.com/arklumpus/TreeViewer/main/Modules/`). Note that this can be the path to a local folder on the computer.
 
-* `UpdateCheckMode`: determines what kind of updates are checked when the module starts (the default is to check for updates for TreeViewer and for all the modules). Possible values are: `DontCheck`, `ProgramOnly`, `ProgramAndInstalledModules`, `ProgramAndAllModules`.
+* `UpdateCheckMode`: determines what kind of updates are checked when the program starts (the default is to check for updates for TreeViewer and for all the modules). Possible values are: `DontCheck`, `ProgramOnly`, `ProgramAndInstalledModules`, `ProgramAndAllModules`.
 
 If a value is not specified for the setting, the setting is returned to its default value. For example, `--set-global ModuleRepositoryBaseUri=` resets the module repository URI to the default value.
 
