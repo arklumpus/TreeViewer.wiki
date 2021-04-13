@@ -27,5 +27,5 @@ public static Point[] PlotAction(TreeNode tree, Dictionary<string, object> param
 
 Note that the name of the parameter corresponds exactly to the name given in the `GetParameters` method, including any trailing spaces or punctuation.
 
-All the possible parameter types, the options for the controls, and how to retrieve the value of the parameters can be found in the pages describing the [global settings](GlobalSettings.md) and the [module parameters](ModuleParameters.md).
+All the possible parameter types, the options for the controls, and how to retrieve the value of the parameters can be found in the pages describing the [[Global settings]] and the [[Module parameters]].
 
