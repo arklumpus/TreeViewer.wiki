@@ -22,7 +22,7 @@ The available module types are:
 
 * **Coordinates modules** <img src="https://raw.githubusercontent.com/arklumpus/TreeViewer/main/Icons/Templates/CoordinatesTemplate.svg" height=50 align="right"> 
 
-    These modules compute the coordinates that the nodes of the tree will have in the plot. These can different between different plot styles (e.g., coordinates for a rooted rectangular tree will be different from those for an unrooted radial tree).
+    These modules compute the coordinates that the nodes of the tree will have in the plot. These can differ between different plot styles (e.g., coordinates for a rooted rectangular tree will be different from those for an unrooted radial tree).
 
 * **Plot action modules** <img src="https://raw.githubusercontent.com/arklumpus/TreeViewer/main/Icons/Templates/PlotActionTemplate.svg" height=50 align="right"> 
 
