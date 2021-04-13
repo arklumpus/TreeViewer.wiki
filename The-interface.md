@@ -37,7 +37,7 @@ Attachments represent additional data that is not included in the tree file prop
 
 <img src="AddAttachment.png" align="right" width="180">
 
-The green "+" button can be used to add a new attachment. This opens a system dialog that can be used to select a file to attach, and then shows the "Add attachment" window (on the right here) that is used to choose the name of the attachment. In most cases, leaving the advanced options to the default settings is recommended, unless the file being attached is positively huge (see the Developer's guide for more information).
+The green "+" button can be used to add a new attachment. This opens a system dialog that can be used to select a file to attach, and then shows the "Add attachment" window (on the right here) that is used to choose the name of the attachment. In most cases, leaving the advanced options to the default settings is recommended, unless the file being attached is positively huge (see the [[Developer's guide]] for more information).
 
 Attachments show up as paperclips below the "Attachments" heading. Clicking on an attachment opens a menu with an option to export the attachment to a file or to delete it.
 
@@ -47,7 +47,7 @@ Note that when an attachment is added to the tree, it becomes completely indepen
 
 <img src="AddPlottingModule.png" align="right" width="180">
 
-The settings for the various modules that have been enabled can be shown by clicking on the black arrow button next to each module. The specific settings that are available for each module will change depending on the module (see the page about [modules](Modules.md) for more information). The blue "?" button next to each module opens the manual for each specific module, which contains details on how the various settings affect the final result of the plot.
+The settings for the various modules that have been enabled can be shown by clicking on the black arrow button next to each module. The specific settings that are available for each module will change depending on the module (see the page about [[modules|Modules]] for more information). The blue "?" button next to each module opens the manual for each specific module, which contains details on how the various settings affect the final result of the plot.
 
 The green "+" buttons can be used to add new _Further transformation_ or _Plot action_ modules. Clicking on them opens a window (similar to the one shown on the right) that can be used to select the new module to add to the plot. The red "-" buttons can be used to remove modules that have been added to the plot.
 
@@ -209,11 +209,11 @@ The "Install..." item installs a module from a compressed `.json.zip` module fil
 
 The "Uninstall..." item uninstalls the selected module. The module will still be available until the program is closed, but the next time that TreeViewer is opened, it will not load the uninstalled module.
 
-The "Export..." item exports the selected module as a `.json.zip`. If you wish, you can provide a private key file that will be used to sign the source code of the module (see the Developer's guide for more details). 
+The "Export..." item exports the selected module as a `.json.zip`. If you wish, you can provide a private key file that will be used to sign the source code of the module (see the [[Developer's guide]] for more details). 
 
 The "Load from repository..." and "Install from repository..." items both open the "Module repository" window, which can be used to install or load modules from the module repository whose address is specified in the general preferences for the program.
 
-When installing a module from a `.json.zip` file (either a local file, or from the repository), a message box may be shown, asking whether the user wants to install the external reference files as well. These are additional libraries that are necessary for the module to work as expected. In most cases it is a good idea to reply "yes" to this question (see the developer's guide for more information).
+When installing a module from a `.json.zip` file (either a local file, or from the repository), a message box may be shown, asking whether the user wants to install the external reference files as well. These are additional libraries that are necessary for the module to work as expected. In most cases it is a good idea to reply "yes" to this question (see the [[Developer's guide]] for more information).
 
 # The "Module repository" window
 
@@ -241,7 +241,7 @@ TreeViewer uses three kinds of formatters:
 
 The settings for each formatter can be specified using the corresponding "Formatter window".
 
-The three kinds of formatter windows look similar to each other; the top half of the window contains settings that can be used to change the behaviour of the formatter, while the bottom half contains a source code editor defining the actual code that is used to convert the attribute value (which can be changed to obtain a custom formatter).
+The three kinds of formatter windows look similar to each other; the top half of the window contains settings that can be used to change the behaviour of the formatter, while the bottom half contains a source code editor defining the actual code that is used to convert the attribute value (which can be changed to obtain a [[custom formatter|Custom formatters]]).
 
 ## The "String formatter" window
 
