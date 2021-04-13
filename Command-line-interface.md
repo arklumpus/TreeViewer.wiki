@@ -1,5 +1,3 @@
-# Command-line interface
-
 In addition to the graphical user interface, TreeViewer also features a command-line interface that can be used to perform administrative tasks (e.g. installing or uninstalling modules) or to plot trees.
 
 This command-line interface consists in command-line options for the `TreeViewer` executable and of the `TreeViewerCommandLine` program, which provides an interactive command-line interface for creating tree plots and editing module parameters.
