@@ -1,5 +1,3 @@
-# Glossary
-
 ## Action module
 
 Module used to perform a one-time action.
