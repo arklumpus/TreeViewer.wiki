@@ -29,7 +29,7 @@ The panel on the left side of the window contains settings for the modules that 
 3. The list of currently active _Further transformation_ modules with the related settings.
 4. The settings for the _Coordinates_ module.
 5. The list of currently active _Plot action_ modules.
-6. A button used to select the background colour (6).
+6. A button used to select the background colour.
 
 ### Attachments
 
