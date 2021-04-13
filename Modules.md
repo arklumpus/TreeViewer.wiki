@@ -1,5 +1,3 @@
-# Modules
-
 TreeViewer uses multiple kinds of modules to perform different actions. Modules can be installed and uninstalled using the Module manager window or through the command line.
 
 The available module types are:
