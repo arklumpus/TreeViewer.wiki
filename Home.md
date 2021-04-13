@@ -6,14 +6,20 @@
 
 This Wiki contains general information on how to use TreeViewer, a few examples, and instructions on how to contribute to the program by creating new modules.
 
-* Introduction
-    * The interface
-    * The process
-    * Modules
-* Common workload examples
-* Command-line interface
-* Developer's guide
-    * Custom formatters
-    * Custom scripts
-    * Creating new modules
-* Glossary
+* [[Introduction]]
+    * [[The interface]]
+    * [[The process]]
+    * [[Modules]]
+* [[Workload examples]]
+    * [[Drawing a tree highlighting support values]]
+* [[Command‐line interface]]
+* [[Developer's guide]]
+    * [[Custom formatters]]
+    * [[Custom scripts]]
+    * [[Creating a new module]]
+        * [[Module templates]]
+        * [[Defining parameters]]
+            * [[Global settings]]
+            * [[Module parameters]]
+        * [[Documenting modules]]
+* [[Glossary]]
