@@ -52,7 +52,7 @@ namespace a8317b82b174a4942aa128e85b98ed720
 
 * `public const string Id`: this should be a string representation of a Globally Unique IDentifier (GUID), made up of five groups of hexadecimal characters (0-9, a-f) separated by dashes, comprising 8, 4, 4, 4, and 12 digits, respectively. A Guid value can be obtained in C# by using invoking `System.Guid.NewGuid().ToString()`, or by using an online service such as [Waste-A-GUID](http://www.wasteaguid.info/). The Module creator window will automatically generate a GUID for your module when you choose a template.
 
-* `public static List<(string, string)> GetGlobalSettings()`: this optional method returns a list of global settings that are used by the method (see below for how to define them). These settings can be changed by the user in the Preferences window accessible from the `Preferences...` menu item of the `Edit` menu; they persist even after the program closes.
+* `public static List<(string, string)> GetGlobalSettings()`: this optional method returns a list of global settings that are used by the method (see Defining parameters for how to define them). These settings can be changed by the user in the Preferences window accessible from the `Preferences...` menu item of the `Edit` menu; they persist even after the program closes.
 
     Note that in the Preferences window global settings are not grouped according to which module defined them; furthermore, if multiple modules define a global setting with the same name, then only one parameter will be shown in the Preferences window, and the same value will be provided to all modules (for example, the `Large file threshold` parameter is used by all the Load file modules).
 
@@ -86,7 +86,7 @@ Load file modules are used to make the trees read by File type modules accessibl
 
 Descriptions of the function of these methods and of their arguments are available in the comments in the template source code.
 
-The `Load` method should return a `TreeCollection` object containing the trees that were read from the file by the File type module. This can be achieved either by transforming the `treeLoader` object into a list (using its `.ToList()` method), which means that all the trees from the file will be loaded into memory and is only advisable for files with a small number of trees.
+The `Load` method should return a `TreeCollection` object containing the trees that were read from the file by the File type module. This can be achieved e.g. by transforming the `treeLoader` object into a list (using its `.ToList()` method), which means that all the trees from the file will be loaded into memory and is only advisable for files with a small number of trees.
 
 Alternatively, the trees from the `treeLoader` could be read one at a time and stored in a stream in binary format, so that the `TreeCollection` can be created using the constructor that uses a `Stream` argument. This is more suitable with large files that risk using up too much RAM if loaded directly.
 
@@ -106,13 +106,13 @@ Transformer modules are used to convert the `TreeCollection` object returned by 
 
 Descriptions of the function of these methods and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see below for more information on how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
 ## Further transformation modules
 
-Further transformation modules are used to convert alter the tree before it is plotted. In addition to the common members described above, Further transformation modules must also define the following members:
+Further transformation modules are used to alter the tree before it is plotted. In addition to the common members described above, Further transformation modules must also define the following members:
 
 * `public static bool Repeatable { get; }`
 
@@ -124,7 +124,7 @@ Further transformation modules are used to convert alter the tree before it is p
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see below for more information on how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
@@ -138,11 +138,11 @@ Coordinates modules are used to compute the coordinates for each node in the tre
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see below for more information on how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
-The `GetCoordinates` method returns a `Dictionary` associating the `Id` of every node in the tree to a `Point` corresponding to its coordinates. In addition to the nodes defined in the `tree`, the dictionary should also contain an entry for key `Modules.RootNodeId` (which is a constant equal to `"650a0ef5-5322-4511-ae86-68bd87b47ecd"`), that defines the position of the ancestor of the root node of the tree. This is useful e.g. to display the root branch for a rooted tree. The dictionary can also contain additional entries that may be used by Plot action methods to derive information about the Coordinates module that has been used.
+The `GetCoordinates` method returns a `Dictionary` associating the `Id` of every node in the tree to a `Point` corresponding to its coordinates. In addition to the nodes defined in the `tree`, the dictionary should also contain an entry for key `Modules.RootNodeId` (which is a constant equal to `"650a0ef5-5322-4511-ae86-68bd87b47ecd"`), that defines the position of the ancestor of the root node of the tree. This is useful e.g. to display the root branch for a rooted tree. The dictionary can also contain additional entries that may be used by Plot action modules to derive information about the Coordinates module that has been used.
 
 ## Plot action modules
 
@@ -156,7 +156,7 @@ Plot action modules are used to draw the actual elements of the plot. In additio
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see below for more information on how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
+The `GetParameters` method returns a list of settings that can be changed by the user and affect the behaviour of the module (see Defining parameters for how to define them). If the module does not use any of these settings, this method must still be present (and return an empty list).
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
