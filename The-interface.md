@@ -203,7 +203,7 @@ The selector within the module details can be used to switch between showing the
 
 In addition to showing details about the installed modules, the module manager can be used to temporarily load modules, to install new modules, or to uninstall them. These actions can be performed by using the entries in the "Module" menu.
 
-The "Load from source..." item temporarily loads a module from a C# source code (`.cs`) file. The module is loaded and can be used until the program is closed. The "Load..." item, also does the same thing, but loads the module from a compressed `.json.zip` module file. These module files can include a signature for the module; they can be downloaded e.g. from the [module databse repository](https://github.com/arklumpus/TreeViewer/tree/main/Modules).
+The "Load from source..." item temporarily loads a module from a C# source code (`.cs`) file. The module is loaded and can be used until the program is closed. The "Load..." item also does the same thing, but loads the module from a compressed `.json.zip` module file. These module files can include a signature for the module; they can be downloaded e.g. from the [module databse repository](https://github.com/arklumpus/TreeViewer/tree/main/Modules).
 
 The "Install..." item installs a module from a compressed `.json.zip` module file. The difference between this action and the "Load..." item is that, once it is installed, a module is reloaded every time the program starts.
 
