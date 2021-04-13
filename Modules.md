@@ -40,7 +40,7 @@ The available module types are:
 
     These modules are similar in function to Action modules, but rather than appearing as buttons in the main window, they appear as menu items. They can be invoked by the user to perform actions such as opening a file, saving the tree, exporting a PDF etc.
 
-Most of these modules are directly involved in the [Process](Process.md) used by TreeViewer to create the plot. Instead, Selection action modules, Action modules and Menu action modules, usually perform one-off actions that do not permanently alter the tree (e.g. opening a dialog window). If these modules wish to change the appearance of the plot, they do so by enabling or disabling other modules, in order to preserve the reproducibility paradigm that is at the foundation of TreeViewer.
+Most of these modules are directly involved in the [[process|The process]] used by TreeViewer to create the plot. Instead, Selection action modules, Action modules and Menu action modules, usually perform one-off actions that do not permanently alter the tree (e.g. opening a dialog window). If these modules wish to change the appearance of the plot, they do so by enabling or disabling other modules, in order to preserve the reproducibility paradigm that is at the foundation of TreeViewer.
 
 For example, the "Rooted tree style" module changes the style of the tree by changing the selected Coordinates module and enabling the _Branches_ Plot action module toghether with two instances of the _Labels_ module; this result could also be obtained by manually enabling these modules.
 
