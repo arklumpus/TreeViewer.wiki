@@ -1,5 +1,3 @@
-# Drawing a tree highlighting support values
-
 This guide will provide instructions on how to draw a phylogenetic tree highlighting the support value at each node.
 
 The tree file [`Cyanobacteria.tre`](Cyanobacteria.tre) contains an unrooted phylogeny of 60 strains of Cyanobacteria that was obtained using a maximum-likelihood approach. Some of the nodes in the tree have high support values and others have low support.
@@ -78,7 +76,7 @@ The colours of the node shapes will now change, with most nodes appearing black;
 
 This display is still not ideal, as the colours are too similar to each other; instead, we could:
 
-* Hide the shapes for nodes that have 100% support (which are the majority), to make the lower-support nodes stand up more.
+* Hide the shapes for nodes that have 100% support (which are the majority), to make the lower-support nodes stand out more.
 * "Discretise" the colour, e.g. so that nodes with a support value lower than 95% appear black and nodes with a support value between 95% and 99% appear grey.
 
 We can achieve this by changing the gradient in the Colour formatter window. Click again on the three vertical dots next to the `Fill colour` button. In the new window, first of all change the default colour: this is the colour that is used to draw the shape for nodes that do not have a `Support` value (i.e. the node that was blue in the plot). We want to hide this node shape; therefore, you should set the colour's `A` value (in the `Transparency` section of the colour picker window) to `0`.
@@ -158,4 +156,4 @@ Note that the approach described here is not the only way in which it is possibl
     2. Add another _Replace attribute_ instance that matches nodes where the Support attribute is lower than 95 and sets the `SupportColour` attribute to the value `black` (note that this will overwrite the value set by the previous module for values lower than 95).
     3. In the node shapes module, set the attribute name to `SupportColour`, the attribute type to `String` and the default colour to a transparent colour.
 
-All these alternative approaches produce essentially the same plot as the procedure described in this tutorial; depending on the situation one approach might be easier to realise than the others.
+All these alternative approaches produce essentially the same plot as the procedure described in this tutorial; depending on the situation one approach might be easier to implement than the others.
