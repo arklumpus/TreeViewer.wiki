@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Introduction]]
     * [[The interface]]
     * [[The process]]
