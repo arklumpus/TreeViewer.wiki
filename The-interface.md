@@ -63,7 +63,7 @@ For _Plot action_ modules, this determines the order in which the plot elements 
 
 The panel at the top-center of the window contains buttons that can be used to activate the _Action_ modules. These modules can do all sorts of things, e.g. changing the plot actions to show the tree in a "Rectangular" or "Circular" style, reading a tree from the system's clipboard, or searching for nodes with specific attributes.
 
-Some of these actions are available even when no tree has been opened (e.g. the "Paste tree" button works in this case), while other require a tree to have been opened (e.g. the "Rooted style" button does nothing if a tree has not been opened).
+Some of these actions are available even when no tree has been opened (e.g. the "Paste tree" button works in this case), while others require a tree to have been opened (e.g. the "Rooted style" button does nothing if a tree has not been opened).
 
 ## The "Selection" panel
 
