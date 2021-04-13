@@ -1,5 +1,3 @@
-# The interface
-
 The interface of TreeViewer is designed with three kinds of end-users in mind:
 
 * First time users, who should be able to produce a reasonably good-looking plot by just clicking a few buttons in an intuitive way.
