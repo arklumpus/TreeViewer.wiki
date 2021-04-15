@@ -828,7 +828,7 @@ public static Point[] PlotAction(TreeNode tree, Dictionary<string, object> param
         if (node.Attributes.TryGetValue(Fill.AttributeName, out fillAttributeObject))
         {
             // Check that the attribute is actually defined.
-            if (weightAttributeObject != null)
+            if (fillAttributeObject!= null)
             {
                 // Format the attribute using the formatter. The formatter returns Colour?, i.e. either a
                 // Colour or a null. The null-coalescing operator ?? is used here to return either the
