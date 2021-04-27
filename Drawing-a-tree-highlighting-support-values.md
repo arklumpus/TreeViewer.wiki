@@ -106,7 +106,7 @@ Click `OK` to close the Colour formatter window. In the tree plot, now most node
 
 ## Collapsing nodes with low support
 
-Finally, some nodes in this tree have a _very_ low support value (e.g. lower than 70%); it might be misleading to show these nodes in the tree, as there is very few evidence for their existence in the data. Instead, we can transform these nodes into "polytomies", highlighting the uncertainty surrounding them. This can be achieved using the _Polytomise node_ module.
+Now, some nodes in this tree have a _very_ low support value (e.g. lower than 70%); it might be misleading to show these nodes in the tree, as there is very few evidence for their existence in the data. Instead, we can transform these nodes into "polytomies", highlighting the uncertainty surrounding them. This can be achieved using the _Polytomise node_ module.
 
 An individual node can be transformed into a polytomy by using the corresponding button in the selection actions; however, we wish to transform into polytomies all nodes with a support value lower than 70%, without having to select them one at a time. To do this, first add a new Further transformation module and select the _Polytomise node_ module. Then, expand the options for the new module and change the `Mode` to `Attribute match`. This will allow us to transform into polytomies all the nodes that satisfy a certain criterion.
 
@@ -118,7 +118,47 @@ The tree will be updated and the nodes with low support values will be transform
     <img src="Cyanobacteria_support_collapsed.svg" height="500" />
 </p>
 
-In this new tree, nodes with support values lower than 70% have been collapsed, nodes with a support value between 70% and 95% are marked in black, and nodes with a support value between 95% and 99% are marked in grey. You can now save the tree file or the plot as a PDF or SVG file using the items from the `File` menu. You can also download the [`Cyanobacteria.tbi`](Cyanobacteria.tbi) tree file, which contains the tree along with all the modules.
+In this new tree, nodes with support values lower than 70% have been collapsed, nodes with a support value between 70% and 95% are marked in black, and nodes with a support value between 95% and 99% are marked in grey.
+
+## Adding a legend
+
+Finally, it would be nice to add a legend to the tree, highlighting the meaning of the circles on the nodes. We can do this using the _Legend_ module.
+
+To add a legend, add a new Plot action module, and select the _Legend_ module. A legend will appear at the bottom of the tree, with a red circle, a blue square and a green star. Expand the options of this module, and click on the `Edit` button for the `Markdown source` parameter. In the Markdown editor window, enter the following Markdown code:
+
+```Markdown
+### **Legend**
+
+![](circle://8,black) 70% &leq; _BS_ &lt; 95% \
+![](circle://8,#808080) 95% &leq; _BS_ &leq; 99% \
+![](circle://8,white,1,black) _BS_ &gt; 99%
+
+_BS_: ultrafast bootstrap support
+```
+
+The preview of the Markdown code will show a preview of how this code will be rendered. You can learn more about Markdown at the [CommonMark website](https://commonmark.org/). Notable things about the code you just entered are:
+
+* `&leq;`, `&lt;` and `&gt;` are [HTML entity codes](https://dev.w3.org/html5/html-author/charref) encoding for the &leq;, &lt; and &gt; symbols, respectively.
+
+* `![](circle://8,black)` and the other similar parts are "special" images supported by TreeViewer to easily draw symbols; see the [readme for the _Legend_ module](https://github.com/arklumpus/TreeViewer/blob/main/Modules/06888353-e930-4d08-ab24-5727bced8cd6/Readme.pdf) for more information about these.
+
+Close the Markdown editor window by click on the `OK` button. The legend will update to reflect the new code that you entered.
+
+We now need to choose the position the legend; the bottom-left part of the tree looks quite empty, thus it would be a good idea to put it there, rather than at the bottom of the tree. To do this, in the options for the _Legend_ module, select `Bottom-left` for both the `Anchor` and the `Alignment` options.
+
+This works because the value selected for the `Anchor` corresponds to a point on the plot (i.e. the bottom-left corner of the tree plot), while the value selected for the `Alignment` corresponds to a point on the legend (i.e. the bottom-left corner of the legend). The module then causes these two points to coincide (i.e. the bottom-left corner of the legend is placed at the bottom-left corner of the plot). By combining different values for the `Alignment` and the `Anchor`, it is possible to display the legend at various positions around the tree.
+
+The `Position` parameter can also be used to manually fine-tune the position of the legend. For now, set both `X` and `Y` to `0`.
+
+Finally, you can increase the `Font size` to make the legend more legible. For example, set this to `25` (note how the coloured symbols also increase in size). However, this will cause the legend to overflow the available horizontal space, thus some of the text will flow to a new line. To prevent this, you should also increase the `Width` of the legend to `400`.
+
+The finished tree should look like this:
+
+<p align="center">
+    <img src="Cyanobacteria_support_legend.svg" height="500" />
+</p>
+
+You can now save the tree file or the plot as a PDF or SVG file using the items from the `File` menu. You can also download the [`Cyanobacteria.tbi`](Cyanobacteria.tbi) tree file, which contains the tree along with all the modules.
 
 ## Alternative approaches
 
