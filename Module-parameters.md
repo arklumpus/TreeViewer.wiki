@@ -256,6 +256,38 @@ Groups are specified by the `Group` keyword. They are not _actually_ parameters,
 
 <br />
 
+## Expander
+
+**Syntax**
+
+```CSharp
+"Expander:<count>"
+```
+
+Expanders are specified by the `Expander` keyword. They behave just like [groups](#group), but are instead displayed using an expander control that can be opened and closed. The value after the colon corresponds to the number of controls that belong in the expander.
+
+**Example**
+
+```CSharp
+("Test expander", "Expander:3"),
+("Test label 1", "Label:"),
+("Test label 2", "Label:[\"Center\",\"Bold\"]"),
+("Test label 3", "Label:[\"Right\",\"Italic\",\"#0072B2\"]"),
+("Long label which will be outside of the expander.", "Label:[\"Left\",\"BoldItalic\"]")
+```
+
+Closed:
+<p>
+    <img src="Parameter_Expander_closed.png" height=70>
+</p>
+
+Open:
+<p>
+    <img src="Parameter_Expander_open.png" height=175>
+</p>
+
+<br />
+
 ## Drop-down list (combo box)
 
 **Syntax**
@@ -937,6 +969,78 @@ public static void Transform(ref TreeNode tree, Dictionary<string, object> param
 
 <p>
     <img src="Parameter_SourceCode.png" height=35>
+</p>
+
+<br />
+
+## Markdown
+
+**Syntax**
+
+```CSharp
+"Markdown:<default Markdown source>"
+```
+
+**Value type**
+```CSharp
+string
+```
+
+Markdown code is specified by the `Markdown` keyword; the default value is the code to use. The control is shown as a button on which the user can click to open a Markdown source editor window.
+
+The Markdown source code that has been entered by the user is returned as a `string`. It can then be rendered using a `VectSharp.Markdown.MarkdownRenderer` object; this should be obtained by invoking the `MarkdownUtils.GetMarkdownRenderer(InstanceStateData stateData)` method, as this will ensure that the renderer is properly initialised. Furthermore, a `MarkdownRenderer` obtained in this way will also be able to parse "special" image addresses (e.g. `circle://` or `attachment://`); see the [readme for the _Legend_ module](https://github.com/arklumpus/TreeViewer/blob/main/Modules/06888353-e930-4d08-ab24-5727bced8cd6/Readme.pdf) for more information about these special images.
+
+This is how the _Legend_ Plot action module renders the Markdown code entered by the user.
+
+```CSharp
+public static List<(string, string)> GetParameters(TreeNode tree)
+{
+    return new List<(string, string)>()
+    {
+        // Request an InstanceStateData object (this will be necessary to obtain the MarkdownRenderer).
+        ( "StateData", "InstanceStateData:" ),
+
+        // Declare the Markdown code parameter. Note that the default source code does not need to be
+        // serialized.
+        ( "Markdown source:", "Markdown:### **Legend**\n\n* ![](circle://8,#CC79A7) Red circle\n* ![](square://8,#0072B2) Blue square\n* ![](star://8,#009E73) Green star" ),
+
+        // ...
+    };
+}
+
+// ...
+
+public static Point[] PlotAction(TreeNode tree, Dictionary<string, object> parameterValues, Dictionary<string, Point> coordinates, Graphics graphics)
+{
+    // Get the InstanceStateData object.
+    InstanceStateData stateData = (InstanceStateData)parameterValues["StateData"];
+
+    // Get the Markdown source that the user has entered.
+    string text = (string)parameterValues["Markdown source:"];
+
+    // Get the MarkdownRenderer object.
+    MarkdownRenderer renderer = MarkdownUtils.GetMarkdownRenderer(stateData);
+
+    // Render the Markdown source to a Page object.
+    Page pag = renderer.RenderSinglePage(text, width, out _);
+
+    // ...
+
+    // Draw the rendered Markdown page on the tree plot.
+    graphics.DrawGraphics(x, y, pag.Graphics);
+
+    // ...
+}
+```
+
+**Example**
+
+```CSharp
+("Test Markdown:", "Markdown:# Markdown header\n\nMarkdown text")
+```
+
+<p>
+    <img src="Parameter_Markdown.png" height=35>
 </p>
 
 <br />
