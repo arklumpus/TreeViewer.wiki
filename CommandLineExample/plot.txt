@@ -1,0 +1,110 @@
+open BchH_ChlH.tre
+y
+
+attachment add BchH_ChlH.data
+BchH_ChlH
+y
+y
+update
+
+module enable Parse node states
+option select Data file
+option set BchH_ChlH
+option select Use first row as header
+option set true
+update
+
+module enable Replace attribute
+option select #1
+option set Name
+option select #3
+option set source_
+option select #8
+option set BitScore
+option select #9
+option set Number
+option select #10
+option set 3000
+update
+
+module enable Propagate attribute
+option select Attribute
+option set BitScore
+update
+
+module enable Branch score style
+BitScore
+0
+1000
+10
+Viridis
+update
+
+module enable Replace attribute
+option select #1
+option set Name
+option select #3
+option set source_
+option select #8
+option set Query
+option select #9
+option set Number
+option select #10
+option set 150
+update
+
+attachment add orthologs.txt
+orthologs
+y
+y
+update
+
+module enable f71a5e60-5e40-4a5e-9795-e5259fb283ab
+option select Taxon list
+option set orthologs
+option select Attribute
+option set Ortholog
+option select Attribute type
+option set Number
+option select New value
+option set 50
+update
+
+module enable Node shapes
+option select Size
+option set 0
+option set attribute number Ortholog
+option select Auto fill colour by node
+option set false
+option select Stroke thickness
+option set 3
+option select Stroke colour
+option set #FFFFFF
+option select Fill colour
+option set #D55E00
+
+module enable Node shapes
+option select Size
+option set 0
+option set attribute number Query
+option select Auto fill colour by node
+option set false
+option select Stroke thickness
+option set 10
+option select Stroke colour
+option set #FFFFFF
+
+module select Legend
+option select Markdown source
+option set source legend.md
+option select Anchor
+option set Bottom-right
+option select Alignment
+option set Bottom-right
+option select Position
+option set 0, 0
+
+binary modules loaded BchH_ChlH.tbi
+y
+y
+pdf BchH_ChlH.pdf
