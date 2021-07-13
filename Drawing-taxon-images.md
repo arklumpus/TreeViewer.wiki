@@ -1,5 +1,3 @@
-# Drawing taxon images
-
 This guide will provide instructions on how to draw a phylogenetic tree that includes images that give the reader an idea of what is represented in the tree.
 
 The tree file [`Fish.tre`](Fish.tre) contains a phylogenetic tree of 10 species of fishes from the order Cyprinodontiformes, adapted from [Rabosky et al. (2018)](https://doi.org/10.1038/s41586-018-0273-1). This is a clock-like tree, i.e. it is rooted and the branch lengths are expressed in units of millions of years ago (Mya).
