@@ -10,7 +10,7 @@ When the tree file is opened in TreeViewer, it should look similar to the follow
 
 ## Adding images to the tree
 
-We would like to add some pictures of the fish species that are included in this tree, so that the reader can get an idea of what they look like. The [`Fishes.zip`](FishExample/Fishes.zip) file contains 10 SVG files (one for each species):
+We would like to add some pictures of the fish species that are included in this tree, so that the reader can get an idea of what they look like. The [`Fish.zip`](FishExample/Fish.zip) file contains 10 SVG files (one for each species):
 
 <p align="center">
     <img src="FishExample/Aphaniops_dispar.svg" height="150" />
