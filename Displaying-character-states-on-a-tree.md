@@ -1,5 +1,3 @@
-# Displaying character states on a tree
-
 This guide will provide instructions on how to draw a phylogenetic tree displaying character states together with the tree topology.
 
 The tree file [`Bacteria.tre`](Bacteria.tre) contains a rooted tree with 166 bacterial strains. The tree was created mainly based on the NCBI taxonomy, so the topology might not be particularly accurate; this is OK for this example, because we are only interesting in showing the distribution of some features in the tree, without the pretense of providing an accurate bacterial tree of life. The root of the tree is also placed rather arbitrarily.
