@@ -26,7 +26,7 @@ The tree should now look similar to the following image:
 
 ## Adding the character state data
 
-A tree file only contains the phylogenetic relationships between the various taxa, and does not include information about additional character state data. This information can be included by adding an "Attachment" to the tree. The file [`Bacteria_Data.tsv`](Bacteria_Data.tsv) contains a table that specifies, for each bacterial strain in the tree:
+A tree file only contains the phylogenetic relationships between the various taxa, and does not include information about additional character state data. This information can be included by adding an "Attachment" to the tree. The file [`Bacteria_data.tsv`](Bacteria_data.tsv) contains a table that specifies, for each bacterial strain in the tree:
 
 * The kind of photosynthetic reaction centre that the bacterium has; this character has 4 possible states:
     * `N`, if the bacterium does not have any photosynthetic reaction centre genes.
