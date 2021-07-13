@@ -1,5 +1,3 @@
-# Working with large trees from the command-line interface
-
 This guide will show how to use the command-line interface to work with a very large phylogenetic tree. The goal of this tutorial is to perform an analysis similar to the one presented in another example ([[Displaying BLAST scores]]), but on a much larger scale. If you have not already done so, please have a look at that example to get an idea of what we are going to do here.
 
 The tree file [`BchH_ChlH.tre`](CommandLineExample/BchH_ChlH.tre) contains an unrooted neighbour-joining tree constructed from `21235` sequences. Of these:
