@@ -1,5 +1,3 @@
-# Displaying BLAST scores
-
 TreeViewer can be used to display BLAST scores on a phylogenetic tree. This can be useful to contextualise the results of a BLAST search and assess whether the search results are true orthologs of the query sequence or not.
 
 This example will show how to display BLAST scores on a tree containing the results of a BLAST search for sequence homologs of the _hpnP_ gene. The _hpnP_ gene encodes a C-2 hopanoid methylase that is involved in the production of 2-methylhopanoids in various groups of bacteria (in particular, in some cyanobacteria). Another interesting feature of this gene is that it has a closely related (but uncharacterised) homolog, which often turns up in BLAST searches; since matches for this homolog can have an e-value lower than 10-150 and a score higher than 400, it is sometimes difficult to distinguish between them and actual _hpnP_ orthologs by just looking at the BLAST results. However, combining a phylogeny of the sequences with their BLAST scores can significantly help to determine whether a match is a “true ortholog” or just a false positive.
