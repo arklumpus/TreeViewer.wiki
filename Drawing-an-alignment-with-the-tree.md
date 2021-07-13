@@ -1,5 +1,3 @@
-# Drawing an alignment with the tree
-
 This guide will provide instructions on how to draw a phylogenetic tree that includes a sequence alignment of the same sequences that were used to build the tree. Including an alignment and a phylogenetic tree in a single plot can be useful to highlight sequence features that the tree alone cannot convey effectively, such as amino acids in the active site of an enzyme, or particularly relevant indels.
 
 Consider for example the case of the _sepJ_ gene, which encodes a protein that is important for multicellularity in cyanobacteria. This protein contains three main domains: a coiled-coil motif at the N-terminus (CC), a permease domain at the C-terminus (P) and a central linker (L) domain between the two. However, not all cyanobacteria are multicellular and, accordingly, some of them possess this gene, others possess a "shortened" version without the L domain, and others only have a distant homolog, which is an uncharacterised drug/metabolite exporter (_DME_) and only encodes the P domain.
