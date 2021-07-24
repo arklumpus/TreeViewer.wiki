@@ -160,6 +160,14 @@ The finished tree should look like this:
 
 You can now save the tree file or the plot as a PDF or SVG file using the items from the `File` menu. You can also download the [`Cyanobacteria.tbi`](Cyanobacteria.tbi) tree file, which contains the tree along with all the modules.
 
+## Tips
+
+* If the tree contains multiple support values (e.g. in Newick format it looks something like `... (A,B)77/87/99 ...`), each support value will be stored in a separate attribute: the first one (in this case `77`) will be in the `Support` attribute, the next one in the `Support2` and so on (so, in this case `Support2` would be set to `87` and `Support3` to `99`). You can then follow the steps in this tutorial to highlight the different support values.
+
+    * You may also highlight all support values at once: to do this, add multiple instances of the _Node shapes_ module, each showing a different attribute, and change the `Position` so that they do not overlap.
+
+    * Similarly, you could use multiple instances of the _Labels_ module to show a separate label for each support value.
+
 ## Alternative approaches
 
 Note that the approach described here is not the only way in which it is possible to obtain a result like this. Alternatives could be:
