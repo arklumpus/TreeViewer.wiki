@@ -6,6 +6,8 @@
 
 This Wiki contains general information on how to use TreeViewer, a few examples, and instructions on how to contribute to the program by creating new modules.
 
+Download the latest release of TreeViewer for your operating system from [the program's website](https://treeviewer.org).
+
 * [[Introduction]]
     * [[The interface]]
     * [[The process]]
