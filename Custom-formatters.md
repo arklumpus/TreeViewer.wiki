@@ -1,3 +1,5 @@
+![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
+
 Custom formatters are implemented as static methods that accept a single argument of type `object` and return a value of the appropriate type  - `string` for a String formatter, `double?` for a Number formatter and `Colour?` for a Colour formatter.
 
 ## String formatters
