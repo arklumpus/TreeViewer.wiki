@@ -1,3 +1,5 @@
+![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
+
 The modular and scriptable nature of TreeViewer makes it particularly suitable for users who are comfortable with writing code. Custom scripts can be used to add all sorts of elements to TreeViewer plots, without tying users to the developers' expectations of how they should use the program.
 
 Just like TreeViewer itself, custom scripts and modules for the program are developed using the [C# programming language](https://docs.microsoft.com/en-us/dotnet/csharp/). You can find a series of videos describing C# [here](https://channel9.msdn.com/Series/CSharp-101/).
