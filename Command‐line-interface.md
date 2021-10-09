@@ -1,3 +1,5 @@
+![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
+
 In addition to the graphical user interface, TreeViewer also features a command-line interface that can be used to perform administrative tasks (e.g. installing or uninstalling modules) or to plot trees.
 
 This command-line interface consists of command-line options for the `TreeViewer` executable and of the `TreeViewerCommandLine` program, which provides an interactive command-line interface for creating tree plots and editing module parameters.
