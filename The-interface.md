@@ -1,3 +1,5 @@
+![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials should still be relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
+
 The interface of TreeViewer is designed with three kinds of end-users in mind:
 
 * First time users, who should be able to produce a reasonably good-looking plot by just clicking a few buttons in an intuitive way.
