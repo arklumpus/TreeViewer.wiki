@@ -1,3 +1,5 @@
+![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
+
 This guide will provide instructions on how to draw a phylogenetic tree highlighting the support value at each node.
 
 The tree file [`Cyanobacteria.tre`](Cyanobacteria.tre) contains an unrooted phylogeny of 60 strains of Cyanobacteria that was obtained using a maximum-likelihood approach. Some of the nodes in the tree have high support values and others have low support.
