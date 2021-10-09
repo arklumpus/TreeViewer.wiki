@@ -1,3 +1,5 @@
+![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
+
 Custom scripts are used to perform complex actions, either as Further transformations, or as Plot actions. Custom scripts can be added to the plot as any other module, using the _Custom script_ modules. These have two parameters: one is a brief description of the script (which has no actual effect), and the other is the source code of the custom script.
 
 ## Custom further transformations
