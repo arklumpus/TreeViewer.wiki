@@ -1,6 +1,4 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
-Transformer modules, Further transformation modules, Coordinates module and Plot action modules can define a list of module parameters that can be changed by the user to affect how the module behaves. For example these can be the colour of the labels on the tree, or the thickness of the branches. These parameters are defined in the `GetParameters` method, and can be changed by the user in the panel at the left of the main window.
+_Transformer_ modules, _Further transformation_ modules, _Coordinates_ module and _Plot action_ modules can define a list of module parameters that can be changed by the user to affect how the module behaves. For example these can be the colour of the labels on the tree, or the thickness of the branches. These parameters are defined in the `GetParameters` method, and can be changed by the user in the panel at the left of the main window.
 
 The value of the parameters can be retrieved from within the other methods of the module that have a `Dictionary<string, object> parameterValues` argument, which stores the current value for each parameter. The key to be used corresponds to the name of the parameter (i.e. the text of the control label), but the parameter value (which is returned by the dictionary as an `object`) needs to be cast back to the correct type.
 
@@ -567,7 +565,7 @@ For example, an increment of `100.123` would result in a default format string o
 TreeViewer.NumberFormatterOptions
 ```
 
-The `NumericUpDownByNode` keyword identifies a numeric spin box that provides a default value that can be overridden by a specific attribute on the nodes. The user can change the settings of the formatter by clicking on the three vertical dots next to the box.
+The `NumericUpDownByNode` keyword identifies a numeric spin box that provides a default value that can be overridden by a specific attribute on the nodes. The user can change the settings of the formatter by clicking on the wrench button next to the box.
 
 The default value is the initial value of the box. Additional settings are:
 * `<minimum>`: the minimum value.
@@ -806,7 +804,7 @@ Colour picker buttons are specified by the `Colour` keyword; the default value i
 VectSharp.Colour
 ```
 
-The `ColourByNode` keyword specifies a colour control that provides a default value that can be overridden by a specific attribute on the nodes. The user can change the settings of the formatter by clicking on the three vertical dots next to the box.
+The `ColourByNode` keyword specifies a colour control that provides a default value that can be overridden by a specific attribute on the nodes. The user can change the settings of the formatter by clicking on the wrench button next to the box.
 
 The additional settings are:
 * `<default source code>`: the source code of the attribute formatter. The default source code for a string-to-colour formatter can be obtained using `Modules.DefaultAttributeConvertersToColour[0]` and the code for a number-to-colour formatter can be obtained using `Modules.DefaultAttributeConvertersToColour[1]`. Note that to include this in the JSON array, you may have to serialize it using `System.Text.Json.JsonSerializer.Serialize(Modules.DefaultAttributeConvertersToColour[0])`.

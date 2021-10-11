@@ -1,5 +1,3 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
 TreeViewer automatically generates documentation for modules, including the module name, author, version and description, as well as a list of all the parameters defined in the module.
 
 It is possible to customise this documentation, adding e.g. more detailed descriptions for the module parameters or examples by using XML comments.
@@ -14,6 +12,7 @@ using System.Collections.Generic;
 using PhyloTree;
 using TreeViewer;
 using VectSharp;
+using System.Runtime.InteropServices;
 
 namespace @NamespaceHere
 {
@@ -39,6 +38,53 @@ namespace @NamespaceHere
         public const ModuleTypes ModuleType = ModuleTypes.Plotting;
 
         public const string Id = "@GuidHere";
+
+        private static string Icon16Base64 = "iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAAB2AAAAdgAUeEWlIAAAFHSURBVDhPY2RAA0VFRf+hTKygr68PQw8KIGQAOmAhRgNJhmJTjM8AosOAoN/xAZJcAAJuDevEdjUEvYJysRqA00XuVWslvWo3TIVyCQImKA0HzEzMEUCHhRmnzWSFCqGAzsitDVAmGICd4V230ZvhH6MOiP2fkSEeSGr+Z/w/mekf09N/DP//cPz9u2B9e9BbqOZ6IG4sX+4NNgjsgq9MfHv/Mf0TBGpqA2kGiTH+Z8z9z/gvk4nx/ymQZpAYENQDNYIsBRkCBmADDjQ4/tjeFFABNADZ73//MP8z29occBjEQXc6jI8SBoz/GG2B1Eegxw4BaWbmP6xWYAkIgNnOgOwKuAG+DZs1gBp//mVmMNnW5OfAyMCYzsT4zxcqDQZAW//DMFQIAYAGyDk07GeBcsHAu2GLEpQJ1gxlggFWQ/AB7AYwMAAAcQ2Fj94R5YcAAAAASUVORK5CYII=";
+        private static string Icon24Base64 = "iVBORw0KGgoAAAANSUhEUgAAABgAAAAYCAYAAADgdz34AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAACxEAAAsRAX9kX5EAAAHUSURBVEhL1ZM9SAJRHMDfO7XagqAvqiXaipaaCqIgkLogh7CMGqvdRUOFowySwjWKppbAFpO0paFJaGhtCtoq3YKCyPT1f/ee1314d3rV0A+O/wfc//thZEIwGCRctSWZTJrGMaWRBFYIXP4Z2KpSR63rsNyBVYIfj9AuQL0JrCr8BOFiVm1+Y4Sm/LgDO+wS1NXdyPqhh6uOsXwHHZ1dq17pfICbjrBMAD0uCWXs56YjTBPMbObaQUxhQhaZxxmmCbDrg1buhjaGvbHMIPM2jrxpuVpXaQ9j1CN7GTRoN1PRHXyPTEWIIJwvFp7it0cbJe5CiUB2MnQqXnNTQTml6VCqtcnTfACeAHfVokww2S8+F2K64BKIMHy7kITqCsqIrhL+l1x8fhnqWwPzjXk1POAKmbjc8oXVwTlhCNxCJTO/Mewgt+07BkFHoucsu+PLc12BV6+gtw0JROmiH8Qo1WF+ryAqVIfO4JqI5nUSZlerR9UuuF9G8wNFjKYjBOM4qDdlF1pxV1AfIegE7F4Y0bi6C9Xs9Si7cMumCriQBVhkQrXIeziAIXoARBDom1CPSaleDSR+B6EZlYxXSrWJkfQYNw3MRjNzXJXhgQyY+f8jCH0Bcv6odgXoqPQAAAAASUVORK5CYII=";
+        private static string Icon32Base64 = "iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsIAAA7CARUoSoAAAAHySURBVFhH5Za/SsRAEMbvxMLCwkawsFDwAbze4uxECwst9AEsBAuNiljIeVwlarDwHawFFQtLS0HfwMZCsLGwsBDO70smR/7sbubCHgj+4GOyu0lmZ3Z2k3qthCAIjmFacas/wjAsff+QWBeVnHsDGehS0vSOJgMDpa6NTrOeVfA2garFqtkF0QQVExhMnfDFmpdr78ujzoCWfmtFswvaYv82A1sCLf04Ty+T+iBaPLpekEsjVc8J1UNwPgLzCk3fdZa/o05PaDPA6CfEekU7gZWc9UbpEiD9wzAf0Bj0BY37XAZNBpoQnZNRyOsy9DKASLdgduNWBjpPJkA+RXnOkZlLuVbTy4A8vAEx5VMppZ0TttPj3CGbNucn67fO8yGzBHjJA0wDuok6yrmHGniOtgCc8xPdsyasRShLcgoxwjw/0CEcn8VNMxI9vyWtg6sloy9rEUpK3+JWgXeF8yhqOHZmwToBZGAWZiZuFZjE+Jxc2+DfUfIljbIQX2ZxbcP0ocP9fyE2wXoo5aN3ZcE1gTWxLxALbYcWemInWBVrIh19gjELxsKQ9D9DjHofzll0ERjjNu1Ae9A8xh7ZnyBRun5O20lGrMDJNuQ88TDehDiJDJhA11Zw7Oe4NP2jccBx3idNZw1UwbT2eaw74j9Sq/0C/Em1T70ILNwAAAAASUVORK5CYII=";
+
+        public static Page GetIcon(double scaling)
+        {
+            byte[] bytes;
+
+            if (scaling <= 1)
+            {
+
+                bytes = Convert.FromBase64String(Icon16Base64);
+            }
+            else if (scaling <= 1.5)
+            {
+                bytes = Convert.FromBase64String(Icon24Base64);
+            }
+            else
+            {
+                bytes = Convert.FromBase64String(Icon32Base64);
+            }
+
+            IntPtr imagePtr = Marshal.AllocHGlobal(bytes.Length);
+            Marshal.Copy(bytes, 0, imagePtr, bytes.Length);
+
+            RasterImage icon;
+
+            try
+            {
+                icon = new VectSharp.MuPDFUtils.RasterImageStream(imagePtr, bytes.Length, MuPDFCore.InputFileTypes.PNG);
+            }
+            catch (Exception ex)
+            {
+                throw ex.InnerException;
+            }
+            finally
+            {
+                Marshal.FreeHGlobal(imagePtr);
+            }
+
+            Page pag = new Page(16, 16);
+            pag.Graphics.DrawRasterImage(0, 0, 16, 16, icon);
+
+            return pag;
+        }
+
 
         public static List<(string, string)> GetGlobalSettings()
         {
@@ -96,9 +142,7 @@ TreeViewer will search the XML document for some predefined elements, and if the
 The Markdown code generated as the manual for the module code above is:
 
 ```Markdown
-# A name for your module.
-
-<img src="data:image/png;base64,..." height="210" align="right"/>
+# <img src="data:image/svg+xml;base64,..." height="52.706" /> A name for your module.
 
 ### _Version 1.0.0, by Your name_
 
@@ -121,11 +165,9 @@ The Markdown code generated as the manual for the module code above is:
  more detail how the module works or provide examples.
 ```
 
-Note that the Markdown source contains the module type logo encoded as a base64 image. This produces the following module manual:
+Note that the Markdown source contains the module icon encoded as a base64 image. This produces the following module manual:
 
-># A name for your module.
->
-><img src="https://raw.githubusercontent.com/arklumpus/TreeViewer/main/Icons/Templates/PlotActionTemplate.svg" height="210" align="right"/>
+># <img src="https://github.com/arklumpus/TreeViewer/raw/main/src/TreeViewer/Assets/PlotActions-32.png" height="52.706" /> A name for your module.
 >
 >### _Version 1.0.0, by Your name_
 >
@@ -136,16 +178,14 @@ Note that the Markdown source contains the module type logo encoded as a base64 
 >**Module ID**: `@GuidHere`
 >
 >
-> The summary is a brief description of what the module does, which complements the module's
-> `HelpText`.
+>The summary is a brief description of what the module does, which complements the module's
+>`HelpText`.
 >
-> This text will be shown at the beginning of the manual, just after the module author, version
-> and help text.
-> 
+>This text will be shown at the beginning of the manual, just after the module author, version
+>and help text.
 >
->
-> The description of the module appears at the bottom of the module's manual and can describe in
-> more detail how the module works or provide examples.
+>The description of the module appears at the bottom of the module's manual and can describe in
+>more detail how the module works or provide examples.
  
 
 The elements that can be defined in XML comments are the following:
@@ -167,7 +207,7 @@ The elements that can be defined in XML comments are the following:
 
     The inner content of the `param` element contains the description of the parameter, which is placed after the parameter name, default value and possible values. If you do not like the way the default value and possible values are shown by default, you can set the `default` attribute and the `value-header` attribute so that these are not shown, and use the content of the `param` element to describe this information in a more suitable way.
 
-If you wish to include images in the manual, you should embed them as base64 encoded elements. You can do include the base64 encoding of a file using the items from the `Edit` menu of the Module Creator window
+If you wish to include images in the manual, you should embed them as base64 encoded elements. You can include the base64 encoding of a file using the buttons in the ribbon tab of the Module Creator window
 
 Note that if you wish to include HTML elements in the documentation (currently, the only supported elements are the `<a>` element to create links, the `<img>` element to include images, and the `<p>` element to provide alignment information for images), you need to place the whole contents of the documentation element in a _CDATA section_. For example:
 

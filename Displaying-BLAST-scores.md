@@ -1,8 +1,6 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
 TreeViewer can be used to display BLAST scores on a phylogenetic tree. This can be useful to contextualise the results of a BLAST search and assess whether the search results are true orthologs of the query sequence or not.
 
-This example will show how to display BLAST scores on a tree containing the results of a BLAST search for sequence homologs of the _hpnP_ gene. The _hpnP_ gene encodes a C-2 hopanoid methylase that is involved in the production of 2-methylhopanoids in various groups of bacteria (in particular, in some cyanobacteria). Another interesting feature of this gene is that it has a closely related (but uncharacterised) homolog, which often turns up in BLAST searches; since matches for this homolog can have an e-value lower than 10-150 and a score higher than 400, it is sometimes difficult to distinguish between them and actual _hpnP_ orthologs by just looking at the BLAST results. However, combining a phylogeny of the sequences with their BLAST scores can significantly help to determine whether a match is a “true ortholog” or just a false positive.
+This example will show how to display BLAST scores on a tree containing the results of a BLAST search for sequence homologs of the _hpnP_ gene. The _hpnP_ gene encodes a C-2 hopanoid methylase that is involved in the production of 2-methylhopanoids in various groups of bacteria (in particular, in some cyanobacteria). Another interesting feature of this gene is that it has a closely related (but uncharacterised) homolog, which often turns up in BLAST searches; since matches for this homolog can have an e-value lower than 10<sup>-150</sup> and a score higher than 400, it is sometimes difficult to distinguish between them and actual _hpnP_ orthologs by just looking at the BLAST results. However, combining a phylogeny of the sequences with their BLAST scores can significantly help to determine whether a match is a “true ortholog” or just a false positive.
 
 ## Performing the BLAST search
 
@@ -19,7 +17,7 @@ Once the BLAST search finishes, the usual interface showing the best 100 matchin
     <img src="BLASTExample/Blast3.svg" height="300" />
 </p>
 
-The resulting tree file (also available [here](BLASTExample/tree.asn)) can be opened and inspected in TreeViewer; clicking on a tip label will show the many attributes associated with that tip, such as the accession number, organism name and more. The tree (as drawn by default by TreeViewer) should look similar to the following image:
+The resulting tree file (also available [here](BLASTExample/tree.asn)) can be opened and inspected in TreeViewer; clicking on a tip label will open the selection panel and, if you click on the "tag" button, you will see the many attributes associated with that tip, such as the accession number, organism name and more. The tree (as drawn by default by TreeViewer) should look similar to the following image:
 
 <p align="center">
     <img src="BLASTExample/Tree1.svg " height="500" />
@@ -61,20 +59,20 @@ Each row contains:
 * The bit score
 * The percentage of "positives" (i.e. amino acids that are identical between the query and the subject or have similar chemical properties)
 
-This list of fields can be obtained by downloading the `Hit Table (text)` file. The CSV file can be added to the tree as an "Attachment" by clicking on the `+` button and selecting the file. To associate the information to the tips of the tree, the _Parse node states_ module can be used.
+This list of fields can be obtained by downloading the `Hit Table (text)` file. The CSV file can be added to the tree as an "Attachment" by clicking on the `Add attachment` button in the `Attachments` tab and selecting the file. To associate the information to the tips of the tree, the _Parse node states_ module can be used.
 
-Enable this module by clicking on the `+` button in the Further transformations, then select the module. Open the options for the new module and set the value of the `Data file` parameter to the attachment containing the CSV file. Then, change the `Separator` to a comma `,` (which is what is used in the file). Since the table does not have a header row, the `Column header(s)` need to be specified manually, therefore you should enter the following in the text box:
+To enable enable this module, click on the `Further transformations` button in the `Modules` tab (which opens the modules panel) and then on the `Add module` button, finally select the module. Open the options for the new module and set the value of the `Data file` parameter to the attachment containing the CSV file. Then, change the `Separator` to a comma `,` (which is what is used in the file). Since the table does not have a header row, the `Column header(s)` need to be specified manually, therefore you should enter the following in the text box:
 
 ```
 query acc.ver, subject acc.ver, % identity, alignment length, mismatches, gap opens, q. start, q. end, s. start, s. end, evalue, bit score, % positives
 ```
 
-Finally, the `Match column` should be set to `2` (i.e. the column in the data file that contains the accession number of the subject sequences) and, correspondingly, the `Match attribute` should be set to `accession-nbr` (this attribute was included in the ASN tree file that we downloaded). You can now click on the `Preview` button to check that everything is OK; then, click on `Apply`. If you click on a tip of the tree you should now see that the new attributes have been added; in particular, you should see that there is a `bit score` attribute (if the scroll bar for the Attributes does not appear automatically, you may have to resize the window to show it).
+Finally, the `Match column` should be set to `2` (i.e. the column in the data file that contains the accession number of the subject sequences) and, correspondingly, the `Match attribute` should be set to `accession-nbr` (this attribute was included in the ASN tree file that we downloaded). You can now click on the `Preview` button to check that everything is OK; then, click on `Apply`. If you click on a tip of the tree you should now see that the new attributes have been added; in particular, you should see that there is a `bit score` attribute.
 
-At this stage, a bit score has been associated to the terminal branches of the tree, but the internal nodes do not have this attribute. The bit score can be propagated up to the root of the tree by using the _Propagate attribute_ module. Enable this module by clickin on the `+` button in the Further transformations, then expand its options and set the `Attribute` to `bit score`, then click on the `Apply` button. This will ensure that all the branches in the tree have a `bit score` attribute and will be drawn in the tree.
+At this stage, a bit score has been associated to the terminal branches of the tree, but the internal nodes do not have this attribute. The bit score can be propagated up to the root of the tree by using the _Propagate attribute_ module. Enable this module by clicking on the `Add module` button in the Further transformations, then expand its options and set the `Attribute` to `bit score`, then click on the `Apply` button. This will ensure that all the branches in the tree have a `bit score` attribute and will be drawn in the tree.
 
 
-It is now possible to highlight the bit scores on the tree; this can be done easily by clicking on the `Branch scores` button in the Actions above the tree plot. You should then set the `Attribute` to `bit score` (which should be the default) and change the `Maximum` and `Minimum` (as the program suggests, a minimum of `0` and a maximum of `600` should be appropriate).
+It is now possible to highlight the bit scores on the tree; this can be done easily by clicking on the `Branch scores` button in the `Actions` tab. You should then set the `Attribute` to `bit score` (which should be the default) and change the `Maximum` and `Minimum` (as the program suggests, a minimum of `0` and a maximum of `600` should be appropriate).
 
 When you click on OK, the program will:
 
@@ -105,7 +103,7 @@ In conclusion, when assessing BLAST matches one always needs to look at both the
 
 Now that we are able to identify the "true orthologs" on the tree, it might be a good idea to highlight them on the tree.
 
-The first step is obtaining a list of these orthologs, which can be done by clicking on the `Lasso selection` button in the among the actions. This will display a message on top of the tree plot, stating that the "lasso selection" is currently active. To select the taxa, you need to click on the tree plot in order to draw a shape around the "true ortholog" sequences (see the first screnshot below). Once you reach the final point, double-click in order to close the selection.
+The first step is obtaining a list of these orthologs, which can be done by clicking on the `Lasso selection` button in the `Actions` tab. This will display a message on top of the tree plot, stating that the "lasso selection" is currently active. To select the taxa, you need to click on the tree plot in order to draw a shape around the "true ortholog" sequences (see the first screnshot below). Once you reach the final point, double-click in order to close the selection.
 
 Now, a window will open, which lets you choose one of the attributes on the nodes that were within the selection shape. Select the `accession-nbr` attribute and click on `OK`. This will cause the branches within the selection to become highlighted in a light-blue colour (see the second screenshot below) and their accession numbers will be copied to the system clipboard.
 
@@ -114,7 +112,7 @@ Now, a window will open, which lets you choose one of the attributes on the node
     <img src="BLASTExample/Tree4.png" height="500" />
 </p>
 
-You can now open a simple text editor (e.g. Notepad or TextEdit) and use the "paste" command (e.g. `CTRL+V` on Windows and Linux or `CMD+V` on macOS, or select the `Paste` option from the `Edit` menu of most text editors) to obtain a list of the selected taxa. The text you paste should look similar to the following:
+You can now add the list of the selected taxa to the tree as an attachment. To do this, click on the bottom part of the `Add attachment` button in the `Attachments` tab and select `Open text editor`. This will open a text editor window in which you can paste the text from the clipboard (either right-click and choose `Paste`, or press `CTRL+V` on Windows and Linux or `CMD+V` on macOS). The text you paste should look similar to the following:
 
 ```
 WP_099799097.1
@@ -126,13 +124,13 @@ WP_024125695.1
 ...
 ```
 
-You should now save the file (which you can download from [here](BLASTExample/orthologs.txt)) as a normal text file (i.e. not a Word document or anything like that) somewhere, and then add it to the tree plot as an Attachment.
+You should now click on OK to add the text file as an attachment, and set the name of the attachment to something like `orthologs`.
 
-After the attachment has been added, we need to create a new attribute telling TreeViewer that the sequences whose accession numbers are contained in the attachment are true orthologs. To do this, we can use the _Add attribute_ module. You can enable this attribute by clicking on the `+` button in the Further transformations and then chosing the appropriate module (note that there are two modules called _Add attribute_ - the one we are interested in is the one whose description says "Adds an attribute based on an attachment").
+After the attachment has been added, we need to create a new attribute telling TreeViewer that the sequences whose accession numbers are contained in the attachment are true orthologs. To do this, we can use the _Add attribute_ module. You can enable this attribute by clicking on the `Add module` button in the Further transformations and then chosing the appropriate module (note that there are two modules called _Add attribute_ - the one we are interested in is the one whose description says "Adds an attribute based on an attachment").
 
-After adding the module, expand its options and set the `Taxon list` to the new attachment containing the true orthologs. Then, set the `Match attribute` to `accession-nbr`, the `Attribute` to `Ortholog`, the `Attribute type` to `Number` and the `New value` to `50`. This module works by searching the tree for nodes whose `accession-nbr` is contained in the attachment that we selected; when it finds a matching node, it applies the specified attribute (i.e. `Ortholog` with value `30`) to it. We will use this numeric attribute to draw a node shape only for the "true orthologs". Finally, click on the `Apply` button. Now, if you click on one of the tips of the tree representing the true orthologs, you will notice that the new attribute has been added to them.
+After adding the module, expand its options and set the `Taxon list` to the new attachment containing the true orthologs. Then, set the `Match attribute` to `accession-nbr`, the `Attribute` to `Ortholog`, the `Attribute type` to `Number` and the `New value` to `30`. This module works by searching the tree for nodes whose `accession-nbr` is contained in the attachment that we selected; when it finds a matching node, it applies the specified attribute (i.e. `Ortholog` with value `30`) to it. We will use this numeric attribute to draw a node shape only for the "true orthologs". Finally, click on the `Apply` button. Now, if you click on one of the tips of the tree representing the true orthologs, you will notice that the new attribute has been added to them.
 
-To draw the shapes highlighting the true orthologs, we need to add an instance of the _Node shapes_ Plot action module. This can be done by clicking on the `+` button under the Plot elements and choosing the appropriate module. By default, this will draw a star at each of the tips of the tree, including the false positives at the bottom (the stars will be a bit small, so you may need to zoom in to actually see them). To make the stars only appear at the true orthologs, click on the three vertical dots next to the `Size` parameter: this will open a Number formatter window, in which you can set the `Attribute name` to `Ortholog` (i.e. the same attribute name that we used earlier) and the `Default value` to 0. This way, the size of the star will be `0` for all nodes except for the ones where this is overridden by the `Ortholog` attribute that we defined earlier. The tree should now look similar to the following figure:
+To draw the shapes highlighting the true orthologs, we need to add an instance of the _Node shapes_ Plot action module. This can be done by clicking on the `Add module` button in the Plot elements section and choosing the appropriate module. By default, this will draw a star at each of the tips of the tree, including the false positives at the bottom (the stars will be a bit small, so you may need to zoom in to actually see them). To make the stars only appear at the true orthologs, click on the wrench button next to the `Size` parameter: this will open a Number formatter window, in which you can set the `Attribute name` to `Ortholog` (i.e. the same attribute name that we used earlier) and the `Default value` to 0. This way, the size of the star will be `0` for all nodes except for the ones where this is overridden by the `Ortholog` attribute that we defined earlier. The tree should now look similar to the following figure:
 
 <p align="center">
     <img src="BLASTExample/Tree5.svg " height="500" />
@@ -154,7 +152,7 @@ If you have a keen eye, you might notice that there is a branch close to the tru
 
 This branch corresponds to the query sequence: this sequence (obviously) does not have a bit score, because it is not a result of the BLAST search. It might be relevant to highlight this sequence in the tree: for example, in this case it is nice that this sequence appears to be an outgroup to the other sequences, since the query sequence comes from an Alphaproteobacterium and the BLAST matches are all from a small group of Cyanobacteria.
 
-The first step is to make sure that the branch corresponding to this sequence is actually visible in the tree. To do this, we need to assign an "artificial" BLAST score to the sequence. There are multiple ways in which this can be accomplished; a way that does not require us to click on the almost-invisible white branch is to use the _Replace attribute_ module. You can add a new instance of this module by clicking on the `+` under the Further transformations; then, you can expand the options for this module and set the search `Attribute` to `node-info` and the `Value` to `query`. Then, you can set the replacement `Attribute` to `bit score` (the `Attribute type` will automatically update itself to `Number`) and the `Value` to an arbitrarily high number like `1000`. This will cause the module to search for a node in the tree that has a `node-info` attribute whose value is `query` (i.e. our query sequence) and to set the `bit score` attribute of that node to `1000`. In this way, we can "pretend" that the query sequence had a bit score of 1000.
+The first step is to make sure that the branch corresponding to this sequence is actually visible in the tree. To do this, we need to assign an "artificial" BLAST score to the sequence. There are multiple ways in which this can be accomplished; a way that does not require us to click on the almost-invisible white branch is to use the _Replace attribute_ module. You can add a new instance of this module by clicking on the `Add module` button under the Further transformations; then, you can expand the options for this module and set the search `Attribute` to `node-info` and the `Value` to `query`. Then, you can set the replacement `Attribute` to `bit score` (the `Attribute type` will automatically update itself to `Number`) and the `Value` to an arbitrarily high number like `1000`. This will cause the module to search for a node in the tree that has a `node-info` attribute whose value is `query` (i.e. our query sequence) and to set the `bit score` attribute of that node to `1000`. In this way, we can "pretend" that the query sequence had a bit score of 1000.
 
 This should cause the branch corresponding to the query sequence to become visible on the tree; the tree should now look similar to the following figure:
 
@@ -164,7 +162,7 @@ This should cause the branch corresponding to the query sequence to become visib
 
 To draw a shape at the node corresponding the query sequence, we will follow an approach similar to the one that we have used to highlight the "true orthologs": we will set an attribute on the branch corresponding to the query sequence, and then use that attribute to determine the size of the node shape.
 
-Now that the branch corresponding to the query sequence is clearly visible, you can select it by clicking on it. This will open the Selection panel to the right; here, you can click on the `+` button below the attributes to add a new attribute. A new window will open, in which you can set the `Attribute name` to `Query`, the `Attribute type` to `Number` and the `Attribute value` to `50`. This will add an instance of the _Add attribute_ module that adds the new attribute to the selected node. Note that you could have obtained the same result by using another instance of the _Replace attribute_ module with similar settings to those that we have used above, but this way is quicker.
+Now that the branch corresponding to the query sequence is clearly visible, you can select it by clicking on it. This will open the Selection panel to the right; here, in the attributes section, you can click on the `Add attribute` button below the attributes to add a new attribute. A new window will open, in which you can set the `Attribute name` to `Query`, the `Attribute type` to `Number` and the `Attribute value` to `50`. This will add an instance of the _Add attribute_ module that adds the new attribute to the selected node. Note that you could have obtained the same result by using another instance of the _Replace attribute_ module with similar settings to those that we have used above, but this way is quicker.
 
 You can now add a new instance of the _Node shapes_ module; click on the three dots next to the `Size` parameter to open the Number formatter window and set the `Attribute name` to `Query` and `Default value` to `0` (like before). Finally, uncheck the `Auto fill colour by node`, increase the `Stroke thickness` to `2` and set the `Stroke colour` to white.
 
@@ -190,7 +188,7 @@ The final step is to update the legend to explain what the differently coloured 
 
 This will add a title to the legend and add an explanation for the orange stars and the blue star (make sure to use the same colour that you have chosen for the node shapes in your plot). See the [readme for the _Legend_ module](https://github.com/arklumpus/TreeViewer/blob/main/Modules/06888353-e930-4d08-ab24-5727bced8cd6/Readme.pdf) for more information about the "special image" syntax used to draw the coloured stars.
 
-Finally, there is a lot of unused space at the top-left of he plot, so there is no real reason to keep the legend at the bottom, where it occupies more space. To re-position the legend, in the options for the _Legend_ module you can change both the `Anchor` and `Alignment` to `Top-left`, and set the `X` and `Y` components of the `Position` to 0.
+Finally, there is a lot of unused space at the top-left of the plot, so there is no real reason to keep the legend at the bottom, where it occupies even more space. To re-position the legend, in the options for the _Legend_ module you can change both the `Anchor` and `Alignment` to `Top-left`, and set the `X` and `Y` components of the `Position` to 0.
 
 The final tree figure should be similar to the following:
 
@@ -198,7 +196,7 @@ The final tree figure should be similar to the following:
     <img src="BLASTExample/Tree10.svg" height="500" />
 </p>
 
-You can now save the tree file or the plot as a PDF or SVG file using the items from the `File` menu. You can also download the [`BLAST.tbi`](BLASTExample/BLAST.tbi) tree file, which contains the tree along with all the modules.
+You can now save the tree file or the plot as a PDF or SVG file using the items from the `File` menu. You can also download the [`BLAST.tbi`](BLASTExample/BLAST.tbi) tree file, which contains the tree along with all the modules. The finished tree file is also available in the `Examples` section of TreeViewer's welcome page in the `File` page.
 
 ## Tips
 
@@ -206,7 +204,7 @@ You can now save the tree file or the plot as a PDF or SVG file using the items 
 
 * Another option is to run a BLAST search on a genomic database on your local server and then extract both the sequences and the BLAST scores. You can then use the sequences to build a phylogenetic tree, on which you can add the scores and plot it following this tutorial.
 
-* Highlighting the branch scores on a tree in this way comes at a significant performance cost: since we are using 11 _Branches_ modules, it is as if we were plotting the tree 11 times every time it is updated. If the tree contains thousands of taxa, this could be too much to handle for most computers: in this case, the command-line interface of TreeViewer can be used to produce essentially the same plot, without overloading the computer.
+* Highlighting the branch scores on a tree in this way comes at a significant performance cost: since we are using 11 _Branches_ modules, it is as if we were plotting the tree 11 times every time it is updated. If the tree contains thousands of taxa, this could take too long: in this case, the command-line interface of TreeViewer can be used to produce essentially the same plot, without overloading the computer.
 
 * The scores that are highlighted on the tree do not need to be BLAST scores - they can come from any kind of analysis, as long as they can be added as attributes on the tree.
 

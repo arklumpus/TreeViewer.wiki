@@ -1,5 +1,3 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
 Custom scripts are used to perform complex actions, either as Further transformations, or as Plot actions. Custom scripts can be added to the plot as any other module, using the _Custom script_ modules. These have two parameters: one is a brief description of the script (which has no actual effect), and the other is the source code of the custom script.
 
 ## Custom further transformations
@@ -10,6 +8,7 @@ Custom further transformation scripts are implemented as static methods of a sta
 using PhyloTree;
 using System.Collections.Generic;
 using TreeViewer;
+using System;
 
 namespace a5fa7753275f5435cabe2e31a9644beee
 {
@@ -17,7 +16,7 @@ namespace a5fa7753275f5435cabe2e31a9644beee
     public static class CustomCode
     {
         //Do not change method signature
-        public static void PerformAction(ref TreeNode tree, TreeCollection trees, InstanceStateData stateData)
+        public static void PerformAction(ref TreeNode tree, TreeCollection trees, InstanceStateData stateData, Action<double> progressAction)
         {
             //TODO: do something with the tree
         }
@@ -34,6 +33,8 @@ The arguments for the `PerformAction` method are:
 * `TreeCollection trees`: this object contains a collection of all the trees that were read from the input file. Depending on the Load file module that was used, the trees could reside in memory or on disk. This collection can be enumerated (e.g. using a `for` or `foreach` loop) to get the individual trees. The [TreeCollection](https://arklumpus.github.io/TreeNode/Csharp/class_phylo_tree_1_1_tree_collection.html) class also comes from the TreeNode C# library.
 
 * `InstanceStateData stateData`: this object contains additional data that can be accessed by the script (see below).
+
+* `Action<double> progressAction`: this object is a method that can be invoked with a single argument of type `double` (e.g. `progressAction(0.5)`) to provide feedback on long-running operations. If your code runs very quickly, you can ignore this parameter.
 
 As other Further transformation modules, a custom script is expected to act on the `tree` object to alter the tree; since this parameter is passed with the `ref` keyword, it is also possible to assign a new value to the `tree` variable, and this will become the new tree object.
 
@@ -53,6 +54,7 @@ As an example, the following custom script can be applied to the [`test.tbi` tre
 using PhyloTree;
 using System.Collections.Generic;
 using TreeViewer;
+using System;
 
 namespace abe47043606594e788b0bc6e8f8a4c41d
 {
@@ -60,7 +62,7 @@ namespace abe47043606594e788b0bc6e8f8a4c41d
     public static class CustomCode
     {
         //Do not change method signature
-        public static void PerformAction(ref TreeNode tree, TreeCollection trees, InstanceStateData stateData)
+        public static void PerformAction(ref TreeNode tree, TreeCollection trees, InstanceStateData stateData, Action<double> progressAction)
         {
             // Get the last common ancestor of Taxon7 and Taxon15
             TreeNode LCAof7And15 = tree.GetLastCommonAncestor("Taxon7", "Taxon15");

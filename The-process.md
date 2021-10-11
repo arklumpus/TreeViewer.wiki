@@ -18,7 +18,7 @@ This step consists of two sub-steps:
 * First, the program determines the format of the tree file and recruits the most appropriate module to read it.
 * Then, the program actually reads and parses the trees in the file.
 
-The first step is performed using a "File type" module (see Modules), while the second step uses a "Load file" module.
+The first step is performed using a "File type" module (see [[Modules]]), while the second step uses a "Load file" module.
 
 After this step has been completed (and regardless of which modules have been used), the program has access to a collection of trees that were read in from the file.
 

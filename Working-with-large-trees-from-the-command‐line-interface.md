@@ -1,5 +1,3 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
 This guide will show how to use the command-line interface to work with a very large phylogenetic tree. The goal of this tutorial is to perform an analysis similar to the one presented in another example ([[Displaying BLAST scores]]), but on a much larger scale. If you have not already done so, please have a look at that example to get an idea of what we are going to do here.
 
 The tree file [`BchH_ChlH.tre`](CommandLineExample/BchH_ChlH.tre) contains an unrooted neighbour-joining tree constructed from `21235` sequences. Of these:
@@ -56,7 +54,7 @@ To enable a new module in TreeViewer, you can use the `module enable` command. T
 module enable Unrooted tree style
 ```
 
-Will have a similar effect as clicking on the `Unrooted style` button in the TreeViewer graphical interface. Instead,
+Will have a similar effect as clicking on the `Unrooted` button in the TreeViewer graphical interface. Instead,
 
 ```
 module list enabled
@@ -340,7 +338,7 @@ In the TreeViewer graphical interface (once the tree loads and is drawn), click 
     <img src="CommandLineExample/Tree4.png " height="500" />
 </p>
 
-The window that opens should tell you that `2960` tips have been selected; make sure that the attribute to copy is set to `Name` and click on `OK`. This will copy the names of the 2960 selected tips to the system clipboard; you can now open a simple text editor and paste them. Save the resulting text file in the same folder as the tree, calling it e.g. `orthologs.txt`.
+The window that opens should tell you that `2960` tips and `5919` nodes have been selected; make sure that the attribute to copy is set to `Name` and click on `OK`. This will copy the names of the 2960 selected tips to the system clipboard; you can now open a simple text editor and paste them. Save the resulting text file in the same folder as the tree, calling it e.g. `orthologs.txt`.
 
 ## Highlighting the true orthologs
 
@@ -548,7 +546,7 @@ You can now save the tree file using the `binary` command:
 binary modules loaded BchH_ChlH.tbi
 ```
 
-This command will save the tree, including all the modules that have been enabled, as well as all the attachments (answer `Y` to both questions). You can also download the [`BchH_ChlH.tbi`](CommandLineExample/BchH_ChlH.tbi) tree file, which contains the tree along with all the modules. Please **DO NOT** open either of these files with the graphical version of TreeViewer, as they are certainly too heavy to be handled in this way (maybe unless you are reading this 10 years from when this was written...); instead, only use them with TreeViewerCommandLine.
+This command will save the tree, including all the modules that have been enabled, as well as all the attachments (answer `Y` to both questions). You can also download the [`BchH_ChlH.tbi`](CommandLineExample/BchH_ChlH.tbi) tree file, which contains the tree along with all the modules. You probably do not want to open this file with the graphical version of TreeViewer, as they are likely too heavy to be handled in this way (maybe unless you are reading this a few years from when this was written...); instead, only use them with TreeViewerCommandLine.
 
 ## Tips
 
@@ -684,4 +682,4 @@ This command will save the tree, including all the modules that have been enable
 
     TreeViewerCommandLine will basically repeat all the steps that were involved in this tutorial and produce the `BchH_ChlH.pdf` PDF plot and the `BchH_ChlH.tbi` Binary tree file.
 
-    This approach is powerful because, naturally, you could generate the `plot.txt` file using other steps in your pipeline (or, you could have a "skeleton" file in which you replace some commands as necessary). If you connect the standard output of another process to the standard input of TreeViewerCommandLine, you could even have another program communicate "directly" with TreeViewerCommandLine. 
+    This approach is powerful because, naturally, you could generate the `plot.txt` file using other steps in your pipeline (or, you could have a "skeleton" file in which you replace some commands as necessary). If you connect the standard output of another process to the standard input of TreeViewerCommandLine, you could even have another program communicate "directly" with TreeViewerCommandLine.

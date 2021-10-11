@@ -1,5 +1,3 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
 In addition to the graphical user interface, TreeViewer also features a command-line interface that can be used to perform administrative tasks (e.g. installing or uninstalling modules) or to plot trees.
 
 This command-line interface consists of command-line options for the `TreeViewer` executable and of the `TreeViewerCommandLine` program, which provides an interactive command-line interface for creating tree plots and editing module parameters.
@@ -48,15 +46,23 @@ In addition to these settings defined by the modules, there are global settings 
 
 * `AutosaveInterval`: defines the time span between two consecutive autosaves (default is 10 minutes). The value is parsed as a [culture-invariant `TimeSpan` string](https://docs.microsoft.com/en-us/dotnet/api/system.timespan.parse?view=net-5.0), such as `h:m:s` (where `h` is the number of hours, `m` is the number of minutes and `s` is the number of seconds). For example, `--set-global AutosaveInterval=0:10:0` specifies an interval of 10 minutes.
 
+* `DragInterval`: defines for how long (in milliseconds) must the mouse button be held on a _Plot action_/_Further transformation_ module for the program to register the intent to drag it to reorder the modules. For example, `--set-global DragInterval=250` specifies an interval of 250 ms (which is the default).
+
+* `KeepRecentFilesFor`: defines for how long (in days) information about recent files is kept and shown in the home panel. For example, `--set-global KeepRecentFilesFor=30` specifies an interval of 30 days (which is the default).
+
 * `DrawTreeWhenOpened`: defines whether simple tree files (that only contain a tree, without any module information) should be drawn automatically using a default style or not (default is to do so). The possible values are `True` or `False`. For example, `--set-global DrawTreeWhenOpened=False` disables this option.
 
-* `SelectionColour`: determines the colour used for selected nodes in the tree (the default is `#237FFF`). The colour should be specified as a CSS colour string (e.g. `#FF0000`, `red` or `rgb(255,0,0)`). For example, `--set-global SelectionColour=violet` sets the selection colour to violet.
+* `ShowLegacyUpDownArrows`: defines whether the up and down arrows that were present in previous versions of TreeViewer are shown for _Further transformation_ and _Plot action_ modules. The possible values are `True` or `False`. For example, `--set-global ShowLegacyUpDownArrows=False` disables this option (which is the default).
 
-* `BackgroundColour`: determines the background colour of the window (the default is `#F0F4FA`). The colour should be specified as a CSS colour string as above.
+* `SelectionColour`: determines the colour used for selected nodes in the tree (the default is `#237FFF`). The colour should be specified as a CSS colour string (e.g. `#FF0000`, `red` or `rgb(255,0,0)`). For example, `--set-global SelectionColour=violet` sets the selection colour to violet.
 
 * `ModuleRepositoryBaseUri`: sets the base URI for the module repository (the default is this repository, i.e. `https://raw.githubusercontent.com/arklumpus/TreeViewer/main/Modules/`). Note that this can be the path to a local folder on the computer.
 
 * `UpdateCheckMode`: determines what kind of updates are checked when the program starts (the default is to check for updates for TreeViewer and for all the modules). Possible values are: `DontCheck`, `ProgramOnly`, `ProgramAndInstalledModules`, `ProgramAndAllModules`.
+
+* `InterfaceStyle`: determines the appearance of the buttons in the interface. Possible values are: `Windows` (default on Windows and Linux) or `macOS` (default on macOS).
+
+* `RibbonStyle`: determines the background colour of the ribbon. Possible values are: `Colourful` (default on Windows, note the British spelling) or `Grey` (default on macOS and Linux, again note the British spelling).
 
 If a value is not specified for the setting, the setting is returned to its default value. For example, `--set-global ModuleRepositoryBaseUri=` resets the module repository URI to the default value.
 
@@ -74,11 +80,11 @@ Tab-completion is available for all commands. Pressing the `tab` key once comple
 
 The `module` command can be used to enable or disable modules for the plot. Module arguments for this command can be specified by their name or by their ID (which makes it possible to distinguish between modules with the same name, but different IDs, such as the _Custom script_ further transformation and the _Custom script_ plot action).
 
-Furthermore, when a modules needs to be selected out of the ones that have been enabled, it can be specified based on its index (e.g. `module disable #5` disables the fifth module), which is useful to distinguish between different instances of the same module. The list of modules that have been enabled together with their index can be obtained with the command `module list enabled`.
+Furthermore, when a module needs to be selected out of the ones that have been enabled, it can be specified based on its index (e.g. `module disable #5` disables the fifth module), which is useful to distinguish between different instances of the same module. The list of modules that have been enabled together with their index can be obtained with the command `module list enabled`.
 
 The available options for a module can be displayed by first selecting the module (e.g. `module select Rectangular`) and then using the `option list` command. Then, an option can be selected using the `option select` command (e.g. `option select Width` or `option select #1` - the option can be specified either by its name, or by its index). This will also list the possible values or ways in which the value of the option can be changed. The value of the option can be set using the `option set` command (e.g. `option set 1000`).
 
-Some Action and Selection action modules can be invoked in command line mode, while others cannot. These modules are invoked by enabling them (e.g. `module enable Rooted tree style`). Selection action modules invoked in this way act on the node that has been currently selected using the `node` command.
+Some Action and Selection action modules can be invoked in command line mode, while others cannot. These modules are invoked by enabling them (e.g. `module enable Rooted tree style`). Selection action modules invoked in this way act on the node that has been currently selected using the `node` command. Modules that have sub-items in the TreeViewer GUI can be invoked by adding the name of the sub-item after the module name (e.g. `module enable Reshape tree Rooted style`).
 
 The `node` command can be used to select a node in the tree and show information about it. For example, `node select "taxonA" "taxonB"` selects the last common ancestor (LCA) of `taxonA` and `taxonB` (note that taxon names need to be enclosed within double quotes). `node info` shows information about the currently selected node, including the leaves that descend from it, the index of the nodes that descend directly from it (which can be used as an argument to `node select`), the number of direct and total descendants, the number of descendant leaves, and some taxa that have that node as their LCA.
 

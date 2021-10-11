@@ -1,5 +1,3 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
 The Module creator window provides templates for 9 kinds of TreeViewer modules. This page will discuss the elements that are necessary to properly define a new module of each kind, as well as elements that are common to all kinds of modules.
 
 ## Common elements
@@ -104,7 +102,7 @@ Transformer modules are used to convert the `TreeCollection` object returned by 
 
 * `public static bool OnParameterChange(object tree, Dictionary<string, object> previousParameterValues, Dictionary<string, object> currentParameterValues, out Dictionary<string, ControlStatus> controlStatus, out Dictionary<string, object> parametersToChange)`
 
-* `public static TreeNode Transform(TreeCollection trees, Dictionary<string, object> parameterValues)`
+* `public static TreeNode Transform(TreeCollection trees, Dictionary<string, object> parameterValues, Action<double> progressAction)`
 
 Descriptions of the function of these methods and of their arguments are available in the comments in the template source code.
 
@@ -118,11 +116,13 @@ Further transformation modules are used to alter the tree before it is plotted. 
 
 * `public static bool Repeatable { get; }`
 
+* `public static Page GetIcon(double scaling)`
+
 * `public static List<(string, string)> GetParameters(TreeNode tree)`
 
 * `public static bool OnParameterChange(object tree, Dictionary<string, object> previousParameterValues, Dictionary<string, object> currentParameterValues, out Dictionary<string, ControlStatus> controlStatus, out Dictionary<string, object> parametersToChange)`
 
-* `public static void Transform(ref TreeNode tree, Dictionary<string, object> parameterValues)`
+* `public static void Transform(ref TreeNode tree, Dictionary<string, object> parameterValues, Action<double> progressAction)`
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
@@ -135,7 +135,9 @@ The `OnParameterChange` method is called every time a parameter value changes. T
 Coordinates modules are used to compute the coordinates for each node in the tree that needs to be plotted. In addition to the common members described above, Coordinates modules must also define the following members:
 
 * `public static List<(string, string)> GetParameters(TreeNode tree)`
+
 * `public static bool OnParameterChange(object tree, Dictionary<string, object> previousParameterValues, Dictionary<string, object> currentParameterValues, out Dictionary<string, ControlStatus> controlStatus, out Dictionary<string, object> parametersToChange)`
+
 * `public static Dictionary<string, Point> GetCoordinates(TreeNode tree, Dictionary<string, object> parameterValues)`
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
@@ -144,11 +146,13 @@ The `GetParameters` method returns a list of settings that can be changed by the
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
-The `GetCoordinates` method returns a `Dictionary` associating the `Id` of every node in the tree to a `Point` corresponding to its coordinates. In addition to the nodes defined in the `tree`, the dictionary should also contain an entry for key `Modules.RootNodeId` (which is a constant equal to `"650a0ef5-5322-4511-ae86-68bd87b47ecd"`), that defines the position of the ancestor of the root node of the tree. This is useful e.g. to display the root branch for a rooted tree. The dictionary can also contain additional entries that may be used by Plot action modules to derive information about the Coordinates module that has been used.
+The `GetCoordinates` method returns a `Dictionary` associating the `Id` of every node in the tree to a `Point` corresponding to its coordinates. In addition to the nodes defined in the `tree`, the dictionary should also contain an entry for key `Modules.RootNodeId` (which is a constant equal to `"650a0ef5-5322-4511-ae86-68bd87b47ecd"`), that defines the position of the ancestor of the root node of the tree. This is useful e.g. to display the root branch for a rooted tree. The dictionary can also contain additional entries that may be used by _Plot action_ modules to derive information about the _Coordinates_ module that has been used.
 
 ## Plot action modules
 
 Plot action modules are used to draw the actual elements of the plot. In addition to the common members described above, Plot action modules must also define the following members:
+
+* `public static Page GetIcon(double scaling)`
 
 * `public static List<(string, string)> GetParameters(TreeNode tree)`
 
@@ -172,21 +176,27 @@ Action modules are used to perform specific actions on the plot, if necessary in
 
 * `public static bool IsAvailableInCommandLine { get; }`
 
-* `public static Avalonia.Input.Key ShortcutKey { get; }`
+* `public static string GroupName { get; }`
 
-* `public static Avalonia.Input.KeyModifiers ShortcutModifier { get; }`
+* `public static double GroupIndex { get; }`
+
+* `public static List<(string, Func<double, Page>)> SubItems { get; }`
+
+* `public static List<(Avalonia.Input.Key, Avalonia.Input.KeyModifiers)> ShortcutKeys { get; }`
 
 * `public static bool TriggerInTextBox { get; }`
 
 * `public static string ButtonText { get; }`
 
-* `public static Page GetIcon()`
+* `public static bool IsLargeButton { get; }`
+
+* `public static Page GetIcon(double scaling)`
 
 * `public static void PerformAction(MainWindow window, InstanceStateData stateData)`
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GetIcon` method should return a `Page` object containing the icon for the button that will be associated to the module. The available space is 75x42 device independent pixels, and if the method returns a `Page` that is larger than this, the icon will be resized uniformly to fit in the available space.
+The `GetIcon` method should return a `Page` object containing the icon for the button that will be associated to the module. This method is invoked with a parameter that gives information about the DPI scaling factor used by the system. If `IsLargeButton` is `true`, the icon should be 32x32 device independent pixels (which corresponds to 32x32 pixels at a `scaling` of `1`, to 48x48 at a scaling of `1.5` and 64x64 at a scaling of `2`). If `IsLargeButton` is `false`, the icon should be 16x16 device-independent pixels.
 
 It is possible to use vector or raster images as icons by embedding them as base64 strings. For example, if you wish to use a PNG icon, you could create a `private const string IconBase64` somewhere, whose value is the base64-encoding of the icon file. Then, in the `GetIcon` method, you can do something like this:
 
@@ -249,7 +259,7 @@ using (System.IO.MemoryStream ms = new System.IO.MemoryStream(bytes))
 return iconPage;
 ```
 
-To obtain the base64 representation of a file, you can use the options from the `Edit` menu of the Module creator window. Make sure to use the appropriate option for the kind of file you are encoding (e.g. binary for PNG files, text for SVG files).
+To obtain the base64 representation of a file, you can use the buttons in the ribbon tab of the Module creator window. Make sure to use the appropriate option for the kind of file you are encoding (e.g. binary for PNG files, text for SVG files).
 
 The `PerformAction` method performs the module's action. If you need to invoke asynchronous code within this method, you should use the `ContinueWith` method of the `Task` object returned by the asynchronous method. You can add or remove modules and change module parameters by using the methods of the `stateData` object (these are described in the section about [[Custom scripts|Custom scripts#stateData]]).
 
@@ -267,7 +277,15 @@ Selection action modules are used to perform actions on the node that is current
 
 * `public static string ButtonText { get; }`
 
-* `public static Page GetIcon()`
+* `public static string GroupName { get; }`
+
+* `public static double GroupIndex { get; }`
+
+* `public static bool IsLargeButton { get; }`
+
+* `public static List<(string, Func<double, Page>)> SubItems { get; } = new List<(string, Func<double, Page>)>();`
+
+* `public static Page GetIcon(double scaling)`
 
 * `public static bool IsAvailable(TreeNode selection, MainWindow window, InstanceStateData stateData)`
 
@@ -275,17 +293,13 @@ Selection action modules are used to perform actions on the node that is current
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The information about the `GetIcon` method of Action modules above apply to this module's `GetIcon` method as well.
+The information about the `GetIcon` method of _Action_ modules above apply to this module's `GetIcon` method as well.
 
 The `IsAvailable` method will be invoked once every time the selected node changes, therefore care should be taken to make sure that it does not take too long to execute.
 
 ## Menu action modules
 
-Menu action modules are similar to Action modules, but, instead of being triggered by clicking on a button, they are triggered by clicking on a menu item. In addition to the common members described above, Menu action modules must also define the following members:
-
-* `public static Avalonia.Input.Key ShortcutKey { get; }`
-
-* `public static Avalonia.Input.KeyModifiers ShortcutModifier { get; }`
+_Menu action_ modules are similar to _Action_ modules, but, instead of being triggered by clicking on a button, they are triggered by clicking on a menu item. In addition to the common members described above, _Menu action_ modules must also define the following members:
 
 * `public static bool TriggerInTextBox { get; }`
 
@@ -293,7 +307,17 @@ Menu action modules are similar to Action modules, but, instead of being trigger
 
 * `public static string ParentMenu { get; }`
 
-* `public static string GroupId { get; }`
+* `public static string GroupName { get; }`
+
+* `public static double GroupIndex { get; }`
+
+* `public static bool IsLargeButton { get; }`
+
+* `public static List<(string, Func<double, Page>)> SubItems { get; } = new List<(string, Func<double, Page>)>();`
+
+* `public static List<(Avalonia.Input.Key, Avalonia.Input.KeyModifiers)> ShortcutKeys { get; }`
+
+* `public static Page GetIcon(double scaling)`
 
 * `public static Avalonia.AvaloniaProperty PropertyAffectingEnabled { get; }`
 
@@ -303,6 +327,6 @@ Menu action modules are similar to Action modules, but, instead of being trigger
 
 Descriptions of the function of these members and of their arguments are available in the comments in the template source code.
 
-The `GroupId` property should return a GUID corresponding to the menu item group to which the item belongs. Multiple Menu action modules that return the same GUID will be placed close together.
+The `GroupName` property should return a `string` corresponding to the menu item group to which the item belongs. Multiple Menu action modules that return the same group name will be placed close together in the ribbon, in a section with the specified name.
 
 The `PerformAction` method performs the module's action. This method returns a Task, and can be marked `async` to allow the execution of asyncrhonous code. If the method does not invoke asynchronous code, it should return `Task.CompletedTask`.

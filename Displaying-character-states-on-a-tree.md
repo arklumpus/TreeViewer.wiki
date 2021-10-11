@@ -1,5 +1,3 @@
-![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) **Note**: This documentation has not yet been updated to reflect the UI changes in TreeViewer v2.0.0. Most of the information and the tutorials is still relevant, but be aware that buttons etc. may be in a different place than what is described here! ![#f03c15](https://via.placeholder.com/12/f03c15/000000?text=+) 
-
 This guide will provide instructions on how to draw a phylogenetic tree displaying character states together with the tree topology.
 
 The tree file [`Bacteria.tre`](Bacteria.tre) contains a rooted tree with 166 bacterial strains. The tree was created mainly based on the NCBI taxonomy, so the topology might not be particularly accurate; this is OK for this example, because we are only interesting in showing the distribution of some features in the tree, without the pretense of providing an accurate bacterial tree of life. The root of the tree is also placed rather arbitrarily.
@@ -14,11 +12,11 @@ When the tree file is opened in TreeViewer, it should look similar to the follow
 
 The tree is rather hard to read, owing to the many strains and the different branch lengths. To improve it and make it easier to read, we can first of all transform the branch lengths, so that the tree looks more like a cladogram.
 
-To do this, click on the `+` button in the Further transformations section, and add a new _Transform lengths_ module. This module can be used to make all the branch lengths in the tree equal to each other, or to transform the tree into a cladogram. To transform the tree in a cladogram, expand the options for the _Transform lengths_ module and set the `Transform` parameter to `Cladogram`.
+To do this, open the modules panel by clicking on the `Further transformations` button in the `Modules` tab and click on the `Add module` button to add a new _Transform lengths_ module. This module can be used to make all the branch lengths in the tree equal to each other, or to transform the tree into a cladogram. To transform the tree in a cladogram, expand the options for the _Transform lengths_ module and set the `Transform` parameter to `Cladogram`.
 
-At this point, the branch length labels are not particularly useful and can be removed from the plot by clicking on the `-` button next to the second _Labels_ module in the Plot elements section. The tip labels can also be removed, since with so many taxa the tree would be very hard to read anyways.
+At this point, the branch length labels are not particularly useful and can be removed from the plot by clicking on the `Plot actions` button in the `Modules` tab and then on the `×` button next to the second _Labels_ module in the Plot elements. The tip labels can also be removed, since with so many taxa the tree would be very hard to read anyways.
 
-To increase the vertical spacing between the branches of the tree, expand the parameters of the _Coordinates_ module and set the `Height` to `4000`. Finally, you can make the branches thicker and easier to see by expanding the options of the _Branches_ module and setting the `Line weight` to `5`.
+To increase the vertical spacing between the branches of the tree, click on the `Coordinates module` button in the `Modules` tab, then expand the parameters of the module and set the `Height` to `4000`. Finally, you can make the branches thicker and easier to see by expanding the options of the _Branches_ module in the plot elements section and setting the `Line weight` to `5`.
 
 The tree should now look similar to the following image:
 
@@ -62,11 +60,11 @@ Anaerolinea_thermolimosa_GCF_001050195.2              N            N       N    
 ...
 ```
 
-This file can be added as an attachment to the TreeViewer plot by clicking on the green `+` button next to the `Attachments` header at the top-left of the window. Click OK on the dialog window that opens to load the Attachment with the default settings. The attachment is shown as a paperclip in the `Attachments` section; by clicking on the paperclip you can perform various actions (such as deleting the attachment or exporting it in order to recreate the original file). Note that once a file is added as an attachment to the tree, it becomes completely independent of the original file on your computer.
+This file can be added as an attachment to the TreeViewer plot by clicking on the `Add attachment` button in the `Attachments` tab. After selecting the file, click OK on the dialog window that opens to load the Attachment with the default settings. The attachment is shown as a paperclip in the `Attachments` tab; by clicking on the paperclip you can perform various actions (such as deleting the attachment or exporting it in order to recreate the original file). Note that once a file is added as an attachment to the tree, it becomes completely independent of the original file on your computer.
 
-After adding the file to the plot, we need to tell TreeViewer how to interpret the data contained in it and associate it to the tips of the tree. This can be done by adding a new _Parse node states_ module to the Further transformations. Once the module has been added, expand the options for this module and select the `Bacteria_data` attachment as the `Data file`, then check the `User first row as header` check box in the `New attribute section`. This parameter tells TreeViewer to use the first row of the file to determine the column headers. If you click on the `Preview` button, you will get a preview of the data that will be parsed from the file (so that you can check that everything is in order).
+After adding the file to the plot, we need to tell TreeViewer how to interpret the data contained in it and associate it to the tips of the tree. This can be done by adding a new _Parse node states_ module to the Further transformations. Once the module has been added, expand the options for this module and select the `Bacteria_data` attachment as the `Data file`, then check the `Use first row as header` check box in the `New attribute section`. This parameter tells TreeViewer to use the first row of the file to determine the column headers. If you click on the `Preview` button, you will get a preview of the data that will be parsed from the file (so that you can check that everything is in order).
 
-Finally, click on the `Apply` button to add the attributes to the tree. Now, if you click on any leaf of the tree, the Selection pane on the right will show the new attributes `Photosynthesis`, `norV`, `hmpA`, `Color` and `Group` that have been loaded from the file. The colour of the terminal branches will also change to reflect the colour contained in the data file.
+Finally, click on the `Apply` button to add the attributes to the tree. Now, if you click on any leaf of the tree and open the attributes section of the selection panel, you will see the new attributes `Photosynthesis`, `norV`, `hmpA`, `Color` and `Group` that have been loaded from the file. The colour of the terminal branches will also change to reflect the colour contained in the data file.
 
 The tree should now look similar to the following figure:
 
@@ -74,17 +72,22 @@ The tree should now look similar to the following figure:
     <img src="StatesExample/Bacteria3.svg" height="500" />
 </p>
 
-Currently, all internal branches in the tree are black, even those within coloured groups. To ensure that these internal branches also take the colour of the group they belong to, we can use the _Propagate attribute_ module. Add the module to the Further transformations by clicking on the green `+` button, then expand its options and set the `Attribute` to `Color` and the `Attribute type` to `String`. Now, set the `Default value` to `#B4B4B4` (i.e. the same grey that is specified in the file for strains that do not belong to any of the highlighted groups). You can then click on the `Apply` button to update the tree.
+Currently, all internal branches in the tree are black, even those within coloured groups. To ensure that these internal branches also take the colour of the group they belong to, we can use the _Propagate attribute_ module. Add the module to the Further transformations by clicking on the `Add module` button, then expand its options and set the `Attribute` to `Color` and the `Attribute type` to `String`. Now, set the `Default value` to `#B4B4B4` (i.e. the same grey that is specified in the file for strains that do not belong to any of the highlighted groups). You can then click on the `Apply` button to update the tree.
 
 This module traverses the tree from the tips towards the root; at each node, it checks whether all the children have the same value for the specified attribute (in this case, `Color`): if they do (which is the case e.g. for two strains in the same group), it applies the same value to the ancestor node as well. If they have different values, it does not propagate the attribute further, and uses the specified `Default value` instead.
 
 ## Plotting the character state data
 
-We can now plot the actual character state data on the tree. To do so, you need to use a _Node states_ Plot action module, which can be added to the tree by clicking on the `+` button under the Plot elements. By default, the node states will be drawn as circles on the tips of the tree (you may want to zoom in to see them better).
+We can now plot the actual character state data on the tree. To do so, you need to use a _Node states_ Plot action module, which can be added to the tree by clicking on the `Add module` button in the Plot elements section. By default, the node states will be drawn as circles on the tips of the tree (you may want to zoom in to see them better).
 
-To set up the way that the node states are displayed, open the options for the module and, first of all, set the `Attribute` (at the bottom) to `Photosynthesis`. This will update the plot, so that the circles reflect the kind of photosynthetic reaction centre each strain has. To change the colour associated with each reaction centre type, click on the `Wizard edit state colours` button. This will open a new window, in which you can specify the colour for the `A`, `B`, `C`, and `N` states. For example, you can change the colour for the `B` state (i.e. Type II reaction centres) to light blue by clicking on the colour button and choosing the new colour.
+To set up the way that the node states are displayed, open the options for the module and, first of all, set the `Attribute` (at the bottom) to `Photosynthesis`. This will update the plot, so that the circles reflect the kind of photosynthetic reaction centre each strain has. To change the colour associated with each reaction centre type, click on the `Wizard edit state colours` button. This will open a new window, in which you can specify the colour for the `A`, `B`, `C`, and `N` states. For example, you can set the following colours:
 
-We now need to position the character state plots appropriately. To move them to the right of the tree labels, you can set the `X` component of the `Position` to `50`. We can also change the plot `Type` to `Rectangle` and increase the `Width` and `Height` to `50` and `25`, respectively. This will make it easier to see the state associated to each strain.
+* For the `A` state (i.e. Type I reaction centres), a dark orange colour (![#D55E00](https://via.placeholder.com/12/D55E00/000000?text=+) `#D55E00`).
+* For the `B` state (i.e. Type II reaction centres), a light blue colour (![#56B4E9](https://via.placeholder.com/12/56B4E9/000000?text=+) `#56B4E9`).
+* For the `C` state (i.e. cyanobacterial Photosystems I and II), a green colour (![#009E73](https://via.placeholder.com/12/009E73/000000?text=+) `#009E73`).
+* For the `N` state (i.e. non-photosynthetic strains), a grey colour (![#DCDCDC](https://via.placeholder.com/12/DCDCDC/000000?text=+) `#DCDCDC`).
+
+We now need to position the character state plots appropriately. To move them to the right of the tree labels, you can set the `X` component of the `Position` to `50`. We can also change the plot `Type` to `Rectangle` and increase the `Width` and `Height` to `50` and `27`, respectively. This will make it easier to see the state associated to each strain.
 
 The plot should now look similar to the following figure:
 
@@ -94,9 +97,9 @@ The plot should now look similar to the following figure:
 
 We can add information about the other character states (i.e. the presence or absence of _hmpA_ and _norV_) by adding more instances of the _Node states_ Plot action module.
 
-To show the data for _norV_, after adding the new _Node states_ module, set the `Attribute` to `norV`, the `X` component of the `Position` to 120, the plot `Type` to `Rectangle`, the `Width` to `50` and the `Height` to `25`. Finally, click on the `Wizard edit state colours` button and choose a new colour for the `Y` state (i.e. presence of the gene), such as a pink hue.
+To show the data for _norV_, after adding the new _Node states_ module, set the `Attribute` to `norV`, the `X` component of the `Position` to `120`, the plot `Type` to `Rectangle`, the `Width` to `50` and the `Height` to `27`. Finally, click on the `Wizard edit state colours` button and set the colour for the `Y` state (i.e. presence of the gene) to a red-pink hue (![#CC79A7](https://via.placeholder.com/12/CC79A7/000000?text=+) `#CC79A7`) and the colour for the `N` state (i.e. absence of the gene) to grey (![#DCDCDC](https://via.placeholder.com/12/DCDCDC/000000?text=+) `#DCDCDC`).
 
-Similarly, for the _hmpA_ gene, set the `Attribute` to `hmpA`, the `X` component of the `Position` to 190, the plot `Type` to `Rectangle`, the `Width` to `50` and the `Height` to `25`. In this case, we can use an orange colour for the `Y` state.
+Similarly, for the _hmpA_ gene, set the `Attribute` to `hmpA`, the `X` component of the `Position` to `190`, the plot `Type` to `Rectangle`, the `Width` to `50` and the `Height` to `27`. In this case, we can use an orange colour (![#E69F00](https://via.placeholder.com/12/E69F00/000000?text=+) `#E69F00`) for the `Y` state, and the same grey colour for the `N` state (![#DCDCDC](https://via.placeholder.com/12/DCDCDC/000000?text=+) `#DCDCDC`).
 
 The tree should now look similar to the following image:
 
@@ -114,7 +117,7 @@ Now, you can add a _Group labels_ Plot action module to the tree plot. In the op
 
 The text of the labels is a bit too small; to adjust this, you should change the `Height` to `100`, and then click on the `Font` button to increase the font size to `75`. The labels should now become larger and more visible. You will notice that the program does its best to prevent the labels from overlapping on each other. To increase the spacing between the "rows" of labels, increase the `Row margin` to `25`.
 
-As you can see, there are multiple labels that read `N/A`: this is because, in the data file, strains that do not belong to any of the groups that are highlighted on the tree had this value in the `Group` column. To prevent these labels from showing up on the tree, we can "delete" them by replacing the `N/A` values with empty strings. There are multiple ways to do this. For example, if you click on the `Search` button in the Actions, a search bar will appear. Now, if you click on `Advanced` to open the advanced search options, you can select `Group` as the `Attribute` to search. Then, enter `N/A` in the `Search` box and leave the `Replace with` box empty (notice how all the strains that match the criterion have become highlighted). Finally, click on the `Replace all` button. This will add a new instance of the _Replace attribute_ module to the Further transformations that performs the required substitution. The `N/A` labels should now disappear.
+As you can see, there are multiple labels that read `N/A`: this is because, in the data file, strains that do not belong to any of the groups that are highlighted on the tree had this value in the `Group` column. To prevent these labels from showing up on the tree, we can "delete" them by replacing the `N/A` values with empty strings. There are multiple ways to do this. For example, if you click on the `Search` button in the `Actions` tab, a search bar will appear. Now, if you click on `Advanced` to open the advanced search options, you can select `Group` as the `Attribute` to search. Then, enter `N/A` in the `Search` box and leave the `Replace with` box empty (notice how all the strains that match the criterion have become highlighted). Finally, click on the `Replace all` button. This will add a new instance of the _Replace attribute_ module to the Further transformations that performs the required substitution. The `N/A` labels should now disappear.
 
 The tree should now look similar to the following figure:
 
@@ -148,7 +151,7 @@ To add a legend, add a new Plot action module, and select the _Legend_ module. A
 
 See the [readme for the _Legend_ module](https://github.com/arklumpus/TreeViewer/blob/main/Modules/06888353-e930-4d08-ab24-5727bced8cd6/Readme.pdf) for more information about the "special image" syntax used to draw the coloured squares.
 
-We now need to position the legend appropriately and to increase the font size. To align the top-left corner of the legend with the top-left corner of the tree plot, set both the `Anchor` and `Alignment` to `Top-left`. Then, increase the `Width` of the legend to `1000` and the `Font size` to `70`. Finally, to prevent the legend from hiding the branches of the tree, you can change the `Background colour` to a completely transparent colour (or, alternatively, move the _Legend_ module up using the blue arrow buttons until it appears in the Plot elements list before the _Branches_).
+We now need to position the legend appropriately and to increase the font size. To align the top-left corner of the legend with the top-left corner of the tree plot, set both the `Anchor` and `Alignment` to `Top-left`. Then, increase the `Width` of the legend to `1000` and the `Font size` to `70`. Finally, to prevent the legend from hiding the branches of the tree, you can change the `Background colour` to a completely transparent colour (or, alternatively, drag the _Legend_ module up until it appears in the Plot elements list before the _Branches_).
 
 The final tree figure should be similar to the following:
 
@@ -172,9 +175,9 @@ If you do not like the vertical layout (or the fact that the text for the group 
 
 ### Drawing a circular tree
 
-This kind of plot is also particularly appropriate for being displayed as a circular tree. To change the layout to a circular tree, **do not** click on the `Circular style` button (because this will reset the plot elements that we have spent so much time customising to the default). Instead, start by setting the Coordinates module to _Circular_, then expand the options for this module and set the `Outer radius` to `1500`, then click on `Apply`. Now, expand the options for the _Branches_ module and click on the `Circular` button (this will set the `Shape` parameter to `2.00`).
+This kind of plot is also particularly appropriate for being displayed as a circular tree. To change the layout to a circular tree, **do not** click on the `Circular style` button (because this will reset the plot elements that we have spent so much time customising to the default). Instead, click on the `Reshape tree` button and select `Circular style` from the drop-down menu. This will update the plot settings without removing our customisations. Then expand the options for the Coordinates module and set the `Outer radius` to `1500`, then click on `Apply`.
 
-Then, open the options for each _Node states_ module and set the `Anchor` to `Origin` and the `Branch reference` to `Circular`. Increase the `X` component of the position for each module (e.g. set it to `1550` for the first module, `1620` for the second module and `1690` for the third module). Now, set the plot `Type` to `Wedge` and update the `Width` so that it is equal to the `Suggested width`. You can also increase the `Height` to `50` for all three modules.
+Then, open the options for each _Node states_ module and set the `Anchor` to `Origin`. Increase the `X` component of the position for each module (e.g. set it to `1550` for the first module, `1620` for the second module and `1690` for the third module). Now, set the plot `Type` to `Wedge` and update the `Width` so that it is equal to the `Suggested width`. You can also increase the `Height` to `50` for all three modules.
 
 In the options for the _Group labels_ module, reduce the distance to e.g. `1750`. You can also click on the `Font` button and increase the font size to `100`.
 
@@ -184,4 +187,4 @@ Finally, reposition the legend by changing its `Anchor` to `Middle-right` and th
     <img src="StatesExample/Bacteria9.svg" height="500" />
 </p>
 
-The [`Bacteria_circular.tbi`](Bacteria_circular.tbi) tree file contains the circular tree plot with all the modules.
+The [`Bacteria_circular.tbi`](Bacteria_circular.tbi) tree file contains the circular tree plot with all the modules. The finished tree file is also available in the `Examples` section of TreeViewer's welcome page in the `File` page.
