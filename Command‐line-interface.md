@@ -18,6 +18,7 @@ The command-line options for the `TreeViewer` executable are used mainly to perf
 | `--module-creator` | Starts the program with the module creator window. |
 | `--new-process` | Normally, TreeViewer attempts to keep only one process running. If this command-line option is provided, it forces the program to spawn a new process. The advantage is that if one of the processes crashes, the other is unaffected; the disadvantage is that if one process does something with global effects (e.g. changing a global setting, installing a module, etc), inconsistencies may happen. |
 | `--set-global <setting=value>` | Sets the value of a global setting. See [Changing the value of global settings](#Changing-the-value-of-global-settings) below for more details. |
+| `--log-exceptions` | <p>Logs all exceptions (i.e. errors), handled and unhandled, that occur while running the program. Redirect the standard output (e.g. `> log.txt`) to save the log to a file. This is useful to identify the root cause when the program suddenly crashes without an apparent reason.</p>Note that a lot of exceptions happen (and are handled) during the normal execution of the program, hence if TreeViewer seems to be working normally do not worry if you enable this option and see a lot of errors.|
 
 <br/>
 
