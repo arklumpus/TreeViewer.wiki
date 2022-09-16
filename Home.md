@@ -20,6 +20,7 @@ Download the latest release of TreeViewer for your operating system from [the pr
     * [[Drawing taxon images]]
     * [[Drawing an alignment with the tree]]
     * [[Plotting the age distributions in a time‐calibrated tree]]
+    * [[Plotting the results of a stochastic mapping analysis]]
 * [[Command‐line interface]]
 * [[Developer's guide]]
     * [[Custom formatters]]

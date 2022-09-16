@@ -13,3 +13,5 @@ This page contains tutorials on how to perform some common workloads in TreeView
 * **[[Drawing an alignment with the tree]]**: this tutorial shows how to draw an alignment together with the tree in order to highlight sequence features.
 
 * **[[Plotting the age distributions in a time‐calibrated tree]]**: this tutorial shows how to plot the age distributions when a posterior sample from a Bayesian molecular clock analysis is available.
+
+* **[[Plotting the results of a stochastic mapping analysis]]**: this tutorial shows how to plot the results of a stochastic mapping analysis, showing the posterior probability of different character states along the tree branches.
