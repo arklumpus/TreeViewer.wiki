@@ -15,3 +15,5 @@ This page contains tutorials on how to perform some common workloads in TreeView
 * **[[Plotting the age distributions in a time‐calibrated tree]]**: this tutorial shows how to plot the age distributions when a posterior sample from a Bayesian molecular clock analysis is available.
 
 * **[[Plotting the results of a stochastic mapping analysis]]**: this tutorial shows how to plot the results of a stochastic mapping analysis, showing the posterior probability of different character states along the tree branches.
+
+* **[[Creating a new tree]]**: this page contains information on how to use TreeViewer to create a new random tree or to build a tree using biological data.

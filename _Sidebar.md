@@ -12,6 +12,7 @@
     * [[Drawing an alignment with the tree]]
     * [[Plotting the age distributions in a time‐calibrated tree]]
     * [[Plotting the results of a stochastic mapping analysis]]
+    * [[Creating a new tree]]
 * [[Command‐line interface]]
 * [[Developer's guide]]
     * [[Custom formatters]]
