@@ -1,4 +1,4 @@
-Custom scripts are used to perform complex actions, either as Further transformations, or as Plot actions. Custom scripts can be added to the plot as any other module, using the _Custom script_ modules. These have two parameters: one is a brief description of the script (which has no actual effect), and the other is the source code of the custom script.
+Custom scripts are used to perform complex actions, as Further transformations, as Plot actions, or as individual macros that are only executed once. Custom scripts can be added to the plot as any other module, using the _Custom script_ modules. These have two parameters: one is a brief description of the script (which has no actual effect), and the other is the source code of the custom script.
 
 ## Custom further transformations
 
@@ -169,9 +169,6 @@ The remaining properties of the `InstanceStateData` class are mainly used to man
 
 * `stateData.TransformedTree` returns the current final transformed tree.
 
-
-
-
 ## Custom plot actions
 
 Custom plot actions are also implemented as static methods of a static class. Here is the default source code for such a script:
@@ -269,3 +266,86 @@ When applied to the [`test.tbi` tree](https://github.com/arklumpus/TreeViewer/bl
     <img src="CustomPlotAction.svg" height="200">
 </p>
 
+## Custom macro scripts
+
+It is possible to create a custom script that is executed only once by using the `Custom script` button in the `Actions` tab. This will open a code editor window that contains the default code for such a script:
+
+```CSharp
+using System;
+using System.Threading.Tasks;
+using TreeViewer;
+
+namespace ad01f1308013d489aa39be53588de067c
+{
+    //Do not change class name
+    public static class CustomCode
+    {
+        //Do not change method signature
+        public static async Task PerformAction(MainWindow parentWindow, Action<double> progressAction)
+        {
+            //TODO: do something
+            //TODO: call progressAction with a value ranging from 0 to 1 to display progress
+        }
+    }
+}
+```
+
+The code in the `PerformAction` method will be executed when the `Run` button at the top of the new window is clicked. This method has two parameters:
+
+* `MainWindow parentWindow` provides access to the window in which the `Custom script` button was clicked.
+* `Action<double> progressAction` can be used to report progress during execution of the script (this is useful e.g. in long-running scripts).
+
+The properties of the `parentWindow` object can be used to access the tree(s) that are currently open in the window:
+
+* `parentWindow.Trees` is the collection of trees that were open (before the _Transformer_ module has acted).
+* `parentWindow.FirstTransformedTree` is the tree produced by the _Transformer_ module (e.g., the consensus tree), before the _Further transformations_ have acted.
+* `parentWindow.TransformedTree` is the final transformed tree, after the _Further transformations_ have acted.
+
+You should treat these as read-only (even though you could actually change the value of these properties), because they are updated automatically when any changes to the relevant modules are made, thus any manual change applied through a script of this kind would be lost immediately.
+
+For example, we can use this kind of script to compute the total length of the final transformed tree (i.e., the sum of all branch lengths in the tree) and display it in a dialog window:
+
+```CSharp
+using System;
+using System.Threading.Tasks;
+using TreeViewer;
+// Additional using directives.
+using System.Collections.Generic;
+using PhyloTree;
+
+namespace ad01f1308013d489aa39be53588de067c
+{
+    //Do not change class name
+    public static class CustomCode
+    {
+        //Do not change method signature
+        public static async Task PerformAction(MainWindow parentWindow, Action<double> progressAction)
+        {
+            // Get a list of all the nodes in the tree.
+            List<TreeNode> nodes = parentWindow.TransformedTree.GetChildrenRecursive();
+
+            // This variable will contain the total sum of branch lengths in the tree.
+            double sum = 0;
+
+            // Iterate over all the nodes in the list.
+            foreach (TreeNode node in nodes)
+            {
+                // Check that the branch length is a valid number (e.g., the root node should have a length of not-a-number/NaN).
+                if (!double.IsNaN(node.Length))
+                {
+                    // Add the length to the sum.
+                    sum += node.Length;
+                }
+            }
+
+            // Create a MessageBox to show the resulting value. If you started the program from a command line, you could
+            // also use Console.WriteLine to write it to the terminal, but if you started the program normally from the
+            // GUI this would have no effect.
+            MessageBox box = new MessageBox(title: "output", text: "Total sum of branch lengths: " + sum.ToString());
+
+            //Display the MessageBox and wait until it is closed.
+            await box.ShowDialog(parentWindow);
+        }
+    }
+}
+```
