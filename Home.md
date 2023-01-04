@@ -22,6 +22,7 @@ Download the latest release of TreeViewer for your operating system from [the pr
     * [[Plotting the age distributions in a time‐calibrated tree]]
     * [[Plotting the results of a stochastic mapping analysis]]
     * [[Creating a new tree]]
+    * [[Crop regions and output DPI]]
 * [[Command‐line interface]]
 * [[Developer's guide]]
     * [[Custom formatters]]

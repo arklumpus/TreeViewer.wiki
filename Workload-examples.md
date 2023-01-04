@@ -17,3 +17,5 @@ This page contains tutorials on how to perform some common workloads in TreeView
 * **[[Plotting the results of a stochastic mapping analysis]]**: this tutorial shows how to plot the results of a stochastic mapping analysis, showing the posterior probability of different character states along the tree branches.
 
 * **[[Creating a new tree]]**: this page contains information on how to use TreeViewer to create a new random tree or to build a tree using biological data.
+
+* **[[Crop regions and output DPI]]**: this tutorial shows how to define crop regions to export only a part of the tree plot, and how to set the output resolution for raster image formats (PNG and TIFF).
