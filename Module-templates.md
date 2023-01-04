@@ -263,6 +263,14 @@ To obtain the base64 representation of a file, you can use the buttons in the ri
 
 The `PerformAction` method performs the module's action. If you need to invoke asynchronous code within this method, you should use the `ContinueWith` method of the `Task` object returned by the asynchronous method. You can add or remove modules and change module parameters by using the methods of the `stateData` object (these are described in the section about [[Custom scripts|Custom scripts#stateData]]).
 
+If your module applies any changes to the plot (e.g., by enabling other modules or changing their settings), you should ensure that the changes are stored in the Undo/Redo stack, so that users can undo them if they wish to do so (e.g., by pressing CTRL+Z). To do this, you can use the `PushUndoFrame` method of the `MainWindow` class. This method stores the current state of the plot so that it can be later restored in order to undo the change; it should be invoked _before_ performing any changes.
+
+This method has three arguments:
+
+* `UndoFrameLevel level`: the value of this parameter should correspond to the most upstream kind of change that is being performed. For example, if your module is going to update the _Coordinates_ module and some _Plot action_ modules, this should be set to `UndoFrameLevel.CoordinatesModule`.
+* `int moduleIndex`: the value of this parameter should correspond to the index of the first module that is being changed, within the list of modules of that kind. For example, if your module will update the parameters for the third _Further transformation_ module and the first _Plot action_ module, the value of this parameter should be `2` (index of the third _Further transformation_ module). Downstream _Further transformation_ modules will automatically be updated as necessary.
+* `IEnumerable<int> plotLayersToUpdate = null`: if you module is updating multiple _Plot action_ modules, this parameter should be some kind of list containing all the indices of the affected _Plot action_ modules. This is not necessary if a _Further transformation_ or _Coordinates_ module is being changed (because all _Plot action_ will be refreshed anyways), or if a single _Plot action_ module is being modified.
+
 ## Selection action modules
 
 Selection action modules are used to perform actions on the node that is currently selected on the tree. In addition to the common members described above, Selection action modules must also define the following members:
@@ -297,6 +305,8 @@ The information about the `GetIcon` method of _Action_ modules above apply to th
 
 The `IsAvailable` method will be invoked once every time the selected node changes, therefore care should be taken to make sure that it does not take too long to execute.
 
+If your module applies any changes to the plot, please see the remarks above for _Action_ modules in order to allow users to undo the changes.
+
 ## Menu action modules
 
 _Menu action_ modules are similar to _Action_ modules, but, instead of being triggered by clicking on a button, they are triggered by clicking on a menu item. In addition to the common members described above, _Menu action_ modules must also define the following members:
@@ -330,3 +340,5 @@ Descriptions of the function of these members and of their arguments are availab
 The `GroupName` property should return a `string` corresponding to the menu item group to which the item belongs. Multiple Menu action modules that return the same group name will be placed close together in the ribbon, in a section with the specified name.
 
 The `PerformAction` method performs the module's action. This method returns a Task, and can be marked `async` to allow the execution of asyncrhonous code. If the method does not invoke asynchronous code, it should return `Task.CompletedTask`.
+
+If your module applies any changes to the plot, please see the remarks above for _Action_ modules in order to allow users to undo the changes.
