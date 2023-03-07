@@ -130,6 +130,31 @@ The `GetParameters` method returns a list of settings that can be changed by the
 
 The `OnParameterChange` method is called every time a parameter value changes. Therefore, care should be taken to ensure that this method executes quickly.
 
+If an exception occurs while running the code for your module and you do not catch and handle it properly, an error message will be generated in the interface. This will appear in the interface as a yellow warning sign next to the module's name in the module list; when the user moves the mouse over this icon, the exception's `Message` is shown. This means, for example, that if the user selects an invalid combination of parameters for your module, you can safely throw an `Exception` and use the `Message` to explain what happened.
+
+However, if you just wish to communicate something to the user (e.g., if the settings they selected _may_ produce unexpected results, but you can still do something with them), you can issue a warning message instead. This is only shown when the module's settings are expanded, and can be disabled by the user for a single session or forever.
+
+To issue a warning, you should call a method that is provided within the `parameterValues` dictionary, under the `Modules.WarningMessageControlID` key. Note that this is only present in the GUI version of TreeViewer, and not in the command-line version, thus you should always check whether this is available. This method accepts two `string` parameters: the first one is the text of the warning, while the second one should be a unique string identifying the warning. This is used to determine which warnings are supposed to be shown or hidden based on the user's preferences.
+
+Here is an example:
+
+```CSharp
+// ...
+
+private const string MyWarningID = "5e632fa8-0b0b-42af-8775-faf769ec9a0e"; // Use a different ID for each kind of warning you produce.
+
+public static void Transform(ref TreeNode tree, Dictionary<string, object> parameterValues, Action<double> progressAction)
+{
+    if (parameterValues.TryGetValue(Modules.WarningMessageControlID, out object action) && action is Action<string, string> setWarning)
+    {
+        setWarning("This is a warning message!", MyWarningID);
+    }
+
+// ...
+```
+
+If a warning or error has been issued by any of the modules that are currently in use in the plot, a button will be shown in the status bar at the bottom of the plot interface, which can be clicked to open a window showing a summary of all the errors and warnings.
+
 ## Coordinates modules
 
 Coordinates modules are used to compute the coordinates for each node in the tree that needs to be plotted. In addition to the common members described above, Coordinates modules must also define the following members:
@@ -168,7 +193,9 @@ The `OnParameterChange` method is called every time a parameter value changes. T
 
 The `coordinates` passed to the `PlotAction` method are the ones that were computed by the Coordinates module.
 
-More information about the how to use the `graphics` object to draw on the plot can be found in the [documentation](https://arklumpus.github.io/VectSharp/class_vect_sharp_1_1_graphics.html) and [demo](https://github.com/arklumpus/VectSharp/blob/master/VectSharp.Demo/MainWindow.xaml.cs) for the [VectSharp library](https://github.com/arklumpus/VectSharp).
+More information about the how to use the `graphics` object to draw on the plot can be found in the [documentation](https://giorgiobianchini.com/VectSharp/) and [demo](https://github.com/arklumpus/VectSharp/blob/master/VectSharp.Demo/MainWindow.xaml.cs) for the [VectSharp library](https://github.com/arklumpus/VectSharp).
+
+Plot action modules can also show warnings and error messages, like Further transformation modules.
 
 ## Action modules
 

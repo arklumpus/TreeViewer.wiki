@@ -313,7 +313,21 @@ The tree plot can be moved around by clicking and holding the left mouse button 
 
 In the tree plot, nodes can be selected by clicking on them (the cursor shape will change into a hand when this is possible). The selected nodes will be highlighted (by default in light blue, but this can be changed).
 
-The status bar also contains information on how many trees were read from the tree file, whether the tree is rooted or not, and how many tips and nodes are present in the tree.
+The status bar also contains information on how many trees were read from the tree file, whether the tree is rooted or not, and how many tips and nodes are present in the tree. It also contains a button to open the "Tree statistics" window and a summary of the error and warning messages (if any) issued by the currently enabled modules.
+
+## Plot errors and warnings
+
+<img src="ErrorsWarnings.svg" align="right" width="320">
+
+In some circumstances, modules may issue error or warning messages. For example, the "Draw image" module will show an error message if the selected attachment is not a valid image file, or the "Branches" module will issue a warning if the value selected for the `Shape` parameter is likely to produce a suboptimal plot.
+
+<img src="ErrorWindow.png" align="left" width="320">
+
+If a module encounters an error, a yellow warning sign with a black exclamation mark will be drawn next to the module's name in the module list (1). Moving the mouse over this symbol will show the error message. If a module issues a warning, the warning will appear within the module's settings (2). The two buttons within module warnings can be used to dismiss the warning for the current session (3) or forever (4). Dismissed module warnings can be restored from the "Preferences" panel.
+
+A summary of the current warning and error messages can be accessed by clicking on the warning button in the status bar (<img src="ErrorWarningButton.png" style="height: 1.5em">, this button will only appear if there are any active warnings or errors). This will open the "Plot errors" dialog, which shows a list of all the warnings and errors that occurred while creating the plot. If you click on one of these messages, the module that issued it will be highlighted in the interface, making it easy to locate.
+
+
 
 # The "About" window
 
