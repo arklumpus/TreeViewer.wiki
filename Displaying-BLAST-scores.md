@@ -7,7 +7,7 @@ This example will show how to display BLAST scores on a tree containing the resu
 The first step in this example is to run a BLAST search for the gene of interest. This can be done e.g. using the BLAST online interface to [run a blastp analysis](https://blast.ncbi.nlm.nih.gov/Blast.cgi?PROGRAM=blastp&PAGE_TYPE=BlastSearch), using the accession number `B3QHD1` as a query sequence (this is the accession number of the _hpnP_ gene from _Rhodopseudomonas palustris_, an alphaproteobacterium). For simplicity, the search should be restricted to the `Synechococcales` group (taxid `1890424`), by entering this name in the `Organism` box.
 
 <p align="center">
-    <img src="BLASTExample/Blast1.svg " height="300" />
+    <img src="BLASTExample/Blast1.svg" height="300" />
 </p>
 
 Once the BLAST search finishes, the usual interface showing the best 100 matching sequences should appear; from this interface, it is possible to download a tree of these sequences by clicking on `Distance tree of results` (which will open a tree view page) and then, in the tree view interface, on `Tools`, then `Download`, and finally `ASN text file` (or `ASN binary file`).
@@ -20,7 +20,7 @@ Once the BLAST search finishes, the usual interface showing the best 100 matchin
 The resulting tree file (also available [here](BLASTExample/tree.asn)) can be opened and inspected in TreeViewer; clicking on a tip label will open the selection panel and, if you click on the "tag" button, you will see the many attributes associated with that tip, such as the accession number, organism name and more. The tree (as drawn by default by TreeViewer) should look similar to the following image:
 
 <p align="center">
-    <img src="BLASTExample/Tree1.svg " height="500" />
+    <img src="BLASTExample/Tree1.svg" height="500" />
 </p>
 
 ## Adding the scores to the tree
@@ -28,7 +28,7 @@ The resulting tree file (also available [here](BLASTExample/tree.asn)) can be op
 Unfortunately, the tree file that we downloaded from the BLAST interface does not contain information about the scores. These can be obtained by going back to the BLAST results page, clicking on `Download`, and then on `Hit Table (CSV)`. This will download a file (also available [here](BLASTExample/Alignment-HitTable.csv)) that contains a comma-separated table with the information from the BLAST search.
 
 <p align="center">
-    <img src="BLASTExample/Blast4.svg " height="300" />
+    <img src="BLASTExample/Blast4.svg" height="300" />
 </p>
 
 The contents of this file should look similar to the following:
@@ -87,7 +87,7 @@ When you click on OK, the program will:
 The tree should now look similar to the following figure:
 
 <p align="center">
-    <img src="BLASTExample/Tree2.svg " height="500" />
+    <img src="BLASTExample/Tree2.svg" height="500" />
 </p>
 
 
@@ -133,13 +133,13 @@ After adding the module, expand its options and set the `Taxon list` to the new 
 To draw the shapes highlighting the true orthologs, we need to add an instance of the _Node shapes_ Plot action module. This can be done by clicking on the `Add module` button in the Plot elements section and choosing the appropriate module. By default, this will draw a star at each of the tips of the tree, including the false positives at the bottom (the stars will be a bit small, so you may need to zoom in to actually see them). To make the stars only appear at the true orthologs, click on the wrench button next to the `Size` parameter: this will open a Number formatter window, in which you can set the `Attribute name` to `Ortholog` (i.e. the same attribute name that we used earlier) and the `Default value` to 0. This way, the size of the star will be `0` for all nodes except for the ones where this is overridden by the `Ortholog` attribute that we defined earlier. The tree should now look similar to the following figure:
 
 <p align="center">
-    <img src="BLASTExample/Tree5.svg " height="500" />
+    <img src="BLASTExample/Tree5.svg" height="500" />
 </p>
 
 Right now, each star is coloured in a random colour. To change this, uncheck the `Auto fill colour by node` check box and then change the `Fill colour` to an orange hue. If you wish to make the stars stand out even more, you can increase the `Stroke thickness` to `2` and set the `Stroke colour` to white. The tree should now look similar to the following:
 
 <p align="center">
-    <img src="BLASTExample/Tree6.svg " height="500" />
+    <img src="BLASTExample/Tree6.svg" height="500" />
 </p>
 
 ## Highlighting the query sequence
@@ -147,7 +147,7 @@ Right now, each star is coloured in a random colour. To change this, uncheck the
 If you have a keen eye, you might notice that there is a branch close to the true orthologs that is only drawn in white and not in any of the colours corresponding to the various bit scores (see screenshot below).
 
 <p align="center">
-    <img src="BLASTExample/Tree7.svg " height="500" />
+    <img src="BLASTExample/Tree7.svg" height="500" />
 </p>
 
 This branch corresponds to the query sequence: this sequence (obviously) does not have a bit score, because it is not a result of the BLAST search. It might be relevant to highlight this sequence in the tree: for example, in this case it is nice that this sequence appears to be an outgroup to the other sequences, since the query sequence comes from an Alphaproteobacterium and the BLAST matches are all from a small group of Cyanobacteria.
@@ -157,7 +157,7 @@ The first step is to make sure that the branch corresponding to this sequence is
 This should cause the branch corresponding to the query sequence to become visible on the tree; the tree should now look similar to the following figure:
 
 <p align="center">
-    <img src="BLASTExample/Tree8.svg " height="500" />
+    <img src="BLASTExample/Tree8.svg" height="500" />
 </p>
 
 To draw a shape at the node corresponding the query sequence, we will follow an approach similar to the one that we have used to highlight the "true orthologs": we will set an attribute on the branch corresponding to the query sequence, and then use that attribute to determine the size of the node shape.
@@ -169,7 +169,7 @@ You can now add a new instance of the _Node shapes_ module; click on the three d
 The tree should now look similar to the following figure:
 
 <p align="center">
-    <img src="BLASTExample/Tree9.svg " height="500" />
+    <img src="BLASTExample/Tree9.svg" height="500" />
 </p>
 
 ## Updating the legend
