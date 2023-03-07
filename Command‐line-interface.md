@@ -65,6 +65,13 @@ In addition to these settings defined by the modules, there are global settings 
 
 * `RibbonStyle`: determines the background colour of the ribbon. Possible values are: `Colourful` (default on Windows, note the British spelling) or `Grey` (default on macOS and Linux, again note the British spelling).
 
+* `EnableUndoStack`: determines whether all the elements that are necessary to allow undoing/redoing actions are enabled. The possible values are `True` (the default) or `False`. For example, `--set-global EnableUndoStack=False` disables this option. You should only need to disable this on very slow/memory-limited machines.
+
+* `PairwiseTreeComparisons`: when computing statistics such as distance metrics, determines whether the trees that are being compared should be trimmed down so that they only contain the set of leaves that are in common between all of them, or if they should be trimmed in a pairwise fashion (which is the default). For example `--set-global PairwiseTreeComparisons=False` tells the program to use global trimming.
+
+* `ClusterAccordingToRawDistances`: when creating plots of tree space, determines whether trees should be clustered according to the raw (Robinson-Foulds) distances, or according to the 2D metric induced by the multidimensional analysis (which is the default). For example, `--set-global ClusterAccordingToRawDistances=True` tells the program to use the raw distances.
+
+
 If a value is not specified for the setting, the setting is returned to its default value. For example, `--set-global ModuleRepositoryBaseUri=` resets the module repository URI to the default value.
 
 ## TreeViewerCommandLine
