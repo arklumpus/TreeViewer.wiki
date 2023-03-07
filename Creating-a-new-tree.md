@@ -130,7 +130,7 @@ For **DNA sequences**, the distance matrix can be computed using four different 
     $$d_{A,B} = -\frac{1}{2}\ln\left ( \left ( 1 - 2 \frac{ts_{A,B}}{m_{A,B} + M_{A,B}} - \frac{tv_{A,B}}{m_{A,B} + M_{A,B}} \right) \cdot \sqrt{1 - 2 \frac{tv_{A,B}}{m_{A,B} + M_{A,B}} }\right)$$
     With this metric, transitions (i.e., state changes from a purine to a purine, or from a pyrimidine to a pyrimidine) are allowed to happen at a different rate than transversions (i.e., state changes from a purine to a pyrimidine or vice versa).
 
-* The General Time Reversible (GTR) distance ([Rodríguez _et al._, 1990](https://doi.org/10.1016/S0022-5193(05)80104-3)), which uses some matrix manipulations to compute a distance metric that allows all transitions to happen at different rates. This distance is significantly slower than the other distance metrics, but this should not be too relevant in practice.
+* The General Time Reversible (GTR) distance ([Rodríguez _et al._, 1990](https://doi.org/10.1016/S0022-5193(05)80104-3)), which uses some matrix manipulations to compute a distance metric that allows all transitions to happen at different rates. Computing this distance is significantly slower than the other distance metrics, but this should not be too relevant in practice.
 
 For **protein (amino acid) sequences**, the distance matrix can also be computed using four different metrics:
 
