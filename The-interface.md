@@ -445,7 +445,7 @@ The default value is used if the node does not actually have the specified attri
 
 ## The "Colour formatter" window
 
-The "Colour formatter window is used to convert the value of an attribute into a colour.
+The "Colour formatter" window is used to convert the value of an attribute into a colour.
 
 <p align="center">
 <img src="ColourFormatter.svg" height="250">
@@ -459,3 +459,16 @@ If the attribute type that is selected is "Number", there additional options tha
 
 The default value is used if the node does not actually have the specified attribute, or if the attribute value is invalid or of the wrong type (e.g. if the selected attribute type is "Number", but the actual value for the attribute is a text string).
 
+## The "Tree statistics" window
+
+The "Tree statistics" window can be opened by clicking on the `Stats` button in the status bar at the bottom of the plot interface. This window shows information about the current final transformed tree, the loaded trees, or a set of trees chosen by the user.
+
+<p align="center">
+<img src="TreeStatistics.png" height="500">
+</p>
+
+The main body of the window shows a report containing the statistics that have been computed about the tree(s), while the buttons in the ribbon interface can be used to export the current report in PDF or Markdown format; the `Compare` tab can be used to create a custom report.
+
+When moving the mouse over a plot in a report, some buttons will appear, which allow you to enlarge the plot or to export it in various formats. After a plot has been enlarged, a new tab will appear in the ribbon interface, containing a button to close the enlarged plot or to export it.
+
+For more information about this, see the [[Tree statistics]] example.
