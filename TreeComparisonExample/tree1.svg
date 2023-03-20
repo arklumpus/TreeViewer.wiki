@@ -1,0 +1,357 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 773.583604498253 771.6421465163111" version="1.1" style="font-synthesis: none;" xmlns="http://www.w3.org/2000/svg">
+  <defs id="Helvetica-glyphs-e15e8139-5024-47a3-a5f5-76f7465420b5">
+    <path id="Helvetica-t" d="M 554,-8 Q 466,16 372,16 Q 264,16 210,-45.5 Q 156,-107 156,-229 L 156,-951 L 31,-951 L 31,-1082 L 163,-1082 L 216,-1324 L 336,-1324 L 336,-1082 L 536,-1082 L 536,-951 L 336,-951 L 336,-268 Q 336,-190 361.5,-158.5 Q 387,-127 450,-127 Q 484,-127 554,-141 Z" />
+    <path id="Helvetica-5" d="M 1053,-459 Q 1053,-236 920.5,-108 Q 788,20 553,20 Q 356,20 235,-66 Q 114,-152 82,-315 L 264,-336 Q 293,-232 366,-179.5 Q 439,-127 557,-127 Q 702,-127 784,-214.5 Q 866,-302 866,-455 Q 866,-588 783.5,-670 Q 701,-752 561,-752 Q 488,-752 425,-729 Q 362,-706 299,-651 L 123,-651 L 170,-1409 L 971,-1409 L 971,-1256 L 334,-1256 L 307,-809 Q 424,-899 598,-899 Q 737,-899 839,-843.5 Q 941,-788 997,-689 Q 1053,-590 1053,-459 Z" />
+    <path id="Helvetica-1" d="M 1039,-153 L 1039,-0 L 156,-0 L 156,-153 L 515,-153 L 515,-1237 L 197,-1010 L 197,-1180 L 530,-1409 L 696,-1409 L 696,-153 Z" />
+    <path id="Helvetica-7" d="M 1036,-1263 Q 928,-1098 851.5,-969 Q 775,-840 731,-746 Q 642,-559 597.5,-377 Q 553,-195 553,-0 L 365,-0 Q 365,-140 394,-284.5 Q 423,-429 487,-588 Q 547,-737 639.5,-902.5 Q 732,-1068 862,-1256 L 105,-1256 L 105,-1409 L 1036,-1409 Z" />
+    <path id="Helvetica-4" d="M 881,-319 L 881,-0 L 711,-0 L 711,-319 L 47,-319 L 47,-459 L 692,-1409 L 881,-1409 L 881,-461 L 1079,-461 L 1079,-319 ZM 213,-461 L 711,-461 L 711,-1023 Q 711,-1069 711.5,-1114.5 Q 712,-1160 715,-1206 Q 692,-1162 675,-1134.5 Q 658,-1107 644,-1087 Z" />
+    <path id="Helvetica-2" d="M 1036,-153 L 1036,-0 L 103,-0 L 103,-127 Q 154,-244 226.5,-334 Q 299,-424 381,-496 Q 463,-568 543,-630 Q 583,-661 618.5,-692 Q 654,-723 686,-754 Q 750,-816 789.5,-884 Q 829,-952 829,-1038 Q 829,-1154 761,-1218 Q 693,-1282 572,-1282 Q 457,-1282 382.5,-1219.5 Q 308,-1157 295,-1044 L 111,-1061 Q 131,-1230 254.5,-1330 Q 378,-1430 572,-1430 Q 785,-1430 899.5,-1329.5 Q 1014,-1229 1014,-1044 Q 1014,-962 976.5,-881 Q 939,-800 865,-719 Q 828,-679 757,-616 Q 686,-553 582,-468 Q 467,-374 399,-298.5 Q 331,-223 301,-153 Z" />
+    <path id="Helvetica-3" d="M 1049,-389 Q 1049,-194 925,-87 Q 801,20 571,20 Q 357,20 229.5,-76.5 Q 102,-173 78,-362 L 264,-379 Q 300,-129 571,-129 Q 707,-129 784.5,-196 Q 862,-263 862,-395 Q 862,-510 773.5,-574.5 Q 685,-639 518,-639 L 416,-639 L 416,-795 L 514,-795 Q 662,-795 743.5,-859.5 Q 825,-924 825,-1038 Q 825,-1151 758.5,-1216.5 Q 692,-1282 561,-1282 Q 442,-1282 368.5,-1221 Q 295,-1160 283,-1049 L 102,-1063 Q 122,-1236 245.5,-1333 Q 369,-1430 563,-1430 Q 775,-1430 892.5,-1331.5 Q 1010,-1233 1010,-1057 Q 1010,-922 934.5,-837.5 Q 859,-753 715,-723 L 715,-719 Q 873,-702 961,-613 Q 1049,-524 1049,-389 Z" />
+    <path id="Helvetica-6" d="M 1049,-461 Q 1049,-238 928,-109 Q 807,20 594,20 Q 356,20 230,-157 Q 104,-334 104,-672 Q 104,-1038 235,-1234 Q 366,-1430 608,-1430 Q 768,-1430 868.5,-1358 Q 969,-1286 1010,-1143 L 838,-1112 Q 786,-1284 606,-1284 Q 452,-1284 367.5,-1140.5 Q 283,-997 283,-725 Q 332,-816 421,-863.5 Q 510,-911 625,-911 Q 820,-911 934.5,-789 Q 1049,-667 1049,-461 ZM 866,-453 Q 866,-606 791,-689 Q 716,-772 582,-772 Q 456,-772 378.5,-698.5 Q 301,-625 301,-496 Q 301,-388 338,-304 Q 375,-220 439.5,-172.5 Q 504,-125 588,-125 Q 718,-125 792,-212.5 Q 866,-300 866,-453 Z" />
+    <path id="Helvetica-9" d="M 1042,-733 Q 1042,-370 909.5,-175 Q 777,20 532,20 Q 367,20 267.5,-49.5 Q 168,-119 125,-274 L 297,-301 Q 351,-125 535,-125 Q 690,-125 775,-269 Q 860,-413 864,-680 Q 824,-590 727,-535.5 Q 630,-481 514,-481 Q 388,-481 294,-540 Q 200,-599 148,-706 Q 96,-813 96,-956 Q 96,-1177 220,-1303.5 Q 344,-1430 565,-1430 Q 800,-1430 921,-1256 Q 1042,-1082 1042,-733 ZM 846,-907 Q 846,-1077 768,-1180.5 Q 690,-1284 559,-1284 Q 429,-1284 354,-1195.5 Q 279,-1107 279,-956 Q 279,-802 354,-712.5 Q 429,-623 557,-623 Q 635,-623 700.5,-659 Q 766,-695 806,-759.5 Q 846,-824 846,-907 Z" />
+    <path id="Helvetica-0" d="M 1059,-705 Q 1059,-352 934.5,-166 Q 810,20 567,20 Q 324,20 202,-165 Q 80,-350 80,-705 Q 80,-1068 198.5,-1249 Q 317,-1430 573,-1430 Q 822,-1430 940.5,-1247 Q 1059,-1064 1059,-705 ZM 876,-705 Q 876,-909 845.5,-1036.5 Q 815,-1164 748,-1224 Q 681,-1284 573,-1284 Q 463,-1284 394,-1225 Q 325,-1166 293.5,-1038.5 Q 262,-911 262,-705 Q 262,-505 294.5,-377 Q 327,-249 395,-188 Q 463,-127 569,-127 Q 728,-127 802,-269 Q 876,-411 876,-705 Z" />
+    <path id="Helvetica-8" d="M 1050,-393 Q 1050,-198 926,-89 Q 802,20 570,20 Q 344,20 216.5,-87 Q 89,-194 89,-391 Q 89,-529 168,-623 Q 247,-717 370,-737 L 370,-741 Q 255,-768 188.5,-858 Q 122,-948 122,-1069 Q 122,-1230 242.5,-1330 Q 363,-1430 566,-1430 Q 774,-1430 894.5,-1332 Q 1015,-1234 1015,-1067 Q 1015,-946 948,-856 Q 881,-766 765,-743 L 765,-739 Q 900,-717 975,-624.5 Q 1050,-532 1050,-393 ZM 828,-1057 Q 828,-1296 566,-1296 Q 306,-1296 306,-1057 Q 306,-936 374.5,-872.5 Q 443,-809 568,-809 Q 695,-809 761.5,-867.5 Q 828,-926 828,-1057 ZM 863,-410 Q 863,-541 785,-607.5 Q 707,-674 566,-674 Q 429,-674 352,-602.5 Q 275,-531 275,-406 Q 275,-261 349.5,-188 Q 424,-115 572,-115 Q 719,-115 791,-185.5 Q 863,-256 863,-410 Z" />
+  </defs>
+  <defs />
+  <style>	</style>
+  <path d="M 0 0 L 773.583604498253 0 L 773.583604498253 771.6421465163111 L 0 771.6421465163111 Z " stroke="none" fill="#FFFFFF" fill-opacity="1" transform="matrix(1,0,0,1,0,0)" />
+  <path d="M 354.50394661245485 366.13067173880995 L 371.34167061977183 385.9176928690737 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="9c07aa8f-7e5b-4fee-a75d-6d7f4caf6e8b" />
+  <path d="M 371.34167061977183 385.9176928690737 L 581.8612808995083 466.94923629745534 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="da2c0064-0b58-4ab0-ac3f-edbf634bc7c2" />
+  <path d="M 581.8612808995083 466.94923629745534 L 663.8992401326633 477.0246882361515 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="ba03e96d-cd31-42df-956b-49f98de7c1e5" />
+  <path d="M 663.8992401326633 477.0246882361515 L 700 479.2327619884558 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="127ed416-3321-4538-884f-1515a79d8361" />
+  <path d="M 663.8992401326633 477.0246882361515 L 685.6548970769437 481.05933301351024 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="9f0d0234-ca47-4191-9ca7-ced745339f35" />
+  <path d="M 581.8612808995083 466.94923629745534 L 600.9338103326701 477.14271770063124 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="ed951036-adf0-4a7d-b2e7-5fa65a6dfae4" />
+  <path d="M 600.9338103326701 477.14271770063124 L 696.3974101502608 507.29770664449865 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="98a1563a-4c17-41ed-bd1f-9381e1175b9f" />
+  <path d="M 600.9338103326701 477.14271770063124 L 649.9244205525916 507.36807552581934 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="50feb861-e0fa-4009-b84b-363797d5f984" />
+  <path d="M 649.9244205525916 507.36807552581934 L 672.1769242523316 517.5479674734821 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="be6ace11-c54c-428d-9426-3c5e778667e3" />
+  <path d="M 649.9244205525916 507.36807552581934 L 651.4623135334193 508.45433226397694 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="1e402d04-dc78-42a0-ae5e-d026c4b8155c" />
+  <path d="M 651.4623135334193 508.45433226397694 L 668.3435159567877 518.8693971401898 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="e64c30fa-5ef5-4416-9cb7-d849e9f59f37" />
+  <path d="M 651.4623135334193 508.45433226397694 L 669.2175165678609 522.7340383263821 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="db7bf6f4-5125-4e15-8995-9a8aaec3445d" />
+  <path d="M 371.34167061977183 385.9176928690737 L 374.96633515428175 396.76288144476644 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="f1534d9c-ea92-426d-a9bb-858f6ea2584f" />
+  <path d="M 374.96633515428175 396.76288144476644 L 588.0047129086454 617.3136998352821 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="a663342c-e3db-43b1-a8f9-2fa5c784f536" />
+  <path d="M 374.96633515428175 396.76288144476644 L 380.7240606246865 418.5638139827333 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="aaec02fc-7430-49a4-a0ab-819d0f592db4" />
+  <path d="M 380.7240606246865 418.5638139827333 L 522.3777145070261 608.1086987566014 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="210b922b-82dc-4f81-ad96-32726529a9e4" />
+  <path d="M 380.7240606246865 418.5638139827333 L 393.5998594696671 484.1831357155814 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="1c3d5af8-6e73-484d-846d-6e3a1defd15d" />
+  <path d="M 393.5998594696671 484.1831357155814 L 416.80274804336034 532.1198677748629 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="51704697-cff8-42a6-ab99-01a196c06dfa" />
+  <path d="M 416.80274804336034 532.1198677748629 L 504.2147294467291 686.697759419639 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="f5ba0cc0-68b8-47cd-862a-97ad0d11c13f" />
+  <path d="M 416.80274804336034 532.1198677748629 L 466.8395784358136 654.9822391763126 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="aad1621e-9b0e-4211-8282-3928c11fdb0b" />
+  <path d="M 393.5998594696671 484.1831357155814 L 400.7301469303603 594.3625509129256 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="6efff74b-ea14-4f18-b0f1-925058a0afdf" />
+  <path d="M 400.7301469303603 594.3625509129256 L 425.82544313904083 689.3828610124411 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="5487e7de-7dfe-4de8-abb1-fd99d0806e5b" />
+  <path d="M 400.7301469303603 594.3625509129256 L 400.7301469303603 605.9669322771169 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="a3db12a5-5d65-4b81-b172-14d91c359f10" />
+  <path d="M 400.7301469303603 605.9669322771169 L 412.94925866452917 700 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="da798e0a-5046-430d-accb-e147558b4717" />
+  <path d="M 400.7301469303603 605.9669322771169 L 396.33261642355967 673.9189387316594 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="b6c2e862-040d-4f17-988f-66cba4d3dfc2" />
+  <path d="M 396.33261642355967 673.9189387316594 L 396.33261642355967 686.4113647173624 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="88309a46-ecd8-4060-9111-596e418b8c1e" />
+  <path d="M 396.33261642355967 673.9189387316594 L 393.7318841849409 693.933063820577 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="523f7533-65a0-415c-8a24-911522f71012" />
+  <path d="M 354.50394661245485 366.13067173880995 L 326.0136829761498 375.1301604088605 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="fd9e03e9-5a5a-4aba-8b20-3474bc395bc3" />
+  <path d="M 326.0136829761498 375.1301604088605 L 275.16450567811734 527.2735964332269 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="9fc89690-de61-4842-9a19-b74cd0a767a8" />
+  <path d="M 275.16450567811734 527.2735964332269 L 231.53058198653756 692.4881818900166 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="b9f5b2f7-4c13-41f4-ba10-79f19d3f5329" />
+  <path d="M 275.16450567811734 527.2735964332269 L 220.07820788511862 662.5346256689048 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="23f3597c-1b5b-4519-9c6e-af00268525c7" />
+  <path d="M 326.0136829761498 375.1301604088605 L 319.9574126495495 376.2533119416352 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="fafd3a1c-7df2-441f-9412-9bfeccc407cc" />
+  <path d="M 319.9574126495495 376.2533119416352 L 308.91513768753015 393.1690367474168 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="0a5bb2e7-dfdc-454c-8d36-0713dad9c8da" />
+  <path d="M 308.91513768753015 393.1690367474168 L 163.8415649158553 649.7147259354696 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="4d63077e-486c-4b06-a28e-74d0e2e270ac" />
+  <path d="M 308.91513768753015 393.1690367474168 L 137.3401260743071 622.7512954113279 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="df0d8f8f-23db-4ba6-96ee-e74c0e8afb25" />
+  <path d="M 319.9574126495495 376.2533119416352 L 197.07841567808765 383.76910631602624 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="1e5b0653-e7e5-4ce3-9a4b-25c6d27a118b" />
+  <path d="M 197.07841567808765 383.76910631602624 L 71.70715497024203 513.5613739967714 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="dd01274a-fd64-47b0-b888-25bfcfa5c98e" />
+  <path d="M 197.07841567808765 383.76910631602624 L 144.18062075150638 383.7691063160262 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="530883f4-fd5e-46b8-96d9-04fec9b100a3" />
+  <path d="M 144.18062075150638 383.7691063160262 L 108.1679307680631 403.0164057846688 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="66044324-026e-4282-a1f5-45b26d9f1756" />
+  <path d="M 108.1679307680631 403.0164057846688 L 9.121667517478786 482.67483171505006 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="98840f79-9ba5-4e9d-8506-030386ebca9f" />
+  <path d="M 108.1679307680631 403.0164057846688 L 60.6478109492592 424.75551845364305 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="480cc5bc-5abf-4c99-8f4c-7b119c80def5" />
+  <path d="M 60.6478109492592 424.75551845364305 L 6.926551158707326 457.8995085509339 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="cae1ee54-59ef-4968-8d38-13a6b6bfb5f9" />
+  <path d="M 60.6478109492592 424.75551845364305 L 47.81878586749377 429.6935653257397 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="a6be297a-176f-4219-9d0c-48d7588de1dc" />
+  <path d="M 47.81878586749377 429.6935653257397 L 10.433439216542505 446.79630551479306 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="db64f0a2-7173-4522-b5d2-ec9220da3b9b" />
+  <path d="M 47.81878586749377 429.6935653257397 L 19.436041155092806 438.6590909777626 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="163d553d-85c2-4652-97a5-e7698805516e" />
+  <path d="M 144.18062075150638 383.7691063160262 L 85.36149855072318 369.0871111193197 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="aa10a320-cd1f-42c2-9a3a-2d0be12ae598" />
+  <path d="M 85.36149855072318 369.0871111193197 L 77.35327976804474 369.57692733819493 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="41d77c8a-4e54-4fa9-a165-1615f6e3e89c" />
+  <path d="M 77.35327976804474 369.57692733819493 L 18.45782718581077 380.4992465666913 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="bdc37b84-4e5a-43dc-a21d-d07587cfa8d8" />
+  <path d="M 77.35327976804474 369.57692733819493 L 20.23486935607261 369.5769273381949 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="ad288d04-9bd1-49fa-883f-3306ff5e09bc" />
+  <path d="M 20.23486935607261 369.5769273381949 L 0 370.81457674143843 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="15af136b-5846-412b-92ab-88a1519c6ee0" />
+  <path d="M 20.23486935607261 369.5769273381949 L 8.461504719659557 368.85681902120916 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="851962f2-8217-4b3d-bd75-eb4a87a57b6e" />
+  <path d="M 85.36149855072318 369.0871111193197 L 80.10009689331314 366.68016846296075 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="38e8340b-3459-4fa4-b98f-a30378fb1fc1" />
+  <path d="M 80.10009689331314 366.68016846296075 L 3.3498311891675208 352.4466263788393 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="2cd26e1e-de5d-4316-b900-a357314b8392" />
+  <path d="M 80.10009689331314 366.68016846296075 L 58.932289944661626 355.3668475301889 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="89407eb9-9bb7-4285-a010-675124a984d8" />
+  <path d="M 58.932289944661626 355.3668475301889 L 8.700655387369986 339.499706676483 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="bb1187b0-5058-4dd9-855d-65ce055a50a0" />
+  <path d="M 58.932289944661626 355.3668475301889 L 42.195129356954105 345.0406510311018 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="c5fc53a2-590f-4849-a1d7-7f95e003a989" />
+  <path d="M 42.195129356954105 345.0406510311018 L 4.501189226736888 327.7967380411325 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="846a2d68-6598-4f5c-af4c-daef7dbdc39e" />
+  <path d="M 42.195129356954105 345.0406510311018 L 25.1530568576486 333.0033595450723 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="a1906b88-ea1f-492a-8785-572e024f60e3" />
+  <path d="M 25.1530568576486 333.0033595450723 L 9.456515393304793 323.31918577691675 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="dc8a3952-b362-4555-8e96-7542f523a8b9" />
+  <path d="M 25.1530568576486 333.0033595450723 L 15.474595930130665 325.2194115432759 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="cf3f58a8-27c4-4fa4-9544-5e05265d0331" />
+  <path d="M 354.50394661245485 366.13067173880995 L 401.6902285223249 250.26764749060817 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="d3f46f1e-d02b-4b6c-a1b5-d00f238bf478" />
+  <path d="M 401.6902285223249 250.26764749060817 L 383.1360871345829 211.93513981729163 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="5c488ba0-d88a-4001-b720-3c4e247692f1" />
+  <path d="M 383.1360871345829 211.93513981729163 L 228.5144172523719 51.860996402860245 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="40fd4e22-26e8-477d-a879-aca018042773" />
+  <path d="M 383.1360871345829 211.93513981729163 L 347.58808399116134 124.64919603285689 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="a7145829-6483-426a-8a74-0c91efab4efc" />
+  <path d="M 347.58808399116134 124.64919603285689 L 342.3953222874877 116.69437438030123 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="8384ab05-e825-427c-b422-9cd8a339e6c3" />
+  <path d="M 342.3953222874877 116.69437438030123 L 287.8641728394325 43.726962983320405 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="b3ee6afb-49be-4699-9083-b2a40d1b954e" />
+  <path d="M 342.3953222874877 116.69437438030123 L 296.15320813930333 34.92059010651351 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="a9ff17bf-f769-44fc-9b23-a930aa75551e" />
+  <path d="M 347.58808399116134 124.64919603285689 L 325.41954729924123 40.71070758456743 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="7127c0e7-56a1-47b9-ab1c-865fc15ad434" />
+  <path d="M 325.41954729924123 40.71070758456743 L 319.4947590851708 26.1627531213718 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="c89693ce-360e-4c09-a0cf-ba448e0b1ffa" />
+  <path d="M 325.41954729924123 40.71070758456743 L 321.9685043637257 23.123053457169508 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="fb32e656-7013-4f4f-bac7-c67cde55cfb4" />
+  <path d="M 321.9685043637257 23.123053457169508 L 320.9242731892133 19.169198153264748 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="53980e53-5c2f-4cfd-8353-500c71661c05" />
+  <path d="M 321.9685043637257 23.123053457169508 L 321.22122662846925 17.372323009989763 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="6aa0f752-bfee-43c7-bfbb-56284b04650a" />
+  <path d="M 401.6902285223249 250.26764749060817 L 409.86380542949905 241.80584311969048 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="ded4a7d7-cae6-4442-962b-b700da79c647" />
+  <path d="M 409.86380542949905 241.80584311969048 L 429.5263481583962 182.9744721770169 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="2bcdc529-08fa-4b1c-88e2-3c81f35a68c2" />
+  <path d="M 429.5263481583962 182.9744721770169 L 440.54264946087756 12.747164815819 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="93f4c484-f78d-4b63-aab6-76ea35a07eb9" />
+  <path d="M 440.54264946087756 12.747164815819 L 440.54264946087756 1.5059157904121718 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="630f6608-ea7b-44c9-ab03-c9c6d94ef00f" />
+  <path d="M 440.54264946087756 12.747164815819 L 441.39157344384216 6.21420823776658 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="0daaa806-4cc7-47cf-aed6-fde01c7467df" />
+  <path d="M 429.5263481583962 182.9744721770169 L 431.71706471581416 178.44849290951143 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="e8d995bc-c011-4cd7-9f17-5370530b287a" />
+  <path d="M 431.71706471581416 178.44849290951143 L 472.97874633096427 22.21611574622243 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="9c1ffd9d-aef0-46c7-8f45-0fd20e0a8260" />
+  <path d="M 431.71706471581416 178.44849290951143 L 439.88343591964446 164.00721812303163 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="51a04675-ecbc-4192-8659-147b2fde1705" />
+  <path d="M 439.88343591964446 164.00721812303163 L 506.6768834394391 0 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="8493df59-845e-4d05-8ab3-6f16e8e92f51" />
+  <path d="M 439.88343591964446 164.00721812303163 L 453.95259798141944 142.45458748274157 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="45d36ff4-0453-48cf-9273-a5e4beba3901" />
+  <path d="M 453.95259798141944 142.45458748274157 L 517.9022785927707 29.367037680575567 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="8b4d5481-40f2-4617-b2bb-e2f2cb5dbdd8" />
+  <path d="M 453.95259798141944 142.45458748274157 L 532.9529637634756 36.74524064378819 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="3c4f13a8-ccd5-4964-b41a-f604757cae5e" />
+  <path d="M 409.86380542949905 241.80584311969048 L 510.75202363264 195.65233275706964 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="5ff461af-9b6a-4d14-8e27-530b35551d3c" />
+  <path d="M 510.75202363264 195.65233275706964 L 551.8042462885086 162.63588841694715 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="37cd3655-0df6-41aa-a10b-077c44008c80" />
+  <path d="M 551.8042462885086 162.63588841694715 L 608.0089836564163 104.44918537037758 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="f8096a0c-23e1-407c-9732-74304cd2d8cc" />
+  <path d="M 551.8042462885086 162.63588841694715 L 592.079306857967 134.18848897583925 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="37ee1819-bb6c-42a9-8b3a-45774c99cb5c" />
+  <path d="M 592.079306857967 134.18848897583925 L 621.3007530377786 110.68700260270829 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="1c246ffb-15d1-42f2-acf5-1b67eaec683e" />
+  <path d="M 592.079306857967 134.18848897583925 L 618.4166024795594 117.93937142582587 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="9b91eeaa-26ad-4413-93c3-6227328b1abb" />
+  <path d="M 510.75202363264 195.65233275706964 L 516.0464563490732 194.33077553548085 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="e7f0c5e2-223e-4ee0-8919-f1e3a3d39e4c" />
+  <path d="M 516.0464563490732 194.33077553548085 L 573.557412445916 172.19411315815339 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="0441f4da-849c-4ad8-8fc8-92caf1d9375b" />
+  <path d="M 573.557412445916 172.19411315815339 L 632.0424201069892 145.43887399129434 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="db73fe8c-eff4-48f9-9d22-23d0186adae4" />
+  <path d="M 573.557412445916 172.19411315815339 L 652.9879116051625 147.1036511545239 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="0c98ab61-3f21-4191-80d9-126c4101939e" />
+  <path d="M 516.0464563490732 194.33077553548085 L 656.5334783135166 177.07693047345919 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="31ccd31e-967d-472b-bdee-515c6f22a1e5" />
+  <path d="M 656.5334783135166 177.07693047345919 L 670.1785062726183 174.5464235375803 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="0b6b4fd9-d899-4e0c-a706-755c6c8fc482" />
+  <path d="M 656.5334783135166 177.07693047345919 L 669.2718773563716 176.2977966082367 " stroke="#000000" stroke-opacity="1" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="matrix(1,0,0,1,38.5212680631344,38.2381173365828)" id="1f70a129-0305-45aa-a2c6-fb3a66926d20" />
+  <g transform="matrix(0.9981347029127873,0.06105010107446172,-0.06105010107446172,0.9981347029127873,743.1552615296189,521.1506489581241), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="127ed416-3321-4538-884f-1515a79d8361">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-5" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.983234882287675,0.18234353910336934,-0.18234353910336934,0.983234882287675,728.3248862862218,523.5248151145224), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="9f0d0234-ca47-4191-9ca7-ced745339f35">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-7" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9535580261616484,0.30120938023690613,-0.30120938023690613,0.9535580261616484,738.5223348412761,550.2292511839183), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="98a1563a-4c17-41ed-bd1f-9381e1175b9f">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-5" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9093613498815788,0.4160071337628151,-0.4160071337628151,0.9093613498815788,713.694170607598,560.895547998412), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="be6ace11-c54c-428d-9426-3c5e778667e3">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-1" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.8510584557889783,0.5250709521865399,-0.5250709521865399,0.8510584557889783,709.1782973906941,562.5945155596283), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="e64c30fa-5ef5-4416-9cb7-d849e9f59f37">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-2" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.7792488776614466,0.6267145974551541,-0.6267145974551541,0.7792488776614466,709.3591098994202,566.6962338441662), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="db7bf6f4-5125-4e15-8995-9a8aaec3445d">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-6" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.6947510550589102,0.7192502843200905,-0.7192502843200905,0.6947510550589102,627.4177063593328,661.4335984354954), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="a663342c-e3db-43b1-a8f9-2fa5c784f536">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-7" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.5986332448673163,0.8010232444440222,-0.8010232444440222,0.5986332448673163,561.0348184982129,652.3000566897542), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="210b922b-82dc-4f81-ad96-32726529a9e4">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-7" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.4922359330874394,0.8704618235037869,-0.8704618235037869,0.4922359330874394,542.115896185132,730.8582917490324), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="f5ba0cc0-68b8-47cd-862a-97ad0d11c13f">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-2" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.37717915840588506,0.9261403146738773,-0.9261403146738773,0.37717915840588506,503.9996120331651,699.011519239772), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="aad1621e-9b0e-4211-8282-3928c11fdb0b">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-1" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.25534919257484306,0.9668488971144228,-0.9668488971144228,0.25534919257484306,462.254360335604,733.1898734684493), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="5487e7de-7dfe-4de8-abb1-fd99d0806e5b">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-3" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.1288614368898513,0.9916626089969728,-0.9916626089969728,0.1288614368898513,448.72385182598964,743.4858098756437), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="da798e0a-5046-430d-accb-e147558b4717">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(-1.8369701987210297E-16,-1,1,-1.8369701987210297E-16,438.30888448669407,737.4794820539453), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="88309a46-ecd8-4060-9111-596e418b8c1e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.12886143688985569,-0.9916626089969721,0.9916626089969721,0.12886143688985569,433.2279823925137,751.054234569929), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="523f7533-65a0-415c-8a24-911522f71012">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-4" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.2553491925748437,-0.9668488971144226,0.9668488971144226,0.2553491925748437,268.6791123730025,749.4153338798674), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="b9f5b2f7-4c13-41f4-ba10-79f19d3f5329">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-9" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.3771791584058844,-0.9261403146738774,0.9261403146738774,0.3771791584058844,254.77449698595507,719.2983350591301), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="23f3597c-1b5b-4519-9c6e-af00268525c7">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-4" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.4922359330874396,-0.8704618235037869,0.8704618235037869,0.4922359330874396,196.2552091988426,705.7521397963587), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="4d63077e-486c-4b06-a28e-74d0e2e270ac">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-0" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.5986332448673163,-0.8010232444440222,0.8010232444440222,0.5986332448673163,170.89855035576275,673.3849041298065), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="df0d8f8f-23db-4ba6-96ee-e74c0e8afb25">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-8" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.6947510550589098,-0.719250284320091,0.719250284320091,0.6947510550589098,103.74395165259921,563.4712373857614), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="dd01274a-fd64-47b0-b888-25bfcfa5c98e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.779248877661447,-0.6267145974551535,0.6267145974551535,0.779248877661447,39.74965684701352,531.682079742348), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="98840f79-9ba5-4e9d-8506-030386ebca9f">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-6" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.8510584557889784,-0.5250709521865397,0.5250709521865397,0.8510584557889784,32.82836418351263,507.9183786723015), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="cae1ee54-59ef-4968-8d38-13a6b6bfb5f9">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-1" transform="translate(1553.984,0)" />
+  </g>
+  <g transform="matrix(0.909361349881579,-0.41600713376281484,0.41600713376281484,0.909361349881579,33.63741579067111,495.830024105629), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="db64f0a2-7173-4522-b5d2-ec9220da3b9b">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-9" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9535580261616486,-0.30120938023690536,0.30120938023690536,0.9535580261616486,41.39229437019931,485.74254087364557), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="163d553d-85c2-4652-97a5-e7698805516e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-6" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9832348822876755,-0.18234353910336612,0.18234353910336612,0.9832348822876755,39.49608220941729,425.4833760630391), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="bdc37b84-4e5a-43dc-a21d-d07587cfa8d8">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-9" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9981347029127874,-0.061050101074458345,0.061050101074458345,0.9981347029127874,20.3731412202214,413.56906342668395), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="15af136b-5846-412b-92ab-88a1519c6ee0">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-7" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9981347029127869,0.06105010107446607,-0.06105010107446607,0.9981347029127869,28.346888568822372,409.4065255434919), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="851962f2-8217-4b3d-bd75-eb4a87a57b6e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-6" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9832348822876751,0.1823435391033685,-0.1823435391033685,0.9832348822876751,23.07274513541458,390.70227928227285), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="2cd26e1e-de5d-4316-b900-a357314b8392">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-5" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9535580261616479,0.3012093802369077,-0.3012093802369077,0.9535580261616479,28.543433651597756,375.4504578788099), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="bb1187b0-5058-4dd9-855d-65ce055a50a0">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-0" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9093613498815777,0.41600713376281745,-0.41600713376281745,0.9093613498815777,29.940926916097073,363.7893124411357), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="846a2d68-6598-4f5c-af4c-daef7dbdc39e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-7" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.8510584557889753,0.5250709521865448,-0.5250709521865448,0.8510584557889753,30.4243325940605,354.7753868782415), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="dc8a3952-b362-4555-8e96-7542f523a8b9">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-0" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.7792488776614422,0.6267145974551595,-0.6267145974551595,0.7792488776614422,37.451897923401816,354.57288979438016), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="cf3f58a8-27c4-4fa4-9544-5e05265d0331">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-8" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.69475105505891,0.7192502843200907,-0.7192502843200907,0.69475105505891,251.78139618349027,79.26551839547453), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="40fd4e22-26e8-477d-a879-aca018042773">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-2" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.5986332448673165,0.801023244444022,-0.801023244444022,0.5986332448673165,312.57514612520663,69.24048275603447), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="b3ee6afb-49be-4699-9083-b2a40d1b954e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-8" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.49223593308743907,0.8704618235037871,-0.8704618235037871,0.49223593308743907,322.6087493329966,58.82055344364278), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="a9ff17bf-f769-44fc-9b23-a930aa75551e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-9" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.3771791584058844,0.9261403146738775,-0.9261403146738775,0.3771791584058844,347.8627465000811,48.603702449783086), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="c89693ce-360e-4c09-a0cf-ba448e0b1ffa">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-3" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.255349192574834,0.9668488971144252,-0.9668488971144252,0.255349192574834,351.4010007068571,40.438962817535554), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="53980e53-5c2f-4cfd-8353-500c71661c05">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-3" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.1288614368898418,0.991662608996974,-0.991662608996974,0.1288614368898418,353.94743487862263,37.748276234573936), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="6aa0f752-bfee-43c7-bfbb-56284b04650a">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-8" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(6.123233995736766E-17,1,-1,6.123233995736766E-17,475.618917524012,21.244033126994978), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="630f6608-ea7b-44c9-ab03-c9c6d94ef00f">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-0" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.1288614368898427,-0.9916626089969739,0.9916626089969739,0.1288614368898427,483.909472346482,40.08089080613952), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="0daaa806-4cc7-47cf-aed6-fde01c7467df">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.2553491925748439,-0.9668488971144226,0.9668488971144226,0.2553491925748439,516.0692524286459,56.64469390022062), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="9c1ffd9d-aef0-46c7-8f45-0fd20e0a8260">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-9" transform="translate(567.296,0)" />
+  </g>
+  <g transform="matrix(0.3771791584058863,-0.9261403146738767,0.9261403146738767,0.3771791584058863,550.2272852080404,35.049490802706835), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="8493df59-845e-4d05-8ab3-6f16e8e92f51">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-2" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.4922359330874402,-0.8704618235037864,0.8704618235037864,0.4922359330874402,561.8096319133497,65.07916796265123), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="8b4d5481-40f2-4617-b2bb-e2f2cb5dbdd8">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-8" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.5986332448673157,-0.8010232444440226,0.8010232444440226,0.5986332448673157,577.1451383737706,73.16667310583406), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="3c4f13a8-ccd5-4964-b41a-f604757cae5e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-1" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.6947510550589093,-0.7192502843200914,0.7192502843200914,0.6947510550589093,652.377611566069,141.59235621268587), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="f8096a0c-23e1-407c-9732-74304cd2d8cc">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-3" transform="translate(567.296,0)" />
+    <use href="#Helvetica-5" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.779248877661446,-0.6267145974551549,0.6267145974551549,0.779248877661446,665.7604099458039,148.57006652517728), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="1c246ffb-15d1-42f2-acf5-1b67eaec683e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-5" transform="translate(567.296,0)" />
+    <use href="#Helvetica-0" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.851058455788977,-0.525070952186542,0.525070952186542,0.851058455788977,662.8454945811827,156.51598280942858), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="9b91eeaa-26ad-4413-93c3-6227328b1abb">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-5" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9093613498815782,-0.4160071337628165,0.4160071337628165,0.9093613498815782,676.4072352928621,184.79210657946953), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="db73fe8c-eff4-48f9-9d22-23d0186adae4">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-4" transform="translate(567.296,0)" />
+    <use href="#Helvetica-6" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9535580261616482,-0.30120938023690674,0.30120938023690674,0.9535580261616482,697.1716024100971,187.1659103970846), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="0c98ab61-3f21-4191-80d9-126c4101939e">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-3" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9832348822876749,-0.18234353910336987,0.18234353910336987,0.9832348822876749,714.0884315477994,215.24317330928986), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="0b6b4fd9-d899-4e0c-a706-755c6c8fc482">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-1" transform="translate(567.296,0)" />
+    <use href="#Helvetica-4" transform="translate(1705.984,0)" />
+  </g>
+  <g transform="matrix(0.9981347029127872,-0.06105010107446312,0.06105010107446312,0.9981347029127872,712.8450268278452,217.68837635317203), scale(0.0048828125)" stroke="none" fill="#000000" fill-opacity="1" font-size="10" font-family="Helvetica" font-weight="regular" font-style="normal" id="1f70a129-0305-45aa-a2c6-fb3a66926d20">
+    <use href="#Helvetica-t" transform="translate(0,0)" />
+    <use href="#Helvetica-2" transform="translate(567.296,0)" />
+    <use href="#Helvetica-4" transform="translate(1705.984,0)" />
+  </g>
+</svg>
