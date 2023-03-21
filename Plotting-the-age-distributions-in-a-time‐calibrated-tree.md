@@ -192,5 +192,7 @@ You can now save the tree file or the plot as a PDF or SVG file using the items 
 
 * You do not have to necessarily use TreeViewer's consensus tree for the plot. You could also use another program to compute the consensus tree, and open that file with TreeViewer. Then, instead of using the _Set up age distributions_ module, you can use the _Set up age distributions (attachment)_ module, which computes the age distributions based on the trees contained in an attachment.
 
+* Some molecular clock dating programs (e.g., MrBayes, RevBayes, Phylobayes) output the age estimates as multiple tree samples, as in the file used in this example. Other programs (e.g., MCMCtree), instead, produce a text file containing a table with the age estimates for each node. If you are using the second kind of program, you can plot the age estimates by adding the text file (e.g., `mcmc.txt` from MCMCtree) as an attachment, using the _Set up age distributions (attachment)_ module, and setting the `Format` to `Table`.
+
 * You can also use a different colour for each "interesting" node.
 
