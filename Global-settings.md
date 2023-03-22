@@ -64,7 +64,7 @@ Checkboxes are specified by the `CheckBox` keyword; the default value can be eit
 ("Test checkbox", "CheckBox:true")
 ```
 <p>
-    <img src="Global_CheckBox.png" height=35>
+    <img src="Global_CheckBox.png" height=41>
 </p>
 
 
@@ -94,7 +94,7 @@ Drop-down lists (sometimes known as combo boxes) are specified by the `ComboBox`
 ```
 
 <p>
-    <img src="Global_ComboBox.png" height=35>
+    <img src="Global_ComboBox.png" height=41>
 </p>
 
 <br />
@@ -123,7 +123,7 @@ Text boxes are specified by the `TextBox` keyword; the default value is the init
 ```
 
 <p>
-    <img src="Global_TextBox.png" height=35>
+    <img src="Global_TextBox.png" height=41>
 </p>
 
 <br />
@@ -171,9 +171,7 @@ For example, an increment of `100.123` would result in a default format string o
 ```
 
 <p>
-    <img src="Global_NUD1.png" height=35>
-    <img src="Global_NUD2.png" height=35>
-    <img src="Global_NUD3.png" height=35>
+    <img src="Global_NUD.png" height=107>
 </p>
 
 <br />
@@ -208,7 +206,7 @@ The measurement unit is decided base on the value:
 ```
 
 <p>
-    <img src="Global_FileSize.png" height=35>
+    <img src="Global_FileSize.png" height=41>
 </p>
 
 <br />
@@ -254,9 +252,7 @@ For example, an increment of `100.123` would result in a default format string o
 ```
 
 <p>
-    <img src="Global_Slider1.png" height=35>
-    <img src="Global_Slider2.png" height=35>
-    <img src="Global_Slider3.png" height=35>
+    <img src="Global_Slider.png" height=185>
 </p>
 
 <br />
@@ -304,7 +300,7 @@ Note that the default font size should also be specified as a _string_.
 ```
 
 <p>
-    <img src="Global_Font.png" height=35>
+    <img src="Global_Font.png" height=41>
 </p>
 
 <br />
@@ -333,7 +329,7 @@ Points are specified by the `Point` keyword; the default value is provided as a 
 ```
 
 <p>
-    <img src="Global_Point.png" height=35>
+    <img src="Global_Point.png" height=41>
 </p>
 
 <br />
@@ -362,7 +358,7 @@ Colour picker buttons are specified by the `Colour` keyword; the default value i
 ```
 
 <p>
-    <img src="Global_Colour.png" height=35>
+    <img src="Global_Colour.png" height=41>
 </p>
 
 <br />
@@ -391,5 +387,5 @@ Dash style buttons are specified by the `Dash` keyword; the default value is pro
 ```
 
 <p>
-    <img src="Global_Dash.png" height=35>
+    <img src="Global_Dash.png" height=41>
 </p>

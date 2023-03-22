@@ -47,7 +47,7 @@ When the button is clicked, the `OnParameterChange` method of the module is invo
 ("Test button", "Button:")
 ```
 <p>
-    <img src="Parameter_Button.png" height=35>
+    <img src="Parameter_Button.png" height=40>
 </p>
 
 
@@ -76,7 +76,7 @@ When one of the buttons is clicked, the `OnParameterChange` method of the module
 ("This is not displayed", "Buttons:[\"0\",\"1\",\"2\",\"3\"]")
 ```
 <p>
-    <img src="Parameter_Buttons.png" height=35>
+    <img src="Parameter_Buttons.png" height=40>
 </p>
 
 
@@ -103,7 +103,7 @@ Checkboxes are specified by the `CheckBox` keyword; the default value can be eit
 ("Test checkbox", "CheckBox:true")
 ```
 <p>
-    <img src="Parameter_CheckBox.png" height=35>
+    <img src="Parameter_CheckBox.png" height=40>
 </p>
 
 
@@ -197,7 +197,7 @@ public static Point[] PlotAction(TreeNode tree, Dictionary<string, object> param
 ("Test attribute format 2", "Formatter:[\"Test attribute type 2:\",\"0\",\"2\",\"0\",\"0\",\"false\",\"false\"," + System.Text.Json.JsonSerializer.Serialize(Modules.DefaultAttributeConverters[1]) + ",\"true\"]")
 ```
 <p>
-    <img src="Parameter_Formatter.png" height=140>
+    <img src="Parameter_Formatter.png" height="154">
 </p>
 
 
@@ -251,39 +251,7 @@ Groups are specified by the `Group` keyword. They are not _actually_ parameters,
 ("Long label which will be outside of the group.", "Label:[\"Left\",\"BoldItalic\"]")
 ```
 <p>
-    <img src="Parameter_Group.png" height=175>
-</p>
-
-<br />
-
-## Expander
-
-**Syntax**
-
-```CSharp
-"Expander:<count>"
-```
-
-Expanders are specified by the `Expander` keyword. They behave just like [groups](#group), but are instead displayed using an expander control that can be opened and closed. The value after the colon corresponds to the number of controls that belong in the expander.
-
-**Example**
-
-```CSharp
-("Test expander", "Expander:3"),
-("Test label 1", "Label:"),
-("Test label 2", "Label:[\"Center\",\"Bold\"]"),
-("Test label 3", "Label:[\"Right\",\"Italic\",\"#0072B2\"]"),
-("Long label which will be outside of the expander.", "Label:[\"Left\",\"BoldItalic\"]")
-```
-
-Closed:
-<p>
-    <img src="Parameter_Expander_closed.png" height=70>
-</p>
-
-Open:
-<p>
-    <img src="Parameter_Expander_open.png" height=175>
+    <img src="Parameter_Group.png" height=162>
 </p>
 
 <br />
@@ -310,7 +278,7 @@ Drop-down lists (sometimes known as combo boxes) are specified by the `ComboBox`
 ```
 
 <p>
-    <img src="Parameter_ComboBox.png" height=35>
+    <img src="Parameter_ComboBox.png" height=40>
 </p>
 
 <br />
@@ -337,7 +305,7 @@ Text boxes are specified by the `TextBox` keyword; the default value is the init
 ```
 
 <p>
-    <img src="Parameter_TextBox.png" height=35>
+    <img src="Parameter_TextBox.png" height=40>
 </p>
 
 <br />
@@ -366,7 +334,7 @@ The value of the parameter will be the name of the attribute that is selected.
 ```
 
 <p>
-    <img src="Parameter_AttributeSelector.png" height=35>
+    <img src="Parameter_AttributeSelector.png" height=40>
 </p>
 
 <br />
@@ -395,7 +363,7 @@ The value of the parameter will be either `"String"` or `"Number"`, depending on
 ```
 
 <p>
-    <img src="Parameter_AttributeType.png" height=35>
+    <img src="Parameter_AttributeType.png" height=40>
 </p>
 
 <br />
@@ -425,7 +393,7 @@ The value of the parameter will either be `null` (if the user has not selected a
 ```
 
 <p>
-    <img src="Parameter_Attachment.png" height=35>
+    <img src="Parameter_Attachment.png" height=40>
 </p>
 
 <br />
@@ -498,7 +466,7 @@ List<string> leafNames = tree.GetLeafNames();
 ```
 
 <p>
-    <img src="Parameter_Node.png" height=35>
+    <img src="Parameter_Node.png" height=64>
 </p>
 
 <br />
@@ -547,7 +515,7 @@ For example, an increment of `100.123` would result in a default format string o
 ("Test numeric box 3:", "NumericUpDown:90[\"0\",\"360\",\"1\",\"{0}°\"]")
 ```
 <p>
-    <img src="Parameter_NUD.png" height=105>
+    <img src="Parameter_NUD.png" height=106>
 </p>
 
 <br />
@@ -636,7 +604,7 @@ public static Point[] PlotAction(TreeNode tree, Dictionary<string, object> param
 ```
 
 <p>
-    <img src="Parameter_NUDByNode.png" height=35>
+    <img src="Parameter_NUDByNode.png" height=40>
 </p>
 
 <br />
@@ -685,7 +653,7 @@ For example, an increment of `100.123` would result in a default format string o
 ```
 
 <p>
-    <img src="Parameter_Slider.png" height=175>
+    <img src="Parameter_Slider.png" height=177>
 </p>
 
 <br />
@@ -731,7 +699,7 @@ Note that the default font size should also be specified as a _string_.
 ```
 
 <p>
-    <img src="Parameter_Font.png" height=35>
+    <img src="Parameter_Font.png" height=40>
 </p>
 
 <br />
@@ -758,7 +726,7 @@ Points are specified by the `Point` keyword; the default value is provided as a 
 ```
 
 <p>
-    <img src="Global_Point.png" height=35>
+    <img src="Parameter_Point.png" height=66>
 </p>
 
 <br />
@@ -785,7 +753,7 @@ Colour picker buttons are specified by the `Colour` keyword; the default value i
 ```
 
 <p>
-    <img src="Parameter_Colour.png" height=35>
+    <img src="Parameter_Colour.png" height=40>
 </p>
 
 <br />
@@ -881,7 +849,7 @@ public static Point[] PlotAction(TreeNode tree, Dictionary<string, object> param
 ```
 
 <p>
-    <img src="Parameter_ColourByNode.png" height=35>
+    <img src="Parameter_ColourByNode.png" height=40>
 </p>
 
 <br />
@@ -968,7 +936,7 @@ public static void Transform(ref TreeNode tree, Dictionary<string, object> param
 ```
 
 <p>
-    <img src="Parameter_SourceCode.png" height=35>
+    <img src="Parameter_SourceCode.png" height=40>
 </p>
 
 <br />
@@ -1040,7 +1008,7 @@ public static Point[] PlotAction(TreeNode tree, Dictionary<string, object> param
 ```
 
 <p>
-    <img src="Parameter_Markdown.png" height=35>
+    <img src="Parameter_Markdown.png" height=40>
 </p>
 
 <br />
@@ -1067,7 +1035,7 @@ Dash style buttons are specified by the `Dash` keyword; the default value is pro
 ```
 
 <p>
-    <img src="Parameter_Dash.png" height=35>
+    <img src="Parameter_Dash.png" height=40>
 </p>
 
 <br />
