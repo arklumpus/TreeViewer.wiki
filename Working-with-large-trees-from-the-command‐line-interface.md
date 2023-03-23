@@ -17,13 +17,13 @@ After you have downloaded the tree file, you should open a command-line window (
 After a few seconds, TreeViewerCommandLine will open, display the version number and wait for your input. Working with TreeViewerCommandline is rather similar to working with the graphical interface of TreeViewer, except that the tree is manipulated by issuing commands in the prompt, rather than by clicking on buttons. As the message issued by the program suggests, you can use the `help` command to display a list of al the available commands. A command is entered by typing its name (e.g. `help`) and then pressing `Enter`. For example, entering the `help` command should yield an output similar to the following:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine1.png " height="300" />
+    <img src="CommandLineExample/CommandLine1.png" height="300" />
 </p>
 
 To obtain more information about a specific command, you can use the `help <command>` command. For example, entering `help open` produces the following output:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine2.png " height="300" />
+    <img src="CommandLineExample/CommandLine2.png" height="300" />
 </p>
 
 You can use the `help` command to familiarise yourself with the syntax and options of all the other commands that are available in TreeViewerCommandLine (you can even issue `help help` to get more info about the `help` command).
@@ -39,13 +39,13 @@ open BchH_ChlH.tre
 Note that tab-completion is available everywhere in the command line. The program will load the file and then ask you if you wish to load the default Transformer and Coordinates modules (i.e. _Consensus_ and _Radial_, respectively):
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine3.png " height="300" />
+    <img src="CommandLineExample/CommandLine3.png" height="300" />
 </p>
 
 Press the `Y` key to confirm this. The program will then enable these modules and show the default settings:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine4.png " height="300" />
+    <img src="CommandLineExample/CommandLine4.png" height="300" />
 </p>
 
 To enable a new module in TreeViewer, you can use the `module enable` command. This can also be used for Action modules: for example, issuing the following command (remember you can use tab-completion):
@@ -63,7 +63,7 @@ module list enabled
 Can be used to show a list of the modules that have currently been enabled:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine5.png " height="376" />
+    <img src="CommandLineExample/CommandLine5.png" height="376" />
 </p>
 
 You can save the plot in PDF or SVG format using the `pdf` or `svg` commands, respectively. For example, issuing the command:
@@ -75,7 +75,7 @@ pdf BchH_ChlH.pdf
 Will create a PDF file containing the tree plot, which should look similar to the following figure:
 
 <p align="center">
-    <img src="CommandLineExample/Tree1.png " height="500" />
+    <img src="CommandLineExample/Tree1.png" height="500" />
 </p>
 
 This figure is not particularly useful, given the huge number of strains in the tree, but at least we were able to produce it without overloading the computer.
@@ -109,7 +109,7 @@ module enable Parse node states
 This will enable the new module and show its current settings:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine6.png " height="309" />
+    <img src="CommandLineExample/CommandLine6.png" height="309" />
 </p>
 
 The settings can be changed using the `option` command. Enter:
@@ -143,7 +143,7 @@ option list
 ```
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine7.png " height="367" />
+    <img src="CommandLineExample/CommandLine7.png" height="367" />
 </p>
 
 After making changes to the options for a further transformation module, you need to issue the `update` command in order to apply the changes; this is like clicking on the `Apply` button in the graphical interface. If you do not invoke this command, the next time you try to enable a module, the program will complain that there are pending changes. Therefore, enter the command:
@@ -177,7 +177,7 @@ update
 This will set up the module so that it matches taxa with `source_` in their `Name` (i.e. the query sequences) and adds to them a numeric attribute called `BitScore` with value `3000`. You can use `option list` to show the new values for all the options:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine8.png " height="264" />
+    <img src="CommandLineExample/CommandLine8.png" height="264" />
 </p>
 
 Again, as was the case in the other example, we need to use the _Propagate attribute_ module to propagate the bit scores to the internal branches. To enable this module and set up its options, you can issue the following commands:
@@ -208,7 +208,7 @@ pdf
 The `pdf` command, when issued without an argument, saves the plot to the same file as the last time it was invoked. In this case, it should overwrite the `BchH_ChlH.pdf` file that you created earlier. The new figure should look similar to the following:
 
 <p align="center">
-    <img src="CommandLineExample/Tree2.png " height="500" />
+    <img src="CommandLineExample/Tree2.png" height="500" />
 </p>
 
 > If you are on Windows, a program such as [SumatraPDF](https://www.sumatrapdfreader.org/free-pdf-reader) will let you view the PDF plot without "locking" it, i.e. the file can still be overwritten, and the program will automatically refresh whenever it is updated. On macOS, you can obtain a similar result using the included Preview app. On Linux, you can use something like [Evince](https://wiki.gnome.org/Apps/Evince).
@@ -235,7 +235,7 @@ update
 This is similar to the _Replace attribute_ module that we used earlier to set the bit score for the query sequences. If you issue `option list`, you can check that all the options have been set to the correct value:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine9.png " height="300" />
+    <img src="CommandLineExample/CommandLine9.png" height="300" />
 </p>
 
 We can now add a _Node shapes_ module that will draw a star at the query sequences. As we did in the other example, we will set the default shape `Size` to `0`, and allow it to be overridden by the `Query` attribute, so that the node shapes only appear at the query sequences. We will also disable the `Auto fill colour by node` option, so that all the stars have the same colour, and give them a white contour. To set this up, issue the following commands:
@@ -256,7 +256,7 @@ option set #FFFFFF
 Once again, by issuing `option list` you can check the parameter values:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine10.png " height="300" />
+    <img src="CommandLineExample/CommandLine10.png" height="300" />
 </p>
 
 You can now update the plot again:
@@ -268,7 +268,7 @@ pdf
 The new module should have caused some blue stars to appear on top of the branches representing the query sequences:
 
 <p align="center">
-    <img src="CommandLineExample/Tree3.png " height="500" />
+    <img src="CommandLineExample/Tree3.png" height="500" />
 </p>
 
 We can now confidently say that the "true orthologs" are found in the green-yellow area of the tree to the right. However, we still need a way to select the tips of the tree that are in this area.
@@ -335,7 +335,7 @@ exit
 In the TreeViewer graphical interface (once the tree loads and is drawn), click on the `Lasso selection` button under the Actions to enable the lasso selection, then draw a shape around the part of the tree that contains the "true orthologs":
 
 <p align="center">
-    <img src="CommandLineExample/Tree4.png " height="500" />
+    <img src="CommandLineExample/Tree4.png" height="500" />
 </p>
 
 The window that opens should tell you that `2960` tips and `5919` nodes have been selected; make sure that the attribute to copy is set to `Name` and click on `OK`. This will copy the names of the 2960 selected tips to the system clipboard; you can now open a simple text editor and paste them. Save the resulting text file in the same folder as the tree, calling it e.g. `orthologs.txt`.
@@ -369,7 +369,7 @@ module list available Further transformation
 ```
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine11.png " height="300" />
+    <img src="CommandLineExample/CommandLine11.png" height="300" />
 </p>
 
 Here, we can see that there are two _Add attribute_ modules, one with Id `afb64d72-971d-4780-8dbb-a7d9248da30b` and one with Id `f71a5e60-5e40-4a5e-9795-e5259fb283ab`. To understand which one of these is the module we need, we can use the `module help` command:
@@ -380,7 +380,7 @@ module help f71a5e60-5e40-4a5e-9795-e5259fb283ab
 ```
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine12.png " height="300" />
+    <img src="CommandLineExample/CommandLine12.png" height="300" />
 </p>
 
 This command prints the brief description of a module. This should make it clear that the module we need is the one with Id `f71a5e60-5e40-4a5e-9795-e5259fb283ab`. Therefore, we can enable this module (remember that you can just enter the first characters of the Id and then use tab-completion to let the program figure out the rest):
@@ -406,7 +406,7 @@ update
 These options will associate a new attribute called `Ortholog` to the taxa whose `Name` is in the attachment. As usual, you can issue `option list` to check that the correct values have been entered:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine13.png " height="300" />
+    <img src="CommandLineExample/CommandLine13.png" height="300" />
 </p>
 
 Now, we need to add another _Node shapes_ module to highlight the orthologs:
@@ -432,7 +432,7 @@ option set #FFFFFF
 Now, if you issue `option list`, you will notice that having disabled the `Auto fill colour by node` option caused a new option `Fill colour` to appear:
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine14.png " height="300" />
+    <img src="CommandLineExample/CommandLine14.png" height="300" />
 </p>
 
 To make sure that the query sequences and the true orthologs have different colours, we can change the value of this option:
@@ -449,7 +449,7 @@ pdf
 ```
 
 <p align="center">
-    <img src="CommandLineExample/Tree5.png " height="500" />
+    <img src="CommandLineExample/Tree5.png" height="500" />
 </p>
 
 The query sequences and the true orthologs are now both highlighted on the tree; however, since the symbols highlighting the orthologs are many more (and much smaller) than the ones for the query sequences, it would be better if they were _below_ the query sequence markers, instead of above them. We can achieve this in a similar way as we would achieve it if we were using the graphical version of TreeViewer, i.e. by "moving" up the second _Node shapes_ module. First of all, since there are two _Node shapes_ modules in the plot, we need to get a list of all the modules that are currently enabled:
@@ -459,7 +459,7 @@ module list enabled
 ```
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine15.png " height="292" />
+    <img src="CommandLineExample/CommandLine15.png" height="292" />
 </p>
 
 From here we can clearly see that we need to move up module `#23` (or to move down module `#22`). This can be done using the `module move` command:
@@ -475,7 +475,7 @@ pdf
 ```
 
 <p align="center">
-    <img src="CommandLineExample/Tree6.png " height="500" />
+    <img src="CommandLineExample/Tree6.png" height="500" />
 </p>
 
 As usual, the last thing that remains is to update the legend. To do this, first of all select the _Legend_ module that was added when we used the _Branch score style_ action module:
@@ -491,7 +491,7 @@ option list
 ```
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine16.png " height="339" />
+    <img src="CommandLineExample/CommandLine16.png" height="339" />
 </p>
 
 First of all, we need to change the `Markdown source` of the legend:
@@ -514,7 +514,7 @@ This will open a (command-line) text-editor window that you can use to enter the
 ```
 
 <p align="center">
-    <img src="CommandLineExample/CommandLine17.png " height="244" />
+    <img src="CommandLineExample/CommandLine17.png" height="244" />
 </p>
 
 This is exactly the same code that we used in the [[Displaying BLAST scores]] example. When you have finished, press `CTRL+X` (on all platforms) to save the file, press `Y` to confirm, and then press `Enter` to overwrite the existing file. One last thing that we can do before plotting the tree again is to change the position of the legend. Right now, it sits at below the tree; however, there is quite a bit of space available in the bottom right corner, so it does not make sense to have the legend occupy more space than necessary. To position the legend in the bottom-right corner, use the following commands:
@@ -537,7 +537,7 @@ pdf
 The final plot should look similar to the following figure:
 
 <p align="center">
-    <img src="CommandLineExample/Tree7.png " height="500" />
+    <img src="CommandLineExample/Tree7.png" height="500" />
 </p>
 
 You can now save the tree file using the `binary` command:
