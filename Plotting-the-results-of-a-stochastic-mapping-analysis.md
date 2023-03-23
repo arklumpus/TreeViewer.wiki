@@ -159,7 +159,7 @@ Then, duplicate the `Node states` module, set the `Y` coordinate of the `Positio
 
 <p align="center"><img src="StochasticMappingExample/merged_7.svg" height="600" /></p>
 
-We can now add the legend. Click on the `Add legend` button of the first `Stochastic mapping branches` module, and then open the options for the new module. Set the anchor and alignment to `Bottom-left`, the `X` coordinate of the position to `-40`, the `Y` coordinate of the position to `20` and the `Width` to `300`. Then, click on the `Edit...` button to edit the `Markdown source` of the legend, and paste the following code:
+We can now add the legend. Click on the `Add legend` button of the first `Stochastic mapping branches` module, and then open the options for the new module. Set the `Font size` to `12`, the anchor and alignment to `Bottom-left`, the `X` coordinate of the position to `-40`, the `Y` coordinate of the position to `20`, and the `Width` to `300`. Then, click on the `Edit...` button to edit the `Markdown source` of the legend, and paste the following code:
 
 ```Markdown
 +-----------------------------+-----------------------------+
