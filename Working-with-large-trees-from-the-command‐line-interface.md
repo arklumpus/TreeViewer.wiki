@@ -338,7 +338,7 @@ In the TreeViewer graphical interface (once the tree loads and is drawn), click 
     <img src="CommandLineExample/Tree4.png" height="500" />
 </p>
 
-The window that opens should tell you that `2960` tips and `5919` nodes have been selected; make sure that the attribute to copy is set to `Name` and click on `OK`. This will copy the names of the 2960 selected tips to the system clipboard; you can now open a simple text editor and paste them. Save the resulting text file in the same folder as the tree, calling it e.g. `orthologs.txt`.
+The window that opens should tell you that `2960` tips and `5919` nodes have been selected; make sure that the `Copy attribute at` option is set to `Tips` and that the attribute to copy is set to `Name` and click on `OK`. This will copy the names of the 2960 selected tips to the system clipboard; you can now open a simple text editor and paste them. Save the resulting text file in the same folder as the tree, calling it e.g. `orthologs.txt`.
 
 ## Highlighting the true orthologs
 
