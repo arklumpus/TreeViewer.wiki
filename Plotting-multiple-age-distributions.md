@@ -162,7 +162,7 @@ To fix this, you need to go back to the plot elements, expand the options for th
     <img src="MultipleAgeDistributionsExample/primates14.svg" height="500" />
 </p>
 
-Another nice touch would be to have actual species name in place of `human`, `chimpanzee`, etc. Rather than renaming each taxon manually, we can use an attachment to store the species names and then annotate them as an attribute on the tree. To do this, click on the `Attachments` tab, and then click on the lower half of the `Add attachment` button. This will open a context menu, from which you can click `Open text editor` to open a text editor window. Here, you can enter the following "Table":
+<a name="speciesName"></a>Another nice touch would be to have actual species name in place of `human`, `chimpanzee`, etc. Rather than renaming each taxon manually, we can use an attachment to store the species names and then annotate them as an attribute on the tree. To do this, click on the `Attachments` tab, and then click on the lower half of the `Add attachment` button. This will open a context menu, from which you can click `Open text editor` to open a text editor window. Here, you can enter the following "Table":
 
 ```
 Name,Species
