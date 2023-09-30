@@ -60,7 +60,11 @@ Anaerolinea_thermolimosa_GCF_001050195.2              N            N       N    
 ...
 ```
 
-This file can be added as an attachment to the TreeViewer plot by clicking on the `Add attachment` button in the `Attachments` tab. After selecting the file, click OK on the dialog window that opens to load the Attachment with the default settings. The attachment is shown as a paperclip in the `Attachments` tab; by clicking on the paperclip you can perform various actions (such as deleting the attachment or exporting it in order to recreate the original file). Note that once a file is added as an attachment to the tree, it becomes completely independent of the original file on your computer.
+This file can be added as an attachment to the TreeViewer plot by clicking on the `Add attachment` button in the `Attachments` tab. After selecting the file, click OK on the dialog window that opens to load the Attachment with the default settings. The attachment is shown as a paperclip in the `Attachments` tab; by clicking on the paperclip you can perform various actions (such as deleting the attachment or exporting it in order to recreate the original file). Note that once a file is added as an attachment to the tree, it becomes completely independent of the original file on your computer. One of the actions you can do by clicking on the paperclip button is to select the `Spreadsheet editor` option: this will open the attachment in a spreadsheet interface, which can be useful to make quick changes to the file within TreeViewer. In cells that contain a colour (like the `Color` column), a small square shows a colour preview; you can double-click on these to open a colour picker that lets you easily change the colour.
+
+<p align="center">
+    <img src="StatesExample/Screenshot.png" height="274" />
+</p>
 
 After adding the file to the plot, we need to tell TreeViewer how to interpret the data contained in it and associate it to the tips of the tree. This can be done by adding a new _Parse node states_ module to the Further transformations. Once the module has been added, expand the options for this module and select the `Bacteria_data` attachment as the `Data file`, then check the `Use first row as header` check box in the `New attribute section`. This parameter tells TreeViewer to use the first row of the file to determine the column headers. If you click on the `Preview` button, you will get a preview of the data that will be parsed from the file (so that you can check that everything is in order).
 
