@@ -21,7 +21,7 @@ The PDA (**P**roportional to **D**istinguished **A**rrangements) model, also kno
 
 <p align="center"><img src="NewTree/PDA.svg" height="400" /></p>
 
-As a result, all labelled topologies have the same probability. For example, when considering the 105 possible unrooted labelled topologies with 6 tips, each has probability $\frac{1}{105}$. However, when considering the 2 unrooted unlabelled topologies that are possible with 6 tips, they have different probabilities ($\frac{1}{7}$ and $\frac{6}{7}$):
+As a result, all labelled topologies have the same probability. For example, when considering the 105 possible unrooted labelled topologies with 6 tips, each has probability $`\frac{1}{105}`$. However, when considering the 2 unrooted unlabelled topologies that are possible with 6 tips, they have different probabilities ($`\frac{1}{7}`$ and $`\frac{6}{7}`$):
 
 <p align="center"><img src="NewTree/pdaPlot.svg" height="300" /></p>
 
@@ -41,7 +41,7 @@ To create a random tree under the PDA model, click on the `New` item in the `Fil
 
 * Whether the tree is rooted or not.
 
-* Whether the tree has branch lengths or not, and from which distribution the branch lengths are drawn (chosen from a Uniform distribution specified by its minimum and maximum values, a Gamma distribution specified by the $\alpha$ and $\beta$ parameters, and an Exponential distribution specified by the $\lambda$ parameter).
+* Whether the tree has branch lengths or not, and from which distribution the branch lengths are drawn (chosen from a Uniform distribution specified by its minimum and maximum values, a Gamma distribution specified by the $`\alpha`$ and $`\beta`$ parameters, and an Exponential distribution specified by the $`\lambda`$ parameter).
 
 Once you are satisfied with the settings, click on the `Create tree` button to create the random tree. The tree(s) will open in TreeViewer and you can work on it as usual (including e.g. saving it as a Newick file from with the `Save` item from the `File` menu).
 
@@ -55,27 +55,27 @@ In the YHK (**Y**ule-**H**arding-**K**ingman) model ([Harding, 1971](https://doi
 
 <p align="center"><img src="NewTree/YHK.svg" height="400" /></p>
 
-As a result, the labelled topologies have different probabilities: for example, for a tree with 6 tips, there are two classes of labelled topologies, one containing 15 topologies that have a probability of $\frac{2}{150}$ each, and the other containing the remaining 90 topologies with probability $\frac{2}{225}$ each. These classes correspond to the two possible unlabelled topologies, one of which has probability $\frac{1}{5}$, and the other with probability $\frac{4}{5}$:
+As a result, the labelled topologies have different probabilities: for example, for a tree with 6 tips, there are two classes of labelled topologies, one containing 15 topologies that have a probability of $`\frac{2}{150}`$ each, and the other containing the remaining 90 topologies with probability $`\frac{2}{225}`$ each. These classes correspond to the two possible unlabelled topologies, one of which has probability $`\frac{1}{5}`$, and the other with probability $`\frac{4}{5}`$:
 
 <p align="center"><img src="NewTree/yhkPlot.svg" height="300" /></p>
 
 To create a random tree under the YHK model, follow the same steps as for the PDA model, but select the YHK model instead. You will have the same options between which to choose.
 
-It is worth noting that if a constraint is used with the YHK model, the constraint will be enforced at every step of the growth of the tree. This will cause a bias in the distribution of the sampled topologies, in the sense that, if $\mathbb{P}_{YHK}\left (\tau \right)$ is the probability of a topology $\tau$ under the YHK model and $\mathbb{P}_{YHK}^C\left (\tau \right)$ is the probability of the topology under the YHK model with a constraint, then given two topologies $\tau_1$ and $\tau_2$, you can have that:
+It is worth noting that if a constraint is used with the YHK model, the constraint will be enforced at every step of the growth of the tree. This will cause a bias in the distribution of the sampled topologies, in the sense that, if $`\mathbb{P}_{YHK}\left (\tau \right)`$ is the probability of a topology $`\tau`$ under the YHK model and $`\mathbb{P}_{YHK}^C\left (\tau \right)`$ is the probability of the topology under the YHK model with a constraint, then given two topologies $`\tau_1`$ and $`\tau_2`$, you can have that:
 
-$$
+```math
 \frac{\mathbb{P}_{YHK}\left (\tau_1 \right)}{\mathbb{P}_{YHK}\left (\tau_2 \right)} \neq \frac{\mathbb{P}_{YHK}^C\left (\tau_1 \right)}{\mathbb{P}_{YHK}^C\left (\tau_2 \right)}
-$$
+```
 
 ### The coalescent model
 
-The coalescent model ([Kingman, 1982](https://doi.org/10.1016/0304-4149(82)90011-4)) works backwards: starting from the specified number of lineages, after a certain amount of "time" two of the lineages that are currently "alive" coalesce, reducing the number of living lineages by one. This is repeated until there is only one lineage alive, which corresponds to the root of the tree. The amount of time that passes between two steps is drawn from an exponential distribution with parameter $\lambda=\frac{N_t\cdot\left(N_t - 1 \right)}{4}$, where $N_t$ is the number of lineages that are alive at step $t$:
+The coalescent model ([Kingman, 1982](https://doi.org/10.1016/0304-4149(82)90011-4)) works backwards: starting from the specified number of lineages, after a certain amount of "time" two of the lineages that are currently "alive" coalesce, reducing the number of living lineages by one. This is repeated until there is only one lineage alive, which corresponds to the root of the tree. The amount of time that passes between two steps is drawn from an exponential distribution with parameter $`\lambda=\frac{N_t\cdot\left(N_t - 1 \right)}{4}`$, where $`N_t`$ is the number of lineages that are alive at step $`t`$:
 
 <p align="center"><img src="NewTree/Coalescent.svg" height="358" /></p>
 
 <img src="NewTree/Exponentials.gif" height="200" align="right">
 
-As $N_t$ gets smaller after each step, the expected value of the waiting time increases (see figure on the right); as a result, trees sampled under the coalescent model tend to be "top-heavy", because most coalescence events happen near the tips of the tree (where $N_t$ is bigger). 
+As $`N_t`$ gets smaller after each step, the expected value of the waiting time increases (see figure on the right); as a result, trees sampled under the coalescent model tend to be "top-heavy", because most coalescence events happen near the tips of the tree (where $`N_t`$ is bigger). 
 
 As a result of the simulation process, trees produced by the coalescent trees are clock-like; however, if you disregard the branch lengths, the topologies sampled by the coalescent model have the same distribution as the YHK model.
 
@@ -85,7 +85,7 @@ As mentioned for the YHK model, creating a constrained coalescent tree will caus
 
 ### The birth-death model
 
-Under the birth-death model, the tree simulation starts from two lineages; after a certain amount of time, each lineage has the possibility of either "giving birth" to two descendant lineages, or "dying" and becoming extinct. The process then continues, with each lineage producing new descendants or becoming extinct; the simulation stops when the requested number of lineages have been generated. The waiting time between two events depends on the "birth rate" (λ) and the "death rate" (μ), and it is exponentially distributed; the relative frequency of birth and death events depends on the ratio of the two rates:
+Under the birth-death model, the tree simulation starts from two lineages; after a certain amount of time, each lineage has the possibility of either "giving birth" to two descendant lineages, or "dying" and becoming extinct. The process then continues, with each lineage producing new descendants or becoming extinct; the simulation stops when the requested number of lineages have been generated. The waiting time between two events depends on the "birth rate" ($`\lambda`$) and the "death rate" ($`\mu`$), and it is exponentially distributed; the relative frequency of birth and death events depends on the ratio of the two rates:
 
 <p align="center"><img src="NewTree/BirthDeath.svg" height="358" /></p>
 
@@ -107,27 +107,33 @@ The input data can be in the form of a sequence alignment or a distance matrix. 
 <summary><span style="font-size: 1.25em; margin-top: 24px; margin-bottom: 16px; font-weight: 600; line-height: 1.25; unicode-bidi: isolate; display: inline-block; margin-block-start: 1em; margin-block-end: 1em; margin-inline-start: 0px; margin-inline-end: 0px;">Distance matrix computation</span></summary>
 
 Distance matrices can be computed using various different metrics. To describe them, we need a few general definitions:
-* Let $A$ and $B$ be two sequences that are being compared.
-* $d_{A,B}$ is the computed distance between them.
-* $M_{A,B}$ is the number of positions where the two sequences have the same residue (i.e., _matches_).
-* $m_{A,B}$ is the number of positions where the two sequences have different residues (i.e., _mismatches_). Note that all positions where one or both sequences have a gap are ignored.
+* Let $`A`$ and $`B`$ be two sequences that are being compared.
+* $`d_{A,B}`$ is the computed distance between them.
+* $`M_{A,B}`$ is the number of positions where the two sequences have the same residue (i.e., _matches_).
+* $`m_{A,B}`$ is the number of positions where the two sequences have different residues (i.e., _mismatches_). Note that all positions where one or both sequences have a gap are ignored.
 * For DNA sequences:
-    * $ts_{A,B}$ is the number of positions where there is a transition.
-    * $tv_{A,B}$ is the number of positions where there is a transversion.
-    * Naturally, $m_{A,B} = ts_{A,B} + tv_{A,B}$.
+    * $`ts_{A,B}`$ is the number of positions where there is a transition.
+    * $`tv_{A,B}`$ is the number of positions where there is a transversion.
+    * Naturally, $`m_{A,B} = ts_{A,B} + tv_{A,B}`$.
 
 For **DNA sequences**, the distance matrix can be computed using four different metrics:
 
 * The Hamming distance ([Hamming, 1950](https://doi.org/10.1002/J.1538-7305.1950.TB00463.X)):
-    $$d_{A,B} = \frac{m_{A,B}}{m_{A,B} + M_{A,B}}$$
+    ```math
+    d_{A,B} = \frac{m_{A,B}}{m_{A,B} + M_{A,B}}
+    ```
     I.e., simply the proportion of sites that differ between the two sequences.
 
 * The Jukes-Cantor distance ([Jukes & Cantor, 1969](https://doi.org/10.1016/B978-1-4832-3211-9.50009-7)):
-    $$d_{A,B} = -\frac{3}{4}\ln\left(1 - \frac{4}{3} \frac{m_{A,B}}{m_{A,B} + M_{A,B}} \right)$$
+    ```math
+    d_{A,B} = -\frac{3}{4}\ln\left(1 - \frac{4}{3} \frac{m_{A,B}}{m_{A,B} + M_{A,B}} \right)
+    ```
     This distance takes corrects for multiple substitutions at the same site, but all possible residue changes are expected to occur at the same rate.
 
 * The Kimura 1980 (K80) distance ([Kimura, 1980](https://doi.org/10.1007/BF01731581)):
-    $$d_{A,B} = -\frac{1}{2}\ln\left ( \left ( 1 - 2 \frac{ts_{A,B}}{m_{A,B} + M_{A,B}} - \frac{tv_{A,B}}{m_{A,B} + M_{A,B}} \right) \cdot \sqrt{1 - 2 \frac{tv_{A,B}}{m_{A,B} + M_{A,B}} }\right)$$
+    ```math
+    d_{A,B} = -\frac{1}{2}\ln\left ( \left ( 1 - 2 \frac{ts_{A,B}}{m_{A,B} + M_{A,B}} - \frac{tv_{A,B}}{m_{A,B} + M_{A,B}} \right) \cdot \sqrt{1 - 2 \frac{tv_{A,B}}{m_{A,B} + M_{A,B}} }\right)
+    ```
     With this metric, transitions (i.e., state changes from a purine to a purine, or from a pyrimidine to a pyrimidine) are allowed to happen at a different rate than transversions (i.e., state changes from a purine to a pyrimidine or vice versa).
 
 * The General Time Reversible (GTR) distance ([Rodríguez _et al._, 1990](https://doi.org/10.1016/S0022-5193(05)80104-3)), which uses some matrix manipulations to compute a distance metric that allows all transitions to happen at different rates. Computing this distance is significantly slower than the other distance metrics, but this should not be too relevant in practice.
@@ -135,16 +141,22 @@ For **DNA sequences**, the distance matrix can be computed using four different 
 For **protein (amino acid) sequences**, the distance matrix can also be computed using four different metrics:
 
 * The Hamming distance (same as for DNA):
-    $$d_{A,B} = \frac{m_{A,B}}{m_{A,B} + M_{A,B}}$$
+    ```math
+    d_{A,B} = \frac{m_{A,B}}{m_{A,B} + M_{A,B}}
+    ```
 
 * The Jukes-Cantor distance (also the same as for DNA, but changing some factors to account for the fact that there are 20 possible amino acids, rather than 4 nucleotides):
-    $$d_{A,B} = -\frac{19}{20}\ln\left(1 - \frac{20}{19} \frac{m_{A,B}}{m_{A,B} + M_{A,B}} \right)$$
+    ```math
+    d_{A,B} = -\frac{19}{20}\ln\left(1 - \frac{20}{19} \frac{m_{A,B}}{m_{A,B} + M_{A,B}} \right)
+    ```
     
 * The Kimura 1983 (K83) distance ([Kimura, 1983](https://doi.org/10.1017/CBO9780511623486)):
 
-    $$d_{A,B} = -\ln \left ( 1 - \frac{m_{A,B}}{m_{A,B} + M_{A,B}} - \frac{1}{5} \left ( \frac{m_{A,B}}{m_{A,B} + M_{A,B}} \right )^2 \right )$$
+    ```math
+    d_{A,B} = -\ln \left ( 1 - \frac{m_{A,B}}{m_{A,B} + M_{A,B}} - \frac{1}{5} \left ( \frac{m_{A,B}}{m_{A,B} + M_{A,B}} \right )^2 \right )
+    ```
 
-    This is used where $\frac{m_{A,B}}{m_{A,B} + M_{A,B}} < \frac{3}{4}$; for higher values, the distances are extracted from a pre-computed table which I extracted from the [source code for RapidNJ](https://github.com/johnlees/rapidnj/blob/master/src/distanceCalculation/KimuraDistance.cpp) ([Simonsen _et al._, 2008](https://doi.org/10.1007/978-3-540-87361-7_10)), though I am not entirely sure where they got them. This distance is supposed to approximate PAM distance.
+    This is used where $`\frac{m_{A,B}}{m_{A,B} + M_{A,B}} < \frac{3}{4}`$; for higher values, the distances are extracted from a pre-computed table which I extracted from the [source code for RapidNJ](https://github.com/johnlees/rapidnj/blob/master/src/distanceCalculation/KimuraDistance.cpp) ([Simonsen _et al._, 2008](https://doi.org/10.1007/978-3-540-87361-7_10)), though I am not entirely sure where they got them. This distance is supposed to approximate PAM distance.
 
 * The Scoredist correction with BLOSUM62 matrix, which uses the BLOSUM62 matrix to compute protein distances according to the method described by [Sonnhammer &amp; Hollich, 2005](https://doi.org/10.1186/1471-2105-6-108).
 
@@ -156,7 +168,7 @@ When you select a sequence alignment file as input data to build a tree, TreeVie
 
 The Neighbor-Joining (NJ) algorithm produces unrooted phylogenetic trees ([Saitou &amp; Nei, 1987](https://doi.org/10.1093/OXFORDJOURNALS.MOLBEV.A040454)). A detailed description of this algorithm is beyond this document, but see the reference for more details. Two important points about the neighbour-joining algorithm are:
 
-* If the distance matrix is additive (i.e., for every set of four nodes, there is a way to label them using the letters $i$, $j$, $k$, and $l$, such that $d_{i,j} + d_{l,k} = d_{i,k} + d_{j,l} \geq d_{i,l} + d_{j,k}$), the NJ algorithm is guaranteed to find the tree that induces the distance matrix.
+* If the distance matrix is additive (i.e., for every set of four nodes, there is a way to label them using the letters $`i`$, $`j`$, $`k`$, and $`l`$, such that $`d_{i,j} + d_{l,k} = d_{i,k} + d_{j,l} \geq d_{i,l} + d_{j,k}`$), the NJ algorithm is guaranteed to find the tree that induces the distance matrix.
 * In some cases (especially when the distance matrix is "far from" being additive), the NJ algorithm may produce branches with negative lengths.
 
 To create a neighbor-joining tree, click on the `New` item in the `File` menu, then select `Neighbor-joining/UPGMA tree` and make sure that `Neighbor-joining` is selected. You now need to decide whether you wish to use a `Sequence alignment` or a `Distance matrix`, and provide an input file. If you are using a sequence aligmment, you also need to specify the metric used to compute the distance matrix and whether you want to compute bootstrap replicates.
