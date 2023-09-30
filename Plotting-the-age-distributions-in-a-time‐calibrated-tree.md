@@ -50,7 +50,7 @@ We can also add a scale axis to the tree plot, so that the ages of the various g
     <img src="ClockExample/Clock5.svg" height="500" />
 </p>
 
-To make the axis nicer, we can change some of the settings for this module. Expand the options, and increase the `Tick spacing` to `150` (so that we have integer numbers on the axes). It is always a good idea to make sure that the `End` of the axis is a multiple of the `Tick spacing`; thus, you should increase the `End` parameter to `3000`. Furthermore, since we do not need the decimal digits on the axis anymore, you can set the `Digits` to `0`. Finally, make sure that the scale axis is drawn _behind_ the tree by dragging the _Scale axis_ module all the way up.
+To make the axis nicer, we can change some of the settings for this module. Expand the options, and increase the `Tick spacing` to `150` (so that we have integer numbers on the axes). It is always a good idea to make sure that the `End` of the axis is a multiple of the `Tick spacing`; thus, you should increase the `End` parameter to `3000`. Furthermore, since we do not need the decimal digits on the axis anymore, you can set the `Digits` to `0`. Time units in this tree are million years since the present, and you can show these by entering `Mya` in the `Units` field. Finally, make sure that the scale axis is drawn _behind_ the tree by dragging the _Scale axis_ module all the way up.
 
 The plot should now look similar to the following image:
 
