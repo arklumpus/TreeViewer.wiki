@@ -162,22 +162,23 @@ To fix this, you need to go back to the plot elements, expand the options for th
     <img src="MultipleAgeDistributionsExample/primates14.svg" height="500" />
 </p>
 
-<a name="speciesName"></a>Another nice touch would be to have actual species name in place of `human`, `chimpanzee`, etc. Rather than renaming each taxon manually, we can use an attachment to store the species names and then annotate them as an attribute on the tree. To do this, click on the `Attachments` tab, and then click on the lower half of the `Add attachment` button. This will open a context menu, from which you can click `Open text editor` to open a text editor window. Here, you can enter the following "Table":
+<a name="speciesName"></a>Another nice touch would be to have actual species name in place of `human`, `chimpanzee`, etc. Rather than renaming each taxon manually, we can use an attachment to store the species names and then annotate them as an attribute on the tree. To do this, click on the `Attachments` tab, and then click on the lower half of the `Add attachment` button. This will open a context menu, from which you can click `Open spreadsheet editor` to open a spreadsheet editor window. In the spreadsheet, you can create a table like the following (note that you should be able to copy and paste it from this page):
 
-```
-Name,Species
-human,Homo sapiens
-chimpanzee,Pan troglodytes
-bonobo,Pan paniscus
-gorilla,Gorilla gorilla
-orangutan,Pongo pygmaeus
-sumatran,Pongo abelii
-gibbon,Hylobates lar
-```
+| Name       | Species         |
+|------------|-----------------|
+| human      | Homo sapiens    |
+| chimpanzee | Pan troglodytes |
+| bonobo     | Pan paniscus    |
+| gorilla    | Gorilla gorilla |
+| orangutan  | Pongo pygmaeus  |
+| sumatran   | Pongo abelii    |
+| gibbon     | Hylobates lar   |
 
-The, click `OK` and enter `species` as the name of the attachment (leave all the other options to their default values). To annotate the species names on the tree, click on the `Further transformations` button in the `Modules` tab, and add a new instance of the _Parse node states_ module. Expand the options for this module and set the `Data file` to the new attachment and the separator to `,`, then enable the `Use first row as header` option.
+You should start from the top-left corner of the spreadsheet (i.e., cell `A1` should contain `Name`). An important thing to note is the `Column separator`, which is shown in the `Edit` tab of the spreadsheet window. The default value is `\t`; we will need this value when we tell TreeViewer how to interpret the data in the attachment.
 
-Naturally, you could use any other separator instead of the comma (`,`) in the attachment, e.g. a semicolon (`;`) or a tab character (`\t`). You would just need to change the value of the `Separator` parameter. You could even prepare the table using e.g. Excel and then just copy it and paste it in the text editor; in that case, the separator would be a tab character (`\t`).
+Once you are done, click `OK` and enter `species` as the name of the attachment (leave all the other options to their default values). To annotate the species names on the tree, click on the `Further transformations` button in the `Modules` tab, and add a new instance of the _Parse node states_ module. Expand the options for this module and set the `Data file` to the new attachment and the `Separator` to `\t` (as we just noted), then enable the `Use first row as header` option.
+
+The value of the `Separator` should correspond to the value used in the attachment (depending on where you got the attachment from, other symbols could be used, like a comma `,` or a semicolon `;`). If you are unsure, in most cases you can just open the attachment using the `Spreadsheet editor` option; the spreadsheet window will automatically identify the column separator and display it in the `Edit` tab.
 
 You can click on `Preview` to see if everything will be interpreted correctly, then click on `Apply` to add the attribute on the tree. Now, if you click on one of the terminal nodes of the tree (e.g., `gorilla`) and look at its attributes in the right panel, you will see that a new attribute called `Species` containing the species name (e.g. `Gorilla gorilla`) has been added.
 
