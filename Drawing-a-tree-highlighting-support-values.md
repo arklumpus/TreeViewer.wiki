@@ -81,18 +81,18 @@ This display is still not ideal, as the colours are too similar to each other; i
 
 We can achieve this by changing the gradient in the Colour formatter window. Click again on the wrench button next to the `Fill colour` button. In the new window, first of all change the default colour: this is the colour that is used to draw the shape for nodes that do not have a `Support` value (i.e. the node that was blue in the plot). We want to hide this node shape; therefore, you should set the colour's `A` value (in the `Transparency` section of the colour picker window) to `0`.
 
-You can then click on the gradient to change it from the default value. The gradient is specified by a series of "gradient stops", which associate a certain colour to a value between `0` and `1`. The colour for values between two gradient stops is determined by interpolating the colours of the two stops. The support values are then mapped on the `0`-`1` interval, and the corresponding colour is used to fill the node shape.
+You can then click on the gradient to change it from the default value. The gradient is specified by a series of "gradient stops", which associate a certain colour to a value between `0` and `100` (i.e., the minimum and maximum value that we specified in the formatter window). The colour for values between two gradient stops is determined by interpolating the colours of the two stops. The support values are then mapped on the gradient, and the corresponding colour is used to fill the node shape.
 
 As we said, we wish support values lower than 95% to appear black, support values between 95% and 99% to appear grey, and support values greater than 100% to be invisible (i.e. transparent). Therefore, we want to use the following gradient stops:
 
-* At `0.0`, black
-* At `0.949`, black (again)
-* At `0.95`, grey
-* At `0.99`, grey (again)
-* At `0.991`, transparent
-* At `1.0`, transparent (again)
+* At `0`, black
+* At `94.9`, black (again)
+* At `95`, grey
+* At `99`, grey (again)
+* At `99.1`, transparent
+* At `100`, transparent (again)
 
-In this way, values on the gradient between `0` and `0.949` will be black, values between `0.95` and `0.99` will be grey and values between `0.991` and `1` will be transparent. By using two gradient stops very close to each other, we are able to achieve a "sudden" change in colour. You should now use the gradient editor window to specify these gradient stops (use the `Add gradient stop` button to add new gradient stops as needed). The final gradient should look like this:
+In this way, values on the gradient between `0` and `94.9` will be black, values between `95` and `99` will be grey and values between `99.1` and `100` will be transparent. By using two gradient stops very close to each other, we are able to achieve a "sudden" change in colour. You should now use the gradient editor window to specify these gradient stops (use the `Add gradient stop` button to add new gradient stops as needed; you can also double-click on the gradient preview). The final gradient should look like this:
 
 <p align="center">
     <img src="Gradient.png" height="50" />
