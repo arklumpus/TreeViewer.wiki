@@ -138,6 +138,8 @@ For **DNA sequences**, the distance matrix can be computed using four different 
 
 * The General Time Reversible (GTR) distance ([Rodríguez _et al._, 1990](https://doi.org/10.1016/S0022-5193(05)80104-3)), which uses some matrix manipulations to compute a distance metric that allows all transitions to happen at different rates. Computing this distance is significantly slower than the other distance metrics, but this should not be too relevant in practice.
 
+    Note that the numerical approximations used to compute this distance may occasionally fail (especially with very divergent sequences); if this happens, TreeViewer will show a warning and ask you to select an alternative distance metric.
+
 For **protein (amino acid) sequences**, the distance matrix can also be computed using four different metrics:
 
 * The Hamming distance (same as for DNA):
