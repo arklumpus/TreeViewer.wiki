@@ -32,28 +32,20 @@ This will cause an alignment plot to be drawn just below the phylogenetic tree; 
     <img src="AlignmentExample/SepJ3.svg" height="500" />
 </p>
 
-We now need to position the alignment plot so that it is to the right of the tree plot, and resize it appropriately so that each sequence is right next to the tip of the tree to which it refers.
+We now need to position the alignment plot so that each sequence is displayed next to the tip of the tree to which it refers.
 
-First of all, set the `Anchor` parameter to `Top-right` and the `Alignment` to `Top-left`; this will align the top-left corner of the alignment with the top-right corner of the tree plot. Now, when we will have positioned the alignment accurately, each sequence will sit right next to the label to which it refers, which means that the sequence labels on the alignment plot are redudant. You can get rid of them by setting the `Label position` parameter to `Neither`. To move the alignment to the right so that it does not overlap the tree labels, you should set the `X` component of the position to `200`.
-
-The tree plot should now look similar to the following figure:
+To do this, change the value of the `Mode` parameter to `Sequences at nodes`. Each sequence will now be drawn at the node to which it corresponds, but the sequences will not be aligned anymore (and they will overlap the node labels):
 
 <p align="center">
     <img src="AlignmentExample/SepJ4.svg" height="500" />
 </p>
 
-To properly align the sequences with the tree labels, we need to make sure that each sequence is allocated the same vertical space as each tip of the tree. We can determine how much vertical space is available for each tip of the tree by looking at the `Height` parameter of the Coordinates module: in this case, it should have been set by default to `616`. Since the tree contains `44` tips, this means that each tip is allocated `616 / 44 = 14` plot units. To apply this to the alignment, we need to make sure that `Sequence height + Margin` (in the parameters for the _Plot alignment_ module) is equal to `14`; since the `Margin` is equal to `2`, this means that we need to set the value of the `Sequence height` to `12`.
+To position them correctly, you should change the `Anchor type` to `Origin` (which will cause the sequences to be aligned at the left side of the plot) and then set the `X` component of the position to a suitable value (e.g., `650`). Finally, to reduce the amount of white space between the sequences, increase the value of the `Sequence height` parameter to `12`.
 
-This will cause the alignment to expand so that each sequence occupied `12` units plus the `Margin` (i.e. `14` units in total, just like the tips of the tree). The tree should now look similar to the following figure:
+The tree plot should now look similar to the following figure:
 
 <p align="center">
     <img src="AlignmentExample/SepJ5.svg" height="500" />
-</p>
-
-However, the sequences are still not perfectly aligned with the labels: in fact, the top edge of each sequence is aligned with the middle of the corresponding tip label. To address this, we need to move the alignment up by a value that corresponds to half of the sequence's height (so that the middle of each sequence is aligned with the middle of its label). This means that the `Y` component of the `Position` parameter of the _Plot alignment_ module needs to be set to `-14 / 2 = -7`. After doing this, the alignment should be perfectly aligned with the tree, and it should look like the following figure:
-
-<p align="center">
-    <img src="AlignmentExample/SepJ6.svg" height="500" />
 </p>
 
 ## Highlighting the sequence groups
@@ -96,7 +88,7 @@ To make these colours show up in the sequence alignment as well, expand the opti
 
 The final step is to display the names of these groups that we have just highlighted. First of all, we need to create new attributes to store the group names. To do this, select the branch corresponding to the common ancestor of the orange sequences and add a new attribute to it, called `Domains` and with value `P only`. You should then add a new `Domains` attribute to the green and light blue groups, with value `CC+P` for both. Finally, add a `Domains` attribute to the ancestor to the dark blue group, with value `CC+L+P`.
 
-To display these labels, we need to use the _Group labels_ Plot action module. To enable this module, click on the `Add module` button under the Plot elements and select the module. Then, open its options and set the `Attribute` to `Domains`. This should cause the labels to appear on the tree (although in the wrong position):
+To display these labels, we need to use the _Group labels_ Plot action module. To enable this module, click on the `Add module` button under the Plot elements and select the module. Then, open its options and set the `Attribute` to `Domains`. This should cause the labels to appear on the tree (although they will be in the wrong position):
 
 <p align="center">
     <img src="AlignmentExample/SepJ12.svg" height="500" />
@@ -116,7 +108,7 @@ Now, add another _Group labels_ Plot action module by clicking on the `Add modul
     <img src="AlignmentExample/SepJ14.svg" height="500" />
 </p>
 
-To make these labels look prettier, first of all click on the `Font` button and select the `Bold Italic` style and increase the font size to `24`. Then, increase the `Height` to `40` and set the `Fill colour` to a light grey (e.g. `#B4B4B4`). Finally, click on the wrench button next to the `Colour` in the `Text options` and in the new window set the `Default colour` to white and the `Attribute name` to `N/A`. This should cause the text to be come white. The final tree plot should look similar to the following figure:
+To make these labels look prettier, first of all click on the `Font` button and select the `Bold Italic` style and increase the font size to `24`. Then, increase the `Height` to `40` and set the `Fill colour` to a light grey (e.g. `#B4B4B4`). Finally, click on the wrench button next to the `Colour` in the `Text options` and in the new window set the `Default colour` to white and the `Attribute name` to `N/A`. This should cause the text to become white. The final tree plot should look similar to the following figure:
 
 <p align="center">
     <img src="AlignmentExample/SepJ15.svg" height="500" />
@@ -126,11 +118,14 @@ You can now save the tree file or the plot as a PDF or SVG file using the items 
 
 ## Tips
 
-* If you wish, you can remove the % identity and % gaps plots (i.e. the green and pink plot at the bottom of the alignment) by setting the respective colours to transparent in the options for the _Plot alignment_ module.
+* The different `Mode`s of the _Plot alignment` module can be useful in different situations. For example:
+    * The default settings are useful to show an overview of the full alignment next to the tree.
+    * Showing unaligned sequences at the tips of the tree is useful to highlight the variability of interesting features (e.g., active sites or conserved regions).
+    * Aligned sequences at the tips of the tree (like in this example) are useful to compare the overall structure of the alignment between the different taxa.
 
-* If you wish to make the font sizes bigger, you can increase the vertical spacing of the tips of the tree by increasing the `Height` in the options for the Coordinates module. Note that you will have to adjust the `Sequence height` in the options for the _Plot alignment_ module as well.
+* If you wish to make the font sizes bigger, you can increase the vertical spacing of the tips of the tree by increasing the `Height` in the options for the Coordinates module. You may want to adjust the `Sequence height` in the options for the _Plot alignment_ module as well.
 
-* Instead of drawing each sequence with a single colour, you can choose to colour each position based on the nucleotide/amino acid that is in it. To do this, change the `Colour mode` to `By residue` and then click on the button corresponding to the kind of sequence data that is included in the alignment (`DNA/RNA` or `Protein`). Note that this will be slower! You can also use define custom colours by clicking on the three dots next to the `Residue colours` parameter. 
+* Instead of drawing each sequence with a single colour, you can choose to colour each position based on the nucleotide/amino acid that is in it. To do this, change the `Colour mode` to `By residue` and then click on the button corresponding to the kind of sequence data that is included in the alignment (`DNA/RNA` or `Protein`). Note that this will be slower! You can also define custom colours by clicking on the three dots next to the `Residue colours` parameter.
 
 * You can also decide to draw the letters of the alignment, by checking the `Draw residue letters` check box. Again, this will be _much slower_; you also need to make sure that the `Residue width` is high enough, otherwise there will not be enough space to read the letters.
 
