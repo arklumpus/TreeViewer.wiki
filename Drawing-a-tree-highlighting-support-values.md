@@ -142,7 +142,7 @@ The preview of the Markdown code will show a preview of how this code will be re
 
 * `![](circle://8,black)` and the other similar parts are "special" images supported by TreeViewer to easily draw symbols; see the [readme for the _Legend_ module](https://github.com/arklumpus/TreeViewer/blob/main/Modules/06888353-e930-4d08-ab24-5727bced8cd6/Readme.pdf) for more information about these.
 
-Close the Markdown editor window by click on the `OK` button. The legend will update to reflect the new code that you entered.
+Close the Markdown editor window by clicking on the `OK` button. The legend will update to reflect the new code that you entered.
 
 We now need to choose the position the legend; the bottom-left part of the tree looks quite empty, thus it would be a good idea to put it there, rather than at the bottom of the tree. To do this, in the options for the _Legend_ module, select `Bottom-left` for both the `Anchor` and the `Alignment` options.
 

@@ -140,7 +140,7 @@ Going back to the plot, it would be useful to include a scale axis, so that it i
     <img src="MultipleAgeDistributionsExample/primates11.svg" height="500" />
 </p>
 
-The axis does not look great because of al the overlapping numbers; you can make it prettier by setting the `End` option to `0.4` and the `Tick spacing` parameter to `0.025`. The plot should now look like this:
+The axis does not look great because of all the overlapping numbers; you can make it prettier by setting the `End` option to `0.4` and the `Tick spacing` parameter to `0.025`. The plot should now look like this:
 
 <p align="center">
     <img src="MultipleAgeDistributionsExample/primates12.svg" height="500" />
@@ -204,7 +204,7 @@ To change the contents of the legend, open the options for the new module and cl
 ![](rect://3,2,#808080) ![](rect://3,2,#808080) ![](rect://3,2,#808080)  User-specified prior
 ```
 
-You can then change a few settings to make the legend smaller and move it to a better place: you can set the `Font size` to `10`, the `Width` to `130`, the `Anchor` to `Top-left`, the `Alignment` to `Top-right`, the margin `X` to `-50` and the margin `Y` to `0`. Finally, click on the `Background colour` button and make it completely transparent by setting the `A` component to `0`. The plot should now look similar to the following:
+You can then change a few settings to make the legend smaller and move it to a better place: you can set the `Font size` to `10`, the `Width` to `130`, the `Anchor` to `Top-left`, the `Alignment` to `Top-right`, the position `X` to `-50` and the position `Y` to `0`. Finally, click on the `Background colour` button and make it completely transparent by setting the `A` component to `0`. The plot should now look similar to the following:
 
 <p align="center">
     <img src="MultipleAgeDistributionsExample/primates17.svg" height="500" />

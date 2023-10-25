@@ -122,7 +122,7 @@ You can now save the tree file or the plot as a PDF or SVG file using the items 
 
 * TreeViewer can draw images in multiple formats, including `SVG`, `PDF`, `PNG`, `JPEG`, `GIF`, and more.
 
-* SVG images, being in a vector format, offer the best results for publication-quality figures. However, not all features of SVG are completely supported by TreeViewer (in particular, gradients, blurs an shadows are not currently supported). If these features are used by the image (or if for some reason the embedded image shows some artifacts), it might be necessary to use a different format.
+* SVG images, being in a vector format, offer the best results for publication-quality figures. However, not all features of SVG are completely supported by TreeViewer (in particular, gradients, blurs and shadows may not always work correctly). If these features are used by the image (or if for some reason the embedded image shows some artifacts), it might be necessary to use a different format.
 
 * While PDF is also a vector format, TreeViewer does not directly include the vector image in the output; instead, each PDF image is rasterised at the time the tree is drawn. The resolution for the rasterised image can be increased or decreased by changing the `Scale factor` parameter in the options for the _Draw image_ module.
 

@@ -118,14 +118,14 @@ You can now save the tree file or the plot as a PDF or SVG file using the items 
 
 ## Tips
 
-* The different `Mode`s of the _Plot alignment` module can be useful in different situations. For example:
+* The different `Mode`s of the _Plot alignment_ module can be useful in different situations. For example:
     * The default settings are useful to show an overview of the full alignment next to the tree.
     * Showing unaligned sequences at the tips of the tree is useful to highlight the variability of interesting features (e.g., active sites or conserved regions).
     * Aligned sequences at the tips of the tree (like in this example) are useful to compare the overall structure of the alignment between the different taxa.
 
 * If you wish to make the font sizes bigger, you can increase the vertical spacing of the tips of the tree by increasing the `Height` in the options for the Coordinates module. You may want to adjust the `Sequence height` in the options for the _Plot alignment_ module as well.
 
-* Instead of drawing each sequence with a single colour, you can choose to colour each position based on the nucleotide/amino acid that is in it. To do this, change the `Colour mode` to `By residue` and then click on the button corresponding to the kind of sequence data that is included in the alignment (`DNA/RNA` or `Protein`). Note that this will be slower! You can also define custom colours by clicking on the three dots next to the `Residue colours` parameter.
+* Instead of drawing each sequence with a single colour, you can choose to colour each position based on the nucleotide/amino acid that is in it. To do this, change the `Colour mode` to `By residue` and then click on the button corresponding to the kind of sequence data that is included in the alignment (`DNA/RNA` or `Protein`). Note that this will be slower! You can also define custom colours by clicking on the wrench icon next to the `Residue colours` parameter.
 
 * You can also decide to draw the letters of the alignment, by checking the `Draw residue letters` check box. Again, this will be _much slower_; you also need to make sure that the `Residue width` is high enough, otherwise there will not be enough space to read the letters.
 
