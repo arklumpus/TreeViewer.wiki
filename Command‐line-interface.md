@@ -26,6 +26,7 @@ The command-line options for the `TreeViewer` executable are used mainly to perf
 
 | | |
 | ------------- | ----------------|
+| `-I`, `--install-all[=/path/to/modules.tar.gz]` | Uninstalls all currently installed modules, and installs all the modules contained in the specified `modules.tar.gz` file. If no file is specified, the modules will be downloaded from the module repository. |
 | `-i`, `--install </path/to/module.json.zip>` | Installs a module from a `module.json.zip` file and closes the program (unless the `-b`/`--boot` option is also specified). This option can be specified multiple times to install more than one module at once. |
 | `--install-references` | When installing modules, also installs the additional references for the modules, if available. |
 | `--install-unsigned` | Makes it possible to install modules without a signature or with an invalid signature. |
