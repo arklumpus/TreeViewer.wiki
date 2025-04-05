@@ -31,35 +31,26 @@ We would like to add some pictures of the fish species that are included in this
 > _Poecilia sphenops_: adapted from an original photo by [Hugo Torres](https://commons.wikimedia.org/wiki/File:Poecilia_sphenops.jpg) / [CC-BY-2.5-ES](https://creativecommons.org/licenses/by/2.5/es/deed.en) \
 > All other images adapted with permission from original photos by [Rudolf Pohlmann](https://www.killifische.info/)
 
+You can directly add the `Fish.zip` file as an Attachment to the tree, by clicking on the `Add attachment` button in the `Attachments` tab. This will embed the archive with the tree file (you can leave the attachment name to its default `Fish`).
 
-To add these images to the tree plot, first of all you need to extract the `ZIP` file; then, you should add each `SVG` file as an Attachment to the tree, by clicking on the `Add attachment` button in the `Attachments` tab. This will embed the images with the tree file.
+To actually draw the images, we need to use the _Node images_ plot action module. Open the modules panel by clicking on the `Plot actions` button in the `Modules` tab. You can then enable this module by clicking on the `Add module` button under the Plot elements. Once you have added the module, you need to set the `Attachment` parameter so that it points to the ZIP file we have attached (i.e., `Fish`).
 
-To actually draw the images, we need to use the _Draw image_ plot action module. Open the modules panel by clicking on the `Plot actions` button in the `Modules` tab. You can then enable this module by clicking on the `Add module` button under the Plot elements. Once you have added the module, you need to set the `Image` parameter to one of the attachments (e.g. `Aphaniops_dispar`). This will draw the fish picture on the tree plot. The position of an image is determined by the `Node` to which it is associated; by default, the center of the image will coincide with the root of the tree. The tree plot should now look similar to the following figure:
+This will immediately draw all the fish images on the plot. Each image is centred on the corresponding tip of the tree, which results in a rather messy figure because of the limited vertical space:
 
 <p align="center">
     <img src="FishExample/Fish2.svg" height="300" />
 </p>
 
-To position the image appropriately, we need to associate it to the right node: select the tip of the tree corresponding to _Aphaniops dispar_ by clicking on it (this will open the selection panel on the right), then click on the `Use selection` button next to the `Node` parameter of the _Draw image_ module. This will move the fish image so that its center coincides with the selected tip. To move the image further to the right, you can increase the `X` component of the `Position` to `180` and, to make the fish smaller, you can set both the `Width` and `Height` to `80`.
-
-The tree should now be similar to the following figure:
-
-<p align="center">
-    <img src="FishExample/Fish3.svg" height="300" />
-</p>
-
-To draw the images for all the fishes, you can repeat these steps for each fish species (do not worry if the images for the various species overlap, we will deal with this soon). To be more efficient, you can duplicate the `Draw image` module by clicking on the `Duplicate` button (represented by two small squares).
-
-The tree should now look similar to the following figure:
-
-<p align="center">
-    <img src="FishExample/Fish4.svg" height="300" />
-</p>
-
 To prevent the images from overlapping, we can increase the vertical spacing of the tips of the tree. To do this, expand the options for the Coordinates module, and set the `Height` to `500`, then click `Apply`. The tree should now look similar to this figure:
 
 <p align="center">
-    <img src="FishExample/Fish5.svg" height="500" />
+    <img src="FishExample/Fish3.svg" height="500" />
+</p>
+
+The fish images are however still too big, and they also overlap with the taxon names. To solve these issues, within the options for the _Node images_ module (in the Plot actions), you can change the `X` value of the `Position shift` to `180`, as well as setting both the `Width` and `Height` parameters to `80`. This will move the fish images to the right and resize each of them to 80% of the original size:
+
+<p align="center">
+    <img src="FishExample/Fish4.svg" height="500" />
 </p>
 
 ## Drawing a scale axis
@@ -116,19 +107,33 @@ Finally, since the tip labels of the tree show the names of the various fish spe
     <img src="FishExample/Fish11.svg" height="500" />
 </p>
 
-You can now save the tree file or the plot as a PDF or SVG file using the items from the `File` menu. You can also download the [`Fish.tbi`](FishExample/Fish.tbi) tree file, which contains the tree along with all the modules. The finished tree file is also available in the `Examples` section of TreeViewer's welcome page in the `File` page.
+You can now save the tree file or the plot as a PDF or SVG file using the items from the `File` menu. You can also download the [`Fish.tbi`](FishExample/Fish.tbi) tree file, which contains the tree along with all the modules.
+
+The `Examples` section of TreeViewer's welcome page (in the `File` page) contains a very similar example, created following a [previous version of this tutorial](https://github.com/arklumpus/TreeViewer/wiki/Drawing-taxon-images/afba15600fbf1b72e7372647b528a1ada80394b1) in which each fish image was added as a separate file.
 
 ## Tips
 
+* The archive file containing the images can be in `ZIP`, `TAR`, or `TAR.GZ` format.
+
+* In this tutorial, the images contained in the archive file had exactly the same name as the taxa in the tree (except for the `.svg` extension). If this is not the case, you can use an additional attribute on the relevant nodes to specify which image should be used, and select it as the `Image name` in the options for the _Node images_ module.
+
+    * Including the file extension is optional, as long as the file extension is _exactly_ the same as the selected `Image format` (case insensitive). For example, if the `Image format` is `JPEG`, then the attribute `taxon` will match a file called `taxon` (no extension) or `taxon.jpeg`, but it will not match `taxon.jpg`.
+
+* The images within the archive file can be organised in subfolders: if this is the case, you then just need to ensure that the attribute that is used to retrieve the images also matches the subfolder structure, with `/` as the directory separator.
+
+    * For example, if the archive contains a folder called `images`, which contains a file called `taxon.svg`, the attribute value should be `images/taxon.svg` or `images/taxon`.
+
 * TreeViewer can draw images in multiple formats, including `SVG`, `PDF`, `PNG`, `JPEG`, `GIF`, and more.
 
-* SVG images, being in a vector format, offer the best results for publication-quality figures. However, not all features of SVG are completely supported by TreeViewer (in particular, gradients, blurs and shadows may not always work correctly). If these features are used by the image (or if for some reason the embedded image shows some artifacts), it might be necessary to use a different format.
+* SVG images, being in a vector format, offer the best results for publication-quality figures. However, not all features of SVG are completely supported by TreeViewer. If these features are used by the image (or if for some reason the embedded image shows some artifacts), it might be necessary to use a different format.
 
-* While PDF is also a vector format, TreeViewer does not directly include the vector image in the output; instead, each PDF image is rasterised at the time the tree is drawn. The resolution for the rasterised image can be increased or decreased by changing the `Scale factor` parameter in the options for the _Draw image_ module.
+* While PDF is also a vector format, TreeViewer currently does not directly include the vector image in the output; instead, each PDF image is rasterised at the time the tree is drawn. The resolution for the rasterised image can be increased or decreased by changing the `Scale factor` parameter in the options for the _Draw image_ module.
 
-* It might be a good idea to make sure that the images you wish to include in the tree are square (i.e. they have the same width and height). This will make it much easier to determine the `Width` and `Height` of the image in the plot. Otherwise, you will have to manually make sure that the correct width/height aspect ratio is preserved. For example, if the original image has a size of `337`x`115` pixel and you wish the image in the tree plot to have a width of `100`, you will need to use a proportion to compute the appropriate height, i.e. `34.12`. In any case, the _Draw image_ module shows the original width and height of the image in the `Image size` field.
+    * This will be fixed in the next release of TreeViewer (which will come out at some point).
 
-* An image can also be used to include a second tree within the tree plot. For example, the tree in Fig. 2 of [Sánchez-Baracaldo et al. (2021)](https://doi.org/10.1016/j.tim.2021.05.008) was obtained by adding the small tree in the top-right corner (including some Nostocales genera, such as _Richelia_, _Dolichospermum_ and _Nodularia_) to the larger cyanobacterial tree.
+* [A previous version of this tutorial](https://github.com/arklumpus/TreeViewer/wiki/Drawing-taxon-images/afba15600fbf1b72e7372647b528a1ada80394b1) showed how to use the _Draw image_ module to include one image at a time. This can be useful if you have very few taxa to illustrate, or if you want to include some other image within the tree plot, such as another tree. For example, the tree in Fig. 2 of [Sánchez-Baracaldo et al. (2021)](https://doi.org/10.1016/j.tim.2021.05.008) was obtained by adding the small tree in the top-right corner (including some Nostocales genera, such as _Richelia_, _Dolichospermum_ and _Nodularia_) to the larger cyanobacterial tree.
+
+* You can fine-tune the position and size of the image for each taxon using the `X`, `Y`, `Width`, and `Height` parameters. By clicking on the little "wrench" icon next to them, you can set these parameters so that the value is read from a node attribute (by default, `ImageX`, `ImageY`, `ImageWidth` and `ImageHeight`, respectively).
 
 ## References
 
