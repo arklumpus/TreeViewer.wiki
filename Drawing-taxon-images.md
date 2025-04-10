@@ -127,9 +127,28 @@ The `Examples` section of TreeViewer's welcome page (in the `File` page) contain
 
 * SVG images, being in a vector format, offer the best results for publication-quality figures. However, not all features of SVG are completely supported by TreeViewer. If these features are used by the image (or if for some reason the embedded image shows some artifacts), it might be necessary to use a different format.
 
+    * There have been some improvements in the handling of SVG files that will be included in a future version of TreeViewer. If you have issues with SVG images (e.g., gradients not showing up correctly), you can try one of the following options:
+        * If you are on **Windows** or **Linux**, you can download the file [VectSharp.SVG.dll](FixSVG/VectSharp.SVG.dll) and use it to replace the version that comes with TreeViewer (by default, you will find this in `C:\Program Files\TreeViewer\` on Windows and in `/usr/lib/TreeViewer/` on Linux; you should keep a backup version of the original file, just in case). This should allow you to correctly open some SVG files that did not work before.
+          * Unfortunately, this is not possible for most users on **macOS**, because replacing the file would invalidate the signature of the app package. If you know what this means and you are able to re-sign and re-notarize the app, it should work on macOS as well.
+        * Alternatively, in some cases it might be sufficient to recreate the SVG file so that it only uses features that TreeViewer supports. You can do this by downloading the FixSVG program: ([**Windows**](FixSVG/FixSVG.exe), [**macOS**](FixSVG/macOS/FixSVG) and [**Linux**](FixSVG/linux-x64/FixSVG)) and then running it like this:
+            ```bash
+            FixSVG.exe input.svg > output.svg    # Windows
+            ./FixSVG input.svg > output.svg      # Linux, macOS
+            ```
+            This will attempt to fix the file called `input.svg`, saving it as `output.svg`.
+            <details>
+            <summary>Source code</summary>
+            The source code for FixSVG is actually a single line of code:
+
+            ```CSharp
+            VectSharp.SVG.SVGContextInterpreter.SaveAsSVG(args.Length switch { 0 => VectSharp.SVG.Parser.FromStream(Console.OpenStandardInput()), 1 => VectSharp.SVG.Parser.FromFile(args[0]), _ => throw new ArgumentException("\n\nInvalid arguments!\nPlease either specify a single file, or do not\nprovide any arguments to read from the standard input.\n\n") }, Console.OpenStandardOutput());
+            ```
+
+            </details>
+
 * While PDF is also a vector format, TreeViewer currently does not directly include the vector image in the output; instead, each PDF image is rasterised at the time the tree is drawn. The resolution for the rasterised image can be increased or decreased by changing the `Scale factor` parameter in the options for the _Draw image_ module.
 
-    * This will be fixed in the next release of TreeViewer (which will come out at some point).
+    * This will also be fixed in the next release of TreeViewer (which will come out at some point).
 
 * [A previous version of this tutorial](https://github.com/arklumpus/TreeViewer/wiki/Drawing-taxon-images/afba15600fbf1b72e7372647b528a1ada80394b1) showed how to use the _Draw image_ module to include one image at a time. This can be useful if you have very few taxa to illustrate, or if you want to include some other image within the tree plot, such as another tree. For example, the tree in Fig. 2 of [Sánchez-Baracaldo et al. (2021)](https://doi.org/10.1016/j.tim.2021.05.008) was obtained by adding the small tree in the top-right corner (including some Nostocales genera, such as _Richelia_, _Dolichospermum_ and _Nodularia_) to the larger cyanobacterial tree.
 
